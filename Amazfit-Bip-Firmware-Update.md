@@ -10,7 +10,7 @@ Since we may not distribute the firmware, you have to do a little work. You need
 The Amazfit Bip requires the  `Mili_chaohu.*` files. For **tested versions** and **known issues** check [below](#known-firmware-versions).
 
 ## Installing the firmware
-Copy the desired Amazfit Bip firmware and ressource files as a `*.gps`, `*.res` and `*.fw` file to your Android device and open it from any file manager on that device. The Gadgetbridge FW/App Installer activity should then be started and guide you through the installation process.
+Copy the desired Amazfit Bip gps, resource and firmware files as a `*.gps`, `*.res` and `*.fw` file to your Android device and open it from any file manager on that device. The Gadgetbridge FW/App Installer activity should then be started and guide you through the installation process.
 
 ### Recommended flashing order:
 1. Mili_chaohu.fw
@@ -19,13 +19,13 @@ Copy the desired Amazfit Bip firmware and ressource files as a `*.gps`, `*.res` 
 
 Flashing the `*.fw` triggers a reboot and will show a screen which will ask you to flash the .res if your version is outdated.
 
-**Note 1:** Both upgrade and downgrade of firmware versions is possible but untested, we do not encourage do do it.
+**Note 1:** Both upgrade and downgrade of firmware versions is possible but untested, we do not encourage to do it.
 
 **Note 2:** After flashing to a 0.0.9.x release the first time coming from prior versions you have to remove the pairing in Android Bluetooth settings, then press the + button in Gadgetbridge to pair again.
 
-**Note 3:** Starting with Firmware version 0.0.9.14 the Amazfit Bip supports English menus. If the desired language is not shown  automatically, you can select it in at Settings->Amazfit Bip Settings->Language after installing the corresponding firmware file.
+**Note 3:** Starting with Firmware version 0.0.9.14 the Amazfit Bip supports English menus. If the desired language is not shown  automatically, you can select it in Settings->Amazfit Bip Settings->Language after installing the corresponding firmware file.
 
-**Note 4:** Recent firmwares come in two version ("Normal" and Latin), While "Normal" seems to support English and Chinese (Spanish support introduced and later dropped), the Latin version seems to support Spanish and Russian. If you flash the Latin version you also need to flash the Latin font (which does not contain CJK Characters).
+**Note 4:** Recent firmwares come in two version ("Normal" and Latin), While "Normal" seems to support English and Chinese (Spanish support introduced and later dropped), the Latin version seems to support Spanish and Russian. If you flash the Latin version you also need to flash the Latin font (which does not contain CJK characters).
 
 ## Known firmware Versions
 
