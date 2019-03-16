@@ -1,4 +1,7 @@
 ## CAUTION
+
+This page is about the Amazfit Bip (1), Model A1608.
+
 This feature **has the potential to brick your Amazfit Bip**! That said, this has never happened to any of the developers through flashing, but remember **you're doing this at your own risk**. However we had one brick caused by the faulty beta firmware 0.1.0.51 [\[3\]](#fwfootnote3).
 
 ## Getting the firmware
