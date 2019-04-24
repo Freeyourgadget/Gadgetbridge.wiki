@@ -23,7 +23,7 @@ Works, but needs to be set up with official Pebble app first:
 1. Set up Pebble with GadgetBridge normally
 2. [Install Sleep as Android to Pebble](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Pebble-Watchfaces#where-can-i-find-watchfaces)
 2. Install official Pebble app to your phone (only install, no need to open the app or set it up)
-3. Open Sleep as Android
+3. Open Sleep as Android on your phone
 4. Go to Settings -> Wearables -> Use Wearables
 5. Select Pebble
 6. Start Sleep Tracking on the Phone. App should start on the Pebble. Make sure everything works correctly
