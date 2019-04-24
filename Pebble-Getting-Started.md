@@ -4,7 +4,7 @@ We recommend to flash the latest available firmware. On the Pebble and Pebble St
 
 Steps to follow:
 * Install Gadgetbridge
-* Pair your Pebble through Android's Bluetooth Settings (**NOT THE Pebble LE** , **Pebble 2 has to be paired by pressing the + in Control Center**)
+* Pair your Pebble through GadgetBridge's Control Center (Press the + button on the main GadgetBridge screen. **Do NOT Select THE Pebble LE**)
 * Start Gadgetbridge and tap on your Pebble until it says initialized
 * Flash a firmware as noted in [[this wiki article|Pebble Firmware updates]]
 * Install a language pack as noted in [[this wiki article|Pebble-Language-Packs]]
