@@ -5,4 +5,4 @@
 [<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge) [![Donate](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/Gadgetbridge/donate)
 
 [Download](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge) [Donate](https://liberapay.com/Gadgetbridge/donate)
-[Homepage](https://gadgetbridge.org) [Blog](https://blog.freeyourgadget.org) [Wiki](https://codeber.org/Freeyourgadget/Gadgetbridge/wiki)
+[Homepage](https://gadgetbridge.org) [Blog](https://blog.freeyourgadget.org) [Wiki](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki)
