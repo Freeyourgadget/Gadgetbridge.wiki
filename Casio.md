@@ -4,11 +4,16 @@ Initial support for Casio watches was done on a GB-X6900B here: [PR 1377](https:
 
 * Casio GB-X6900B: Supported, might take several tries to connect for the first time
 * Casio GB-6900B: Should work, please report
-* Casio GB-5600B: Should work, please report
+* Casio GB-5600B: Supported.
 
 # Connecting
 
 Connecting to the watch sometimes takes more than one try, especially, when using the watch for the first time with Gadgetbridge. Be sure to delete the existing pairing from both, the phone and the watch, before adding it to Gadgetbridge.
+
+**NB**: The very first connection, i.e. when pairing, does not provide any functionality. You have to manually disconnect and reconnect the watch to make it fully working. 
+
+# Automatic Reconnect
+Casio watches tend to lose connection from time to time, especially when using LTE data very heavily. While the automatic BLE reconnect included in Gadgetbridge sometimes works, it is often not fast enough to find the Casio watch, since it advertises only for about 8 seconds before turning Bluetooth off. A Pull Request ([PR 1416](https://github.com/Freeyourgadget/Gadgetbridge/pull/1416)) to improve reconnection is active but has not yet been merged.
 
 # Implemented features
 
@@ -16,10 +21,11 @@ Connecting to the watch sometimes takes more than one try, especially, when usin
 * Music Control
 * Phone Finder
 * Time synchronization
+* Alarm Configuration
 
 # Missing features
 
-Currently, it is not possible to make any adjustments of the watch (exception: time synchronization) as the official app can do.
+Currently, the only adjustments to the watch are setting alarms and time synchronization. No further configuration is possible.
 
 # Implementation specific details
 
