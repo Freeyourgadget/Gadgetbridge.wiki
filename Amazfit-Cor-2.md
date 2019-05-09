@@ -1,0 +1,8 @@
+## Amazfit Cor 2 status
+
+This device is very similar to the [[Amazfit Cor]]. We do not have the device at it is largely untested.
+
+
+### Amazfit Cor 2 firmware
+
+Installation instructions and firmware information are available here: [[Amazfit Cor 2 Firmware Update]]
