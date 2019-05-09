@@ -15,6 +15,9 @@ Connecting to the watch sometimes takes more than one try, especially, when usin
 # Automatic Reconnect
 Casio watches tend to lose connection from time to time, especially when using LTE data very heavily. While the automatic BLE reconnect included in Gadgetbridge sometimes works, it is often not fast enough to find the Casio watch, since it advertises only for about 8 seconds before turning Bluetooth off. A Pull Request ([PR 1416](https://github.com/Freeyourgadget/Gadgetbridge/pull/1416)) to improve reconnection is active but has not yet been merged.
 
+# Battery Optimizations
+If you experience delays with receiving notifications, try to disable battery optimizations for Gadgetbridge **and report your problem to  [Issue 1439](https://github.com/Freeyourgadget/Gadgetbridge/issues/1439)**.
+
 # Implemented features
 
 * Notifications
