@@ -14,6 +14,7 @@
      - [[Mi Band 3]]
  - [[Amazfit Bip]]
  - [[Amazfit Cor]]
+ - [[Amazfit Cor 2]]
  - [[HPlus]]
  - [[MyKronoz ZeTime]]
  - [[Casio]]
