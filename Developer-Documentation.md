@@ -61,7 +61,7 @@ The Gadgetbridge activity database can be exported to SQLite format to extract i
 
 Under the main menu, go to `Database management`. Exported data will be in the `Gadgdetbridge` file under a directory shown on the screen.
 
-For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`. This will map to 
+For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
 
 This shows how to access the database from Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
 
