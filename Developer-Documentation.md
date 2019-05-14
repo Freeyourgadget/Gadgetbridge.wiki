@@ -65,7 +65,7 @@ For this example we'll assume the file to be `/storage/emulated/0/Android/data/n
 
 This shows how to access the database from Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
 
-To list al tables in the database:
+To list all tables in the database:
 
 ```
 $ adb shell
