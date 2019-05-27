@@ -10,7 +10,7 @@ Initial support for Casio watches was done on a GB-X6900B here: [PR 1377](https:
 
 Connecting to the watch sometimes takes more than one try. If you enable automatic BLE reconnect, the process might be automatic. When connecting for the first time, be sure to delete the existing pairing from both, the phone and the watch, before adding it to Gadgetbridge.
 
-**NB**: The very first connection, i.e. when pairing, does not provide any functionality. You have to manually disconnect and reconnect the watch to make it fully working.
+**NB**: The very first connection, i.e. when pairing, does not provide any functionality. You have to manually disconnect and reconnect the watch to make it fully working. To be sure, disable and enable Bluetooth on the phone between the connection attempts in order to refresh the GATT characteristic cache.
 
 # Automatic Reconnect
 Casio watches tend to lose connection from time to time, especially when using LTE data very heavily. While the automatic BLE reconnect included in Gadgetbridge sometimes works, it is often not fast enough to find the Casio watch, since it advertises only for about 8 seconds before turning Bluetooth off. A Pull Request ([PR 1416](https://github.com/Freeyourgadget/Gadgetbridge/pull/1416)) to improve reconnection is active but has not yet been merged.
