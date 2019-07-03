@@ -14,8 +14,9 @@ Copy the desired Amazfit Bip gps, resource and firmware files as a `*.gps`, `*.r
 
 ### Recommended flashing order:
 1. Mili_chaohu.fw
-2. Mili_chaohu.res (the Bip will tell you when needed)
-3. Mili_dth.gps (this rarely changes, check the table below, if you should update)
+2. Mili_chaohu.ft
+3. Mili_chaohu.res (the Bip will tell you when needed)
+4. Mili_dth.gps (this rarely changes, check the table below, if you should update)
 
 Flashing the `*.fw` triggers a reboot and will show a screen which will ask you to flash the .res if your version is outdated.
 
@@ -28,6 +29,10 @@ Flashing the `*.fw` triggers a reboot and will show a screen which will ask you 
 **Note 4:** Recent firmwares come in two version ("Normal" and Latin), While "Normal" seems to support English and Chinese (Spanish support introduced and later dropped), the Latin version seems to support Spanish and Russian. If you flash the Latin version you also need to flash the Latin font (which does not contain CJK characters).
 
 **Note 5:** The GPS firmware files are a bit of a mess. Usually one would expect that the correct GPS file is the Mili_chaohu.gps, but in assets/firmwares.json one can see that the Mili_dth.gps is the recommended one.
+
+**Note 6:** If you want to install the latin version (Languages from 1.1.5.36: Spanish, Russian, French, German, Italian, Turkish) please choose the files ending with ".latin" if any.
+
+**Note 7:** Any time to flash from latin to non-latin or vice versa you need to flash the font file (".ft" / ".ft.latin"), also. You may skip step 2 otherwise.
 
 ## Known firmware Versions
 
