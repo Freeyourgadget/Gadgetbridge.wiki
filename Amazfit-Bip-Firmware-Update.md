@@ -32,7 +32,7 @@ Flashing the `*.fw` triggers a reboot and will show a screen which will ask you 
 
 **Note 6:** If you want to install the latin version (Languages from 1.1.5.36: Spanish, Russian, French, German, Italian, Turkish) please choose the files ending with ".latin" if any.
 
-**Note 7:** Any time to flash from latin to non-latin or vice versa you need to flash the font file (".ft" / ".ft.latin"), also. You may skip step 2 otherwise.
+**Note 7:** Any time you flash from latin to non-latin version or vice versa you need to flash the font file (".ft" / ".ft.latin"), also. You may skip step 2 otherwise.
 
 ## Known firmware Versions
 
