@@ -4,3 +4,4 @@ Gadgetbridge has support for the following watches from the Mi Band family:
 - [[Mi Band 1]]
 - [[Mi Band 2]]
 - [[Mi Band 3]]
+- [[Mi Band 4]]
