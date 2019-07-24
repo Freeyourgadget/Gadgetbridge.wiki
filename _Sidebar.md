@@ -12,6 +12,7 @@
      - [[Mi Band 1]]
      - [[Mi Band 2]]
      - [[Mi Band 3]]
+     - [[Mi Band 4]]
  - [[Amazfit Bip]]
  - [[Amazfit Cor]]
  - [[Amazfit Cor 2]]
