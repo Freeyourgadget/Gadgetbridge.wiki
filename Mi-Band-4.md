@@ -13,7 +13,7 @@ To set up your Mi Band 4 with Gadgetbridge you need a unique key for your band. 
 
 If you already connected your Mi Band 4 with your phone remove it from android Bluetooth settings:
 
-[![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/E92wwvMm.png)](https://i.imgur.com/E92wwvM.png) [![confirm](https://i.imgur.com/kn9lZv4m.png)](https://i.imgur.com/kn9lZv4.png) [![cleared](https://i.imgur.com/v1DgrqXm.png)](https://i.imgur.com/v1DgrqX.png)
+[![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/fxKQGJzm.png)](https://i.imgur.com/fxKQGJz.png) [![confirm](https://i.imgur.com/kn9lZv4m.png)](https://i.imgur.com/kn9lZv4.png) [![cleared](https://i.imgur.com/v1DgrqXm.png)](https://i.imgur.com/v1DgrqX.png)
 
 ### Setup
 
