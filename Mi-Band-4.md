@@ -7,7 +7,7 @@
 
 To set up your Mi Band 4 with Gadgetbridge you need a unique key for your band. There are several ways to obtain it.
 
-**NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must get a new key!
+**NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must grab a new key!
 
 ### Preparations
 
