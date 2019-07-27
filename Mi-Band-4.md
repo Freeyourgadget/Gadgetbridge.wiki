@@ -32,7 +32,7 @@ If you already connected your Mi Band 4 with your phone remove it from android B
 
 4.) Scroll down, tap "Auth Key" and enter your own key
 
-**IMPORTANT: Enter your key prefixed with 0x!** ( eg. if your key is *fedcba01234567890fedcba012345678* enter *0xfedcba01234567890fedcba012345678* )!
+**IMPORTANT: Enter your key prefixed with 0x!** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`)
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
 
