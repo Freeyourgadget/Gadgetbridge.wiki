@@ -50,7 +50,7 @@ Congratulations, you did it!
 
 ### Troubleshooting
 
-If you encounter problems with pairing try the following steps before start the set up again:
+If you encounter problems with Bluetooth discovery try the following steps:
 
 * Toggle Bluetooth OFF and ON
  
