@@ -2,18 +2,75 @@
 * [Requirements](#requirements)
 * [Preparations](#preparations)
 * [Setup](#setup)
+* [Troubleshooting](#troubleshooting)
 
 ### Requirements
 
-To set up your Mi Band 4 with Gadgetbridge you need a unique key for your band. There are several ways to obtain it.
+To set up your Mi Band 4 with Gadgetbridge you need Gadgetbridge > 0.35.0 and a unique key for your band. There are several ways to obtain the key.
 
 **NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must grab a new key!
 
 ### Preparations
 
-If you already connected your Mi Band 4 with your phone remove it from android Bluetooth settings:
+If you already connected your Mi Band 4 with your phone remove it from android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for Android 9 (LineageOS 16):
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/PxCsky4m.png)](https://i.imgur.com/PxCsky4.png)
 
 ### Setup
+
+1.) If you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the main menu and tap "(+)":
+
+[![main menu](https://i.imgur.com/Q3sSXe7m.png)](https://i.imgur.com/Q3sSXe7.png)
+
+2.) Allow acces to location services (required since Android 6) and Bluetooth. Start discovery:
+
+[![allow location services](https://i.imgur.com/ukl6uEnm.png)](https://i.imgur.com/ukl6uEn.png) [![allow Bluetooth](https://i.imgur.com/HyC8S1Zm.png)](https://i.imgur.com/HyC8S1Z.png) [![start discovery](https://i.imgur.com/9VeoF33m.png)](https://i.imgur.com/9VeoF33.png)
+
+3.) After a while, your Mi Band 4 should appear. Long press on "Mi Smart Band 4":
+
+[![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png)
+
+4.) Scroll down, tap "Auth Key" and enter your own key
+
+**IMPORTANT: Enter your key prefixed with 0x!** ( eg. if your key is *a1b2c3d4e5f6g7h8i9j0l9k8m7n6o5p4* enter *0xa1b2c3d4e5f6g7h8i9j0l9k8m7n6o5p4* )!
+
+[![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
+
+5) Go back and tap on "Mi Smart Band 4". Pairing should start now:
+
+[![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png) [![pairing](https://i.imgur.com/E2svdjTm.png)](https://i.imgur.com/E2svdjT.png)
+
+6) After successful connection you will see your Mi Band 4 in the main menu.
+
+[![successful](https://i.imgur.com/bWiKpdKm.png)](https://i.imgur.com/bWiKpdK.png)
+
+Congratulations, you did it!
+
+-----
+
+### Troubleshooting
+
+If you encounter problems with pairing try the following steps before start the set up again:
+
+* Toggle Bluetooth OFF and ON
+ 
+* Reboot your smartphone AND the Mi Band 4 (More->Settings->Reboot)
+ 
+* Let android find the Mi Band 4 for you. To do it meet the preparations as described in the [preparations](#preparations), then start Gadgetbridge and go to the discovery menu:
+
+[![discovery menu](https://i.imgur.com/wzYeAVKm.png)](https://i.imgur.com/wzYeAVK.png)
+
+Switch then to android Bluetooth settings and tap "Pair new device". Android will now try to find your Mi Band 4:
+
+[![android bt settings](https://i.imgur.com/XtAVjnQm.png)](https://i.imgur.com/XtAVjnQ.png) [![pair new device](https://i.imgur.com/8DSbVC6m.png)](https://i.imgur.com/8DSbVC6.png)
+
+...wait now.... it may take some (long) time... wait please...*(Bluetooth is sometimes weird)*...
+
+as soon as the device appears:
+
+[![android found device](https://i.imgur.com/tIrKfHem.png)](https://i.imgur.com/tIrKfHe.png)
+
+switch back to the discovery menu in Gadgedbridge. Now you will see the Mi Band 4. Continue as described under "Setup -> step 3". Good luck!
+
+
 
