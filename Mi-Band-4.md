@@ -14,7 +14,7 @@ To set up your Mi Band 4 with Gadgetbridge you need Gadgetbridge > 0.35.0 and a 
 
 If you already connected your Mi Band 4 with your phone remove it from android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for Android 9 (LineageOS 16):
 
-[![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/PxCsky4m.png)](https://i.imgur.com/PxCsky4.png)
+[![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
 
 ### Setup
 
