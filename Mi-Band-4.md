@@ -60,7 +60,7 @@ If you encounter problems with Bluetooth discovery try the following steps:
 
 [![discovery menu](https://i.imgur.com/wzYeAVKm.png)](https://i.imgur.com/wzYeAVK.png)
 
-Switch then to android Bluetooth settings and tap "Pair new device". Android will now try to find your Mi Band 4:
+Switch then to android Bluetooth settings and tap "Pair new device". Now android will try to find your Mi Band 4:
 
 [![android bt settings](https://i.imgur.com/XtAVjnQm.png)](https://i.imgur.com/XtAVjnQ.png) [![pair new device](https://i.imgur.com/8DSbVC6m.png)](https://i.imgur.com/8DSbVC6.png)
 
