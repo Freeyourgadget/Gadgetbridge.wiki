@@ -52,7 +52,7 @@ Congratulations, you did it!
 
 If you encounter problems with Bluetooth discovery try the following steps:
 
-* Toggle Bluetooth OFF and ON
+* Toggle Bluetooth OFF and ON, or
  
 * Reboot your smartphone AND your Mi Band 4 (More->Settings->Reboot)
  
