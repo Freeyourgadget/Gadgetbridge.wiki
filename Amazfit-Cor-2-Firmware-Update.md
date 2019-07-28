@@ -10,8 +10,8 @@ The Amazfit Cor 2 requires the  `Mili_beats.*` files. It seems that devices with
 Copy the desired Amazfit Cor 2 firmware and resource files as a `*.res` and `*.fw` file to your Android device and open it from any file manager on that device. The Gadgetbridge FW/App Installer activity should then be started and guide you through the installation process.
 
 ### Recommended flashing order:
-1. Mili_tempo.fw
-2. Mili_tempo.res (The Cor will tell you when needed)
+1. Mili_beats.fw
+2. Mili_beats.res (The Cor will tell you when needed)
 
 Flashing the `*.fw` triggers a reboot and will show a screen which will ask you to flash the .res if your version is outdated.
 
