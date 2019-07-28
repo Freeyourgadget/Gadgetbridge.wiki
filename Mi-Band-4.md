@@ -3,6 +3,7 @@
 * [Preparations](#preparations)
 * [Setup](#setup)
 * [Troubleshooting](#troubleshooting)
+* [[Mi Band 4 Firmware Update]]
 
 ### Requirements
 
