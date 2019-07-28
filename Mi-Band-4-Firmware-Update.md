@@ -1,8 +1,5 @@
-#### NOTE
-Our policy in the known firmware lists is to list every firmware only once, and name the first stable Mi Fit version where it can be found (version scheme A.B.C not A.B.C.D). If the a firmware can only be found in beta versions, then name the fist beta version where it can be found.
-
 ## CAUTION
-This feature **has the potential to brick your Mi Band 4. You are doing this at your own risk**.
+This feature **has the potential to brick your Mi Band 4. You are doing this at your own risk**. That being said, it did not happen to us yet.
 
 ## Getting the firmware
 Since we may not distribute the firmware, you have to find it elsewhere :(
