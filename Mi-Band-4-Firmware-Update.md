@@ -12,7 +12,7 @@ Mi Band 4 firmware updates were never part of Mi Fit, but are only made availabl
 
 Device Name           | HW Revisions |
 ----------------------|---------------
-Mi Smart Band 4             | V0.25.129.5, V0.25.130.5, V0.25.131.5 
+Mi Smart Band 4             | V0.25.129.5, V0.25.130.5, V0.25.131.5, V0.25.19.5
 Mi Smart Band 4 (with NFC)  | V0.25.131.21  
 
 ## Installing the firmware
