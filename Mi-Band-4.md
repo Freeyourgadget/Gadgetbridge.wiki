@@ -19,7 +19,7 @@ If you already connected your Mi Band 4 with your phone remove it from android B
 
 ### Setup
 
-1.) If you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the main menu and tap "(+)":
+1.) If you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the home screen and tap "(+)":
 
 [![main menu](https://i.imgur.com/Q3sSXe7m.png)](https://i.imgur.com/Q3sSXe7.png)
 
@@ -41,7 +41,7 @@ If you already connected your Mi Band 4 with your phone remove it from android B
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png) [![pairing](https://i.imgur.com/E2svdjTm.png)](https://i.imgur.com/E2svdjT.png)
 
-6) After successful connection you will see your Mi Band 4 in the main menu.
+6) After successful connection you will see your Mi Band 4 on the home screen.
 
 [![successful](https://i.imgur.com/bWiKpdKm.png)](https://i.imgur.com/bWiKpdK.png)
 
@@ -57,7 +57,7 @@ If you encounter problems with Bluetooth discovery try the following steps:
  
 * Reboot your smartphone AND your Mi Band 4 (More->Settings->Reboot)
  
-* Let android find the Mi Band 4 for you. To do it meet the preparations as described in the [preparations](#preparations), then start Gadgetbridge and go to the discovery menu:
+* Let android find the Mi Band 4 for you. To do it meet the [preparations](#preparations), then start Gadgetbridge and go to the discovery menu:
 
 [![discovery menu](https://i.imgur.com/wzYeAVKm.png)](https://i.imgur.com/wzYeAVK.png)
 
