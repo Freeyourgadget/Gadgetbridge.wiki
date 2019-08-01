@@ -26,7 +26,7 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 1.0.5.39 | no     | ? | 54 | `94fb3e51ec3afe9895a760b435d8efb8` | `811e694acce59080f874bf932f50115d`
 1.0.5.40 | no     | ? | 54 | `df8d5ca412d81bc0f7d3051e0c638111` | `811e694acce59080f874bf932f50115d`
 1.0.5.48 | yes    | ? | 55 | `e629a4dcc6130a51162b1b87a993aa2a` | `0417fd1012ed6e89a0079c82350de724`
-2.0.5.55 | no     | ? | 56 | `cef6f0ce5191511922afb7a4d603b3a4` | `9a8bbe5014eed43b7f65a54223030616`
+1.0.5.55 | no     | ? | 56 | `cef6f0ce5191511922afb7a4d603b3a4` | `9a8bbe5014eed43b7f65a54223030616`
 
 
 ## Known Firmware Versions (Mi Band 4 with NFC)
