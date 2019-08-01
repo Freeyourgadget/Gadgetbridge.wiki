@@ -18,14 +18,8 @@ flashed had exactly the same .res version).
 If you get the error "Element cannot be installed" or "The file format is not supported" try a different file manager. [Amaze](https://f-droid.org/en/packages/com.amaze.filemanager/) should work.
 
 
+
 ## Known Firmware Versions (Mi Band 4 without NFC)
-
-
-fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
----------|--------|-------------------|---------|--------|---------
-1.0.5.22 | yes    | ? | ? | `69b78e8315861316b79e5a0ea3c14132` | `ac5b111828961d984982eb566bde9b15`
-
-## Known Firmware Versions (Mi Band 4 with NFC)
 
 fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
 ---------|--------|-------------------|---------|--------|---------
@@ -33,3 +27,10 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 1.0.5.40 | no     | ? | 54 | `df8d5ca412d81bc0f7d3051e0c638111` | `811e694acce59080f874bf932f50115d`
 1.0.5.48 | yes    | ? | 55 | `e629a4dcc6130a51162b1b87a993aa2a` | `0417fd1012ed6e89a0079c82350de724`
 2.0.5.55 | no     | ? | 56 | `cef6f0ce5191511922afb7a4d603b3a4` | `9a8bbe5014eed43b7f65a54223030616`
+
+
+## Known Firmware Versions (Mi Band 4 with NFC)
+
+fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
+---------|--------|-------------------|---------|--------|---------
+1.0.5.22 | yes    | ? | ? | `69b78e8315861316b79e5a0ea3c14132` | `ac5b111828961d984982eb566bde9b15`
