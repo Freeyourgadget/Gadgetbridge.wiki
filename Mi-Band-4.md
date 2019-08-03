@@ -18,7 +18,8 @@ On **rooted** phone you may grab the key from MiFit database which means that yo
 Then, execute the following command in a root shell terminal:
 
 ```
-sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"```
+sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
+```
 
 **NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must grab a new key!
 
