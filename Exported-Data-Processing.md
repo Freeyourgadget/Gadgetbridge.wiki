@@ -4,6 +4,8 @@
 * [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
 * [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
 * [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
+* [View data in external applications](#View-data-in-external-applications)
+
 
 
 ### Extracting CSV Data from the SQLite Database
@@ -117,4 +119,8 @@ for ax in fig.axes:
 plt.show()
 c.close()
 ```
+
+### View data in external applications
+
+* [GadgetStats](https://github.com/tomthe/gadgetStats) is a Companion app for Gadgetbridge, developed with Ionic.
 
