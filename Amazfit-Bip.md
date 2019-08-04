@@ -4,6 +4,7 @@
 * [Firmware Update](Amazfit-Bip-Firmware-Update): firmware installation and update instructions for Amazfit Bip
 * [Weather information](Weather): how to setup weather data on the Bip
 * [Export of activities](Amazfit-Bip-export-of-activities): view and export data of activities recorded on the Amazfit Bip
+* [Custom watchfaces](Watchfaces): add custom watchfaces
 
 ## Amazfit Bip status
 
