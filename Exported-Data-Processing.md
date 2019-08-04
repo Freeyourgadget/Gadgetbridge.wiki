@@ -2,7 +2,7 @@
 
 * [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
 * [Observe/calculate time between Heart Rate samples, in SQL]
-* [Draw charts for year/month/week/day in Python](#Draw charts for year/month/week/day in Python)
+* [Draw charts for year/month/week/day in Python|#Draw charts for year/month/week/day in Python]
 * [Calculate daily steps average, in SQL](Calculate daily steps average, in SQL)
 
 
