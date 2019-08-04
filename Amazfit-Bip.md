@@ -1,10 +1,9 @@
 ## Contents
-In this section you find pages relevant to end-users:
 
-* [[Amazfit Bip Getting Started]]: first steps with your Amazfit Bip and Gadgetbridge
-* [[Amazfit Bip Firmware Update]]: firmware installation and update instructions for Amazfit Bip
-* [Amazefit Bip Weather](Weather): how to setup weather data on the Bip
-* [[Amazfit Bip export of activities]]: view and export data of activities recorded on the Amazfit Bip
+* [Getting started](Amazfit Bip Getting Started): first steps with your Amazfit Bip and Gadgetbridge
+* [Firmware Update](Amazfit Bip Firmware Update): firmware installation and update instructions for Amazfit Bip
+* [Weather information](Weather): how to setup weather data on the Bip
+* [Export of activities](Amazfit Bip export of activities): view and export data of activities recorded on the Amazfit Bip
 
 ## Amazfit Bip status
 
