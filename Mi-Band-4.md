@@ -5,6 +5,7 @@
 * [Troubleshooting](#troubleshooting)
 * [Weather information](Weather): how to setup weather information data
 * [[Mi Band 4 Firmware Update]]
+* [Custom watchface](Watchfaces): how to add a custom watchface
 
 
 ### Requirements
