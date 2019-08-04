@@ -46,4 +46,65 @@ sqlite> select * from BASE_ACTIVITY_SUMMARY;
 Reference: [SO](http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script).
 
 
+### Processing
+
+#### Observe/calculate time between Heart Rate samples, in SQL:
+
+```sql
+SELECT "TIMESTAMP",datetime("TIMESTAMP",'unixepoch','localtime') as DATETIME, STEPS, HEART_RATE, ("TIMESTAMP"- LAG("TIMESTAMP") OVER())/60 as TIME_DIFF
+FROM MI_BAND_ACTIVITY_SAMPLE
+WHERE "TIMESTAMP" BETWEEN (strftime('%s','2019-08-02 16:15:00','utc')) and (strftime('%s','2019-08-03 23:15:00','utc'))
+and HEART_RATE<>255
+```
+
+
+#### Draw charts for year/month/week/day in python:
+
+```python
+import sqlite3
+import matplotlib.pyplot as plt
+import datetime
+import numpy as np
+
+conn = sqlite3.connect('Gadgetbridge')
+c = conn.cursor()
+min_steps_per_minute=00
+
+d=c.execute("select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')) as d,sum(STEPS) from MI_BAND_ACTIVITY_SAMPLE where STEPS > ? group by d",(min_steps_per_minute,)).fetchall()
+w=c.execute("select strftime('%Y.%W', datetime(timestamp, 'unixepoch')) as d,sum(STEPS) from MI_BAND_ACTIVITY_SAMPLE where STEPS > ? group by d",(min_steps_per_minute,)).fetchall()
+m=c.execute("select strftime('%Y.%m', datetime(timestamp, 'unixepoch')) as d,sum(STEPS) from MI_BAND_ACTIVITY_SAMPLE where STEPS > ? group by d",(min_steps_per_minute,)).fetchall()
+y=c.execute("select strftime('%Y', datetime(timestamp, 'unixepoch')) as d,sum(STEPS) from MI_BAND_ACTIVITY_SAMPLE where STEPS > ? group by d",(min_steps_per_minute,)).fetchall()
+print("all avg:",c.execute("select avg(STEPS) from MI_BAND_ACTIVITY_SAMPLE where STEPS > ? ",(min_steps_per_minute,)).fetchall())
+
+db={x[0]:x[1] for x in d}
+wb={x[0]:x[1] for x in w}
+mb={x[0]:x[1] for x in m}
+yb={x[0]:x[1] for x in y}
+
+fig, ax = plt.subplots(4)
+
+def doit(where,what,color,label):
+    where.bar(
+        np.arange(len(what)),
+        list(what.values()),
+        0.3,
+        #tick_label=list(what.values()),
+        tick_label=list(what.keys()),
+        label=label,
+        color=color,
+    )
+    where.legend()
+    #where.xticks(rotation=60)
+
+doit(ax[3],yb,"g","steps/year")
+doit(ax[2],mb,"b","steps/month")
+doit(ax[1],db,"r","steps/day")
+doit(ax[0],wb,"g","steps/week")
+
+for ax in fig.axes:
+    plt.sca(ax)
+    plt.xticks(rotation=65)
+plt.show()
+c.close()
+```
 
