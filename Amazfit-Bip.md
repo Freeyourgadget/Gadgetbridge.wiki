@@ -1,10 +1,10 @@
 ### Contents
 
-* [Getting started](Amazfit-Bip-Getting-Started): first steps with your Amazfit Bip and Gadgetbridge
-* [Firmware Update](Amazfit-Bip-Firmware-Update): firmware installation and update instructions for Amazfit Bip
-* [Weather information](Weather): how to setup weather data on the Bip
-* [Export of activities](Amazfit-Bip-export-of-activities): view and export data of activities recorded on the Amazfit Bip
-* [Custom watchface](Watchfaces): how to add a custom watchface
+* [Getting started](Amazfit-Bip-Getting-Started)
+* [Firmware Update](Amazfit-Bip-Firmware-Update)
+* [Weather information](Weather)
+* [Export of activities](Amazfit-Bip-export-of-activities)
+* [Custom watchface](Watchfaces)
 
 ## Amazfit Bip status
 
