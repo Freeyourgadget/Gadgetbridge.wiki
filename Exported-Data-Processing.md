@@ -4,7 +4,7 @@
 * [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
 * [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
 * [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
-* [View data in external applications](#View-data-in-external-applications)
+* [View data in external applications](#view-data-in-external-applications)
 
 
 
