@@ -1,4 +1,4 @@
-## Contents
+### Contents
 
 * [Getting started](Amazfit-Bip-Getting-Started): first steps with your Amazfit Bip and Gadgetbridge
 * [Firmware Update](Amazfit-Bip-Firmware-Update): firmware installation and update instructions for Amazfit Bip
