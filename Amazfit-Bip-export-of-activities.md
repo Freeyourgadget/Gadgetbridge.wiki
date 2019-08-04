@@ -14,6 +14,16 @@ Tapping on an activity opens a GPS application to visualize and analyze data. Lo
 
 Exported GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files. The prefix is "gadgetbridge-track-" followed by the date/time
 
+You can view the GPX file:
+
+- on mobile:
+ - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation, calculates calories)
+- [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+
+- on desktop:
+ - [GPXSee](https://www.gpxsee.org/)
+
+
 ## Not supported features
 Please be aware that not every detail of the workout is currently being stored in Gadgetbridge:
 * "treadmill" activities are exported, but no data files is associated with them (no gps data)
