@@ -33,6 +33,7 @@
 
 **FAQ**
  - [[Log Files]]
+ - [Data Export and Processing](Exported-Data-Processing)
  - [[Multiple devices]]
  - [[When will a new release appear on f droid]]
  - [[SMS notifications are lost somewhere]]
