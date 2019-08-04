@@ -3,7 +3,7 @@
 * [Preparations](#preparations)
 * [Setup](#setup)
 * [Troubleshooting](#troubleshooting)
-* [Weather information](Weather): how to setup weather data on the Bip
+* [Weather information](Weather): how to setup weather information data
 * [[Mi Band 4 Firmware Update]]
 
 
