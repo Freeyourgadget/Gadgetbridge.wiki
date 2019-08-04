@@ -45,10 +45,7 @@ sqlite> select * from BASE_ACTIVITY_SUMMARY;
 
 Reference: [SO](http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script).
 
-
-### Processing
-
-#### Observe/calculate time between Heart Rate samples, in SQL:
+### Observe/calculate time between Heart Rate samples, in SQL:
 
 ```sql
 SELECT "TIMESTAMP",datetime("TIMESTAMP",'unixepoch','localtime') as DATETIME, STEPS, HEART_RATE, ("TIMESTAMP"- LAG("TIMESTAMP") OVER())/60 as TIME_DIFF
@@ -57,8 +54,13 @@ WHERE "TIMESTAMP" BETWEEN (strftime('%s','2019-08-02 16:15:00','utc')) and (strf
 and HEART_RATE<>255
 ```
 
+### Calculate daily steps average
 
-#### Draw charts for year/month/week/day in python:
+```sql
+select avg(a) from (select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')) as d,sum(STEPS)as a from MI_BAND_ACTIVITY_SAMPLE group by d)
+```
+
+### Draw charts for year/month/week/day in python:
 
 ```python
 import sqlite3
