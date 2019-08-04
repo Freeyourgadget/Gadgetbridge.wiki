@@ -1,9 +1,9 @@
 #### Contents
 
 * [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
-* [Observe/calculate time between Heart Rate samples, in SQL]
-* [Draw charts for year/month/week/day in Python | #Draw charts for year/month/week/day in Python]
-* [Calculate daily steps average, in SQL](Calculate daily steps average, in SQL)
+* [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
+* [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
+* [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
 
 
 ### Extracting CSV Data from the SQLite Database
@@ -53,7 +53,7 @@ sqlite> select * from BASE_ACTIVITY_SUMMARY;
 
 Reference: [SO](http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script).
 
-### Observe/calculate time between Heart Rate samples, in SQL
+### Calculate time between Heart Rate samples, in SQL
 
 ```sql
 SELECT "TIMESTAMP",datetime("TIMESTAMP",'unixepoch','localtime') as DATETIME, STEPS, HEART_RATE, ("TIMESTAMP"- LAG("TIMESTAMP") OVER())/60 as TIME_DIFF
