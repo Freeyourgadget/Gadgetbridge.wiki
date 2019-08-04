@@ -1,3 +1,4 @@
-- [[Mi Band 3 Firmware Update]]
+### Contents
+* [[Mi Band 3 Firmware Update]]
+* [Weather information](Weather): how to setup weather information data
 
-For how to add weather information to the Mi Band 3, please follow the [guide of the Amazfit Bip](https://github.com/Freeyourgadget/Gadgetbridge/wiki/Amazfit-Bip-Weather).
