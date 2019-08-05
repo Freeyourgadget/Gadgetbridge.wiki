@@ -79,7 +79,8 @@ fw ver   | MiFit ver | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 2.3.0.2 | 3.5.8     | yes  | ? | 46 | 5506158003e04f1632e9948774dac559 | 36639114613677305ccc935234d09ea8
 2.3.0.6 | 3.5.9     | yes  | ? | 46 | 97297cb1b21361df5de6e555fbea4794 | 36639114613677305ccc935234d09ea8
 2.3.0.28 | 4.0.0     | yes  | ? | 47 | fc1d136ee0111bb672ef45dd2fe13764 | e752a9c2c1a038a91994ed2830a108e1
-2.4.0.12 | 4.0.3     | yes  | ? | 49 | a17873ec4046f9e739cf3f7683343af1 | 36a25c1a103c89fb6312993c019f2b22
+2.4.0.12 | 4.0.5     | yes  | ? | 49 | a17873ec4046f9e739cf3f7683343af1 | 36a25c1a103c89fb6312993c019f2b22
+2.4.0.20 | 4.0.7     | yes  | ? | 49 | e78ca23d38afd0d0ab15778f67a09072 | 36a25c1a103c89fb6312993c019f2b22
 
 ## Known Firmware Versions (Mi Band 3 with NFC)
 
