@@ -3,6 +3,7 @@
 * [Preparations](#preparations)
 * [Setup](#setup)
 * [Troubleshooting](#troubleshooting)
+* [GadgetBridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)
 * [[Mi Band 4 Firmware Update]]
 * [Custom watchface](Watchfaces)
