@@ -30,11 +30,11 @@ File previously exported via [export function](#data-export) can be re-imported 
 
 ### Data Auto Export
 
-Gadgetbridge data cab be automatically exported periodically for external backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto export` → `Auto export enabled` → yes.
+Gadgetbridge data cab be automatically exported periodically for external backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto export` → `Auto export enabled` → `Yes`.
 
-Selected name of the exported file and location via `Export location`
+Selected export directory and name of the exported file via `Export location`
 
-Set interval in hours under `Export interval`.
+Set interval period (in hours) via `Export interval`.
 
 ### Extracting CSV Data from the SQLite Database
 
