@@ -1,3 +1,6 @@
+#### When will a new release appear on f-droid 
+
+
 _Unfortunately we have no control on when a new release will appear on f-droid, but there are a few steps you can perform to check by yourself and follow the progress._
 
 The last step we perform to mark the codebase as ready to be released by f-droid, is to add a _tag_ to our codebase. This tag is an information for the f-droid buildbot that a new version is ready, and must be "picked up" by the build bot. This happens automatically, usually within a few hours, but **we have no control over this part of the process**.
