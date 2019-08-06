@@ -1,6 +1,6 @@
-### Contents
-* [[Amazfit Bip status]]
-* [[Getting started]]
+Contents
+* [Amazfit Bip status](#Amazfit Bip status)
+* [Getting started](#Getting-started)
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
 * [Weather information](Weather)
 * [Export of activities](Amazfit-Bip-export-of-activities)
