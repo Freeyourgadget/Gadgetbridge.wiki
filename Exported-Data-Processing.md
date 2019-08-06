@@ -1,14 +1,18 @@
+### Data Export, Merging, Processing...
+
 #### Contents
 
+* [[Data export]]
+* [[Data import]]
 * [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
 * [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
+* [[Merge data from old Gadgetbridge export]]
 * [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
 * [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
 * [View data in external applications](#view-data-in-external-applications)
 
 
-
-### Extracting CSV Data from the SQLite Database
+### Data export
 
 The Gadgetbridge activity database can be exported to SQLite format to extract its data for further analysis.
 
@@ -16,7 +20,14 @@ Under the main menu, go to `Database management`. Exported data will be in the `
 
 For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
 
-This shows how to access the database from Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
+### Data import
+
+File previously exported via [export function](#data-export) can be re-imported back (current data will be overwritten!) by placing the database file into `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
+
+
+### Extracting CSV Data from the SQLite Database
+
+This shows how to access the previously exported database on Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
 
 To list all tables in the database:
 
@@ -55,6 +66,7 @@ sqlite> select * from BASE_ACTIVITY_SUMMARY;
 
 Reference: [SO](http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script).
 
+
 ### Calculate time between Heart Rate samples, in SQL
 
 ```sql
@@ -69,6 +81,26 @@ and HEART_RATE<>255
 ```sql
 select avg(a) from (select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')) as d,sum(STEPS)as a from MI_BAND_ACTIVITY_SAMPLE group by d)
 ```
+
+
+### Merge data from old Gadgetbridge export
+
+You can merge data from previous export (for example another Xiaomi device) into new one by opening your current export and inserting all data from an older file:
+
+Make fresh new export as per [[Data export]] and open it in sqlite3:
+
+`sqlite3 Gadgetbridge`
+
+Open older file with previous data in this sqlite3 instance:
+
+`ATTACH 'Gadgetbridge_old' as old;
+
+Insert old data into fresh backup:
+
+`insert into MI_BAND_ACTIVITY_SAMPLE SELECT * from old.MI_BAND_ACTIVITY_SAMPLE;`
+
+Close sqlite3, make sure to put this fresh Gadgetbridge file back into /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/ and perform [[Data import]].
+
 
 ### Draw charts for year/month/week/day in Python
 
