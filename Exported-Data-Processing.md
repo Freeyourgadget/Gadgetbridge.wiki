@@ -93,7 +93,7 @@ Make fresh new export as per [Data export](#data-export) and open it in sqlite3:
 
 Open older file with previous data in this sqlite3 instance:
 
-`ATTACH 'Gadgetbridge_old' as old;
+`ATTACH 'Gadgetbridge_old' as old;`
 
 Insert old data into fresh backup:
 
