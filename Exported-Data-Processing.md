@@ -1,9 +1,13 @@
 ### Data Export, Import, Merging, Processing...
 
+Make sure to always keep backups of your data. Commands below could be descructive. You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data.
+
+
 #### Contents
 
 * [Data export](#data-export)
 * [Data import](#data-import)
+* [Data Auto export](#data-auto-export)
 * [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
 * [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
 * [Merge data from old Gadgetbridge export](#merge-data-from-old-gadgetbridge-export)
@@ -24,6 +28,13 @@ For this example we'll assume the file to be `/storage/emulated/0/Android/data/n
 
 File previously exported via [export function](#data-export) can be re-imported back (current data will be overwritten!) by placing the database file into `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
 
+### Data Auto Export
+
+Gadgetbridge data cab be automatically exported periodically for external backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto export` → `Auto export enabled` → yes.
+
+Selected name of the exported file and location via `Export location`
+
+Set interval in hours under `Export interval`.
 
 ### Extracting CSV Data from the SQLite Database
 
