@@ -87,7 +87,7 @@ select avg(a) from (select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')
 
 You can merge data from previous export (for example another Xiaomi device) into new one by opening your current export and inserting all data from an older file:
 
-Make fresh new export as per [[Data export]] and open it in sqlite3:
+Make fresh new export as per [Data export](#data-export) and open it in sqlite3:
 
 `sqlite3 Gadgetbridge`
 
@@ -99,7 +99,7 @@ Insert old data into fresh backup:
 
 `insert into MI_BAND_ACTIVITY_SAMPLE SELECT * from old.MI_BAND_ACTIVITY_SAMPLE;`
 
-Close sqlite3, make sure to put this fresh Gadgetbridge file back into /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/ and perform [[Data import]].
+Close sqlite3, make sure to put this fresh Gadgetbridge file back into /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/ and perform [Data import](#data-import).
 
 
 ### Draw charts for year/month/week/day in Python
