@@ -105,7 +105,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 0.1.1.41[2] | 3.4.0.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 37 | 9567,8b05506,0,0, | be8d0cee6ccdc89b00c6696229be2083 | 2a092f2bd12410c587dd6a4b26e7a396 | c426b761147dd871e22fb887a8de630f
 0.1.1.45[2] | 3.4.0.2   | yes    | deep sleep [\[1\]](#fwfootnote1) | 38 | 9567,8b05506,0,0, | 8db0857956bff4446277418ca5a54db8 | b93943ea00af4f1d4d17434a4b3a9c67 | c426b761147dd871e22fb887a8de630f
 
-**1.0.x series**
+**1.x.x series**
 
  fw ver  | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
 ---------|-----------|--------|-------------------|---------|---------|--------|---------|--------
@@ -116,6 +116,9 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 1.1.5.02    | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | 42ded708876938608d0496eac96dc96e | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
 1.1.5.12    | 3.5.8     | yes    | ? | 42 | 15974,e61dd16,126 | a3cf74275f620b562df030a29b070aed | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
 1.1.5.16    | 3.5.9     | yes    | ? | 42 | 15974,e61dd16,126 | 1196c0164f9b313fd58892dcb636f783 | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
+1.1.5.24    | OTA       | yes    | ? | 42 | 15974,e61dd16,126 | 560465755e9ef34a054189e5a8fdeca3 | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652 
+1.1.5.56    | OTA       | yes    | ? | 69 | 18344,eb2f43f,126 | 0d28a72b948d61c562570d240daa86c2 | 5b6990d4733329fd8998f6cad81332d1 | 228366f374fa3cf82a98ddcb0647fbd8 
+
 
 <a name="fwfootnote1">[1]</a>: deep sleep detection does not work properly with Gadgetbridge, see https://github.com/Freeyourgadget/Gadgetbridge/issues/686#issuecomment-343773224
 
