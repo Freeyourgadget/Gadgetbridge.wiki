@@ -9,6 +9,7 @@ In this section you find pages relevant to end-users:
 - interacting with [[Calls and SMS]]
 - [[PebbleKit Android App Compatibility]]: other Pebble companion apps with the known state of their compatibility with Gadgetbridge
 - [[Pebble-2-BTLE-specifics]]
+- [[Miscellaneous Pebble Tips]]
 - [[Pebble Links]]: useful links related to your Pebble
 
 ### Technical docs
