@@ -76,10 +76,12 @@ Congratulations, you did it!
 
 If you encounter problems with Bluetooth discovery try the following steps:
 
-* Toggle Bluetooth OFF and ON, or
- 
-* Reboot your smartphone AND your Mi Band 4 (More->Settings->Reboot)
- 
+* Toggle Bluetooth OFF and ON
+* Reboot your smartphone 
+* your Mi Band 4 (More-> Settings-> Reboot)
+
+<!-- removed pairing tip, at least for now
+
 * Let Android find the Mi Band 4 for you. To do it meet the [preparations](#preparations), then start Gadgetbridge and go to the discovery menu:
 
 [![discovery menu](https://i.imgur.com/wzYeAVKm.png)](https://i.imgur.com/wzYeAVK.png)
@@ -96,5 +98,4 @@ as soon as the device appears:
 
 switch back to the discovery menu in Gadgedbridge. Now you will see the Mi Band 4. Continue as described under [Setup, step 3](#3-after-a-while-your-mi-band-4-should-appear-long-press-on-mi-smart-band-4). Good luck!
 
-
-
+-->
