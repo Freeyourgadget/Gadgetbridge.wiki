@@ -1,19 +1,7 @@
 ### Contents
-* [Pairing/Connecting new device](#pairing-connecting-new-device)
 * [General settings](#general-settings)
 * [Pebble specific settings](#pebble-specific-settings)
 * [Mi Band / Amazfit specific settings](#mi-band--amazfit-specific-settings)
-
-
-
-### Pairing/Connecting new device
-
-* It is NOT necesarry to install the MiFit app at all (except for the [Mi Band 4 pairing procedure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4)).
-* If you have the MiFit app, make sure it is not running. Kill or uninstall it.
-* Unpair the band/watch from the phone's bluetooth.
-* Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
-* Make sure to give Location service permissions to Gadgetbridge.
-* Add your new device to gadgetbridge with the plus button.
 
 
 ### General settings
