@@ -76,6 +76,9 @@ Congratulations, you did it!
 
 If you encounter problems with Bluetooth discovery try the following steps:
 
+* Make sure MiFit is not running
+* Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
+* Make sure that Mi Band 4 is unpaired from the phone
 * Toggle Bluetooth OFF and ON
 * Reboot your smartphone 
 * Reboot your Mi Band 4 (More-> Settings-> Reboot)
