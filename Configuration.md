@@ -1,15 +1,23 @@
 ### Contents
+* [Pairing/Connecting new device]
 * [General settings](#general-settings)
 * [Pebble specific settings](#pebble-specific-settings)
 * [Mi Band / Amazfit specific settings](#mi-band--amazfit-specific-settings)
 
-Tapping the overflow menu in the upper-right of the Gadgetbridge main screen, you get the option to enter configuration:
 
-[![OverflowMenu](https://i.imgur.com/XBZGxkVm.png)](https://i.imgur.com/XBZGxkV.png)  
-<sup>Overflow Menu: Chose to edit settings, debug settings, or exit Gadgetbridge</sup>
+
+### Pairing/Connecting new device
+
+* it is not necesarry to ever install the MiFit app (except for the [MiBand4 prodecure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4))
+* if you have the MiFit app, make sure it is not running. Kill or uninstall it
+* unpair the band/watch from your the phone's bluetooth
+* ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6)
+* make sure to give Location service permissions to Gadgetbridge
+* add your new device to gadgetbridge with the plus button
+
 
 ### General settings
-As we want to configure Gadgetbridge, we obviously choose the first item – which leads us to the screen with general settings:
+As we want to configure Gadgetbridge:
 
 [![GeneralSettings (1)](https://i.imgur.com/AKDMGs0m.png)](https://i.imgur.com/AKDMGs0.png) [![GeneralSettings (2)](https://i.imgur.com/kIm58q3m.png)](https://i.imgur.com/kIm58q3.png) [![GeneralSettings (3)](https://i.imgur.com/3xAZiBcm.png)](https://i.imgur.com/3xAZiBc.png)  
 <sup>The General Settings screen (click images for larger variants)</sup>
