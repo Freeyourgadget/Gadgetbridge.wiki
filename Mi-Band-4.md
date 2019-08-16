@@ -74,7 +74,7 @@ Congratulations, you did it!
 
 ### Troubleshooting
 
-If you encounter problems with Bluetooth discovery try the following steps:
+If you encounter problems with Bluetooth discovery or pairing process, try the following steps:
 
 * Make sure MiFit is not running
 * Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
