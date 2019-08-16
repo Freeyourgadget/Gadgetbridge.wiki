@@ -1,5 +1,5 @@
 ### Contents
-* [#Pairing/Connecting-new-device]
+* [Pairing/Connecting newdevice](#pairing-connecting-new-device)
 * [General settings](#general-settings)
 * [Pebble specific settings](#pebble-specific-settings)
 * [Mi Band / Amazfit specific settings](#mi-band--amazfit-specific-settings)
