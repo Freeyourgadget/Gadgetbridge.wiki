@@ -8,7 +8,7 @@
 
 ### Pairing/Connecting new device
 
-* it is not necesarry to ever install the MiFit app (except for the [MiBand4 prodecure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4))
+* it is NOT necesarry to install the MiFit app at all (except for the [Mi Band 4 pairing procedure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4))
 * if you have the MiFit app, make sure it is not running. Kill or uninstall it
 * unpair the band/watch from your the phone's bluetooth
 * ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6)
