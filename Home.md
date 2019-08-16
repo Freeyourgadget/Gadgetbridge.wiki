@@ -9,5 +9,6 @@ Make sure to get the Gadgetbridge either from [F-Droid](https://f-droid.org/pack
 * Unpair the band/watch from the phone's bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
 * Make sure to give Location service permissions to Gadgetbridge.
-* Add your new device to gadgetbridge with the plus button.
-* Check out the wiki for more details about your general configuration or some specifics about your particular device.
+* Run Gadgedbridge and add new device to Gadgetbridge by pressing the Plus button.
+* After the device has been discovered, follow the instructions.
+* For further information check out the wiki for details about general configuration, some specifics about your particular device or, FAQ or developer info.
