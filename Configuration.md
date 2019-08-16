@@ -8,12 +8,12 @@
 
 ### Pairing/Connecting new device
 
-* it is NOT necesarry to install the MiFit app at all (except for the [Mi Band 4 pairing procedure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4))
-* if you have the MiFit app, make sure it is not running. Kill or uninstall it
-* unpair the band/watch from your the phone's bluetooth
-* ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6)
-* make sure to give Location service permissions to Gadgetbridge
-* add your new device to gadgetbridge with the plus button
+* It is NOT necesarry to install the MiFit app at all (except for the [Mi Band 4 pairing procedure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4)).
+* If you have the MiFit app, make sure it is not running. Kill or uninstall it.
+* Unpair the band/watch from the phone's bluetooth.
+* Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
+* Make sure to give Location service permissions to Gadgetbridge.
+* Add your new device to gadgetbridge with the plus button.
 
 
 ### General settings
