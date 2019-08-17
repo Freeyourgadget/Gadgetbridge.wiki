@@ -33,10 +33,10 @@ sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "se
 
 - kill or uninstall the MiFit app
 - ensure GPS/location services are enabled
-- unpair the band fron your the phone's bluetooth (as per below)
+- unpair the band from your phone's bluetooth (as per below)
 
 
-If you already connected your Mi Band 4 with your phone remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for Android 9 (LineageOS 16):
+If you already connected your Mi Band 4 with your phone remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for LineageOS 16 (Android 9):
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
 
