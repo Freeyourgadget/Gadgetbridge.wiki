@@ -2,6 +2,9 @@ IF YOU WANT TO EDIT THE WIKI, do so on [codeberg.org](https://codeberg.org/Freey
 
 Make sure to get the Gadgetbridge either from [F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) or by compiling it yourself.
 
+### Obtaining Gadgetbridge
+Our official release channel is F-Droid, so you should **install the app [from there](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge).** An unofficial version is available [at Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) if you insist. Please see #480 for some background.
+
 ### Pairing/Connecting new device
 
 * It is NOT necesarry to install the MiFit app at all (except for the [Mi Band 4 pairing procedure](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Mi-Band-4)).
