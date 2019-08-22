@@ -3,7 +3,7 @@ IF YOU WANT TO EDIT THE WIKI, do so on [codeberg.org](https://codeberg.org/Freey
 Make sure to get the Gadgetbridge either from [F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) or by compiling it yourself.
 
 ### Obtaining Gadgetbridge
-Our official release channel is F-Droid, so you should **install the app [from there](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge).** An unofficial version is available [at Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) if you insist. Please see #480 for some background.
+Our official release channel is F-Droid, so you should **install the app [from there](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge).** An unofficial version is available [at Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) if you insist, but *not supported by us.* Please see #480 for some background.
 
 ### Pairing/Connecting new device
 
