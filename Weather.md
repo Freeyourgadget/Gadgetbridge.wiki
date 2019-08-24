@@ -7,7 +7,20 @@ Look for "Weather notification" in F-droid or [download it from F-droid website]
 
 ![weather notification app settings](https://i.imgur.com/AeWeT5Z.png)
 
-Now, enjoy the weather on your Bip!
+## Summary
+
+- keep Weather Location settings (CM/LOS) in Gadgetbridge empty
+- install Weather Notification app
+- Configure Weather Notifications app:
+ - set location via GPS or manually
+ - enable Gadgetbridge skin
+ - enable weather notifications
+- open up top notification on phone, select Weather Notification
+- refresh the weather
+- check on your device: weather should be shown
+
+
+Now, enjoy the weather on your device!
 
 ## Other weather providers for Android
-To use the weather function in LineageOS/Cyanogenmod, simply install a weather provider from https://download.lineageos.org/extras and set the weather location withing Gadgetbridge's settings
+To use the weather function in LineageOS/Cyanogenmod, simply install a weather provider from https://download.lineageos.org/extras and set the Weather Location within Gadgetbridge's settings.
