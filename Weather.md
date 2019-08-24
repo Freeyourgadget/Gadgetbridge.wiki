@@ -9,15 +9,15 @@ Look for "Weather notification" in F-droid or [download it from F-droid website]
 
 ## Summary
 
-- keep Weather Location settings (CM/LOS) in Gadgetbridge empty
-- install Weather Notification app
-- Configure Weather Notifications app:
- - set location via GPS or manually
- - enable Gadgetbridge skin
- - enable weather notifications
-- open up top notification on phone, select Weather Notification
-- refresh the weather
-- check on your device: weather should be shown
+* keep Weather Location settings (CM/LOS) in Gadgetbridge empty
+* install Weather Notification app
+* Configure Weather Notifications app:
+  * set location via GPS or manually
+  * enable Gadgetbridge skin
+  * enable weather notifications
+* open up top notification on phone, select Weather Notification
+* refresh the weather
+* check on your device: weather should be shown
 
 
 Now, enjoy the weather on your device!
