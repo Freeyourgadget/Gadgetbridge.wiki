@@ -1,9 +1,15 @@
 IF YOU WANT TO EDIT THE WIKI, do so on [codeberg.org](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki) . The wiki on github.com is a read-only mirror, as is the git repo itself. Issues and PRs will move to codeberg summer 2019, if you want your issue/PR comments migrated properly, please create a codeberg acount before we will migrate.
 
-Make sure to get the Gadgetbridge either from [F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) or by compiling it yourself.
-
 ### Obtaining Gadgetbridge
-Our official release channel is F-Droid, so you should **install the app [from there](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge).** An unofficial version is available [at Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) if you insist, but *not supported by us and often not up-to-date.* Please see #480 for some background.
+There are multiple ways to get Gadgetbridge:
+
+* Official release channel is done via [F-Droid](https://f-droid.org/en/), see listing for [Gadgetbridge](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) and we encourage you to install the app through there. This will ensure timely updates and signed packages which are verifiably built from the published source code.
+
+* If you do not have F-Droid installed/cannot install it, you can download official, signed Gadgetbridge apks from the [Gadgetbridge](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) listing page and side-load them into your device. You then have to take care of updating yourself.
+
+* You can build Gadgetbridge from source code.
+
+* There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team, it has not been updated in a long time and there is no way to verify if the source code hasn't been modified in any malicious way. Please see [#480](https://github.com/Freeyourgadget/Gadgetbridge/issues/480) for some background and explanation on why a privacy minded Gadgetbridge application will not publish into the Play Store.
 
 ### Pairing/Connecting new device
 
