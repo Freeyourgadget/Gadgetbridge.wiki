@@ -6,6 +6,7 @@ Contents
 * [Weather information](Weather)
 * [Export of activities](Amazfit-Bip-export-of-activities)
 * [Custom watchface](Watchfaces)
+* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
 ## Amazfit Bip status
 
