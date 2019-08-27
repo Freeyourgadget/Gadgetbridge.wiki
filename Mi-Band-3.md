@@ -2,4 +2,5 @@
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [[Mi Band 3 Firmware Update]]
 * [Weather information](Weather)
+* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
