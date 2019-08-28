@@ -1,6 +1,7 @@
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [[Mi Band 2 Firmware Update]]
 * [[Mi Band 2 HMZK Font Format]]
+* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
 ## Fonts
 
