@@ -10,4 +10,4 @@ Gadgetbridge has support for the following watches from the Huami/Mi Band family
 - [[Mi Band 4]]
 - [[Amazfit-Bip]]
 - [[Amazfit-Cor]]
-- [[Amazfit-Cor2]]
+- [[Amazfit-Cor-2]]
