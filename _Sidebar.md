@@ -8,7 +8,7 @@
 
 **Device Related**
  - [[Pebble]]
- - [[Huami devices]]
+ - [Huami devices](Mi-Band)
     - [[Mi Band 1]]
     - [[Mi Band 2]]
     - [[Mi Band 3]]
