@@ -12,6 +12,6 @@ Some example known apps to work with these data:
 - [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox)
 
 
-### Here is how you can see you HR in BLE Explorer
+### Here is how you can see your HR in BLE Explorer
 
 Once the sharing is enabled and activity is started on the device (or status screen on Bip is used) live data is visible in BLE Explorer, in the Heartrate section, first line (the 00002a37... characteristics). You must enable the notify toggle. GB does not need to run nor be connected anymore, the sensor remains available but you must keep the activity running, for fresh data to be sent.
