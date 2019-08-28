@@ -1,7 +1,13 @@
-The Mi Band line of watches are manufactured by Xiaomi, based out of China. 
+## Mi Band/Huami devices
 
-Gadgetbridge has support for the following watches from the Mi Band family:
+The Mi Band line of watches are manufactured by Huami for Xiaomi. In some places, these devices still have the Huami name (Huami Amazfit Bip) etc.
+
+Gadgetbridge has support for the following watches from the Huami/Mi Band family:
+
 - [[Mi Band 1]]
 - [[Mi Band 2]]
 - [[Mi Band 3]]
 - [[Mi Band 4]]
+- [[Amazfit-Bip]]
+- [[Amazfit-Cor]]
+- [[Amazfit-Cor2]]
