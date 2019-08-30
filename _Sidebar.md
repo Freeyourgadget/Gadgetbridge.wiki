@@ -2,9 +2,9 @@
 ----
 **General**
  - [[Home]]
- - [ReadMe](../tree/master/README.md)
+ - [ReadMe](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/README.md)
  - [[Configuration]]
- - [ChangeLog](../tree/master/CHANGELOG.md)
+ - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
 
 **Device Related**
  - [[Pebble]]
