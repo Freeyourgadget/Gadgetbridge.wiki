@@ -24,4 +24,4 @@ Install  Weather notification [link on F-droid website](https://f-droid.org/en/p
 
 ## Install and configure OpenWeatherProvider
 
-To use the weather function in LineageOS/CyanogenMod, simply install the OpenWeatherProvider (already installed on CM/LOS 14 and older) from https://download.lineageos.org/extras and configure the cLock widget. Then, set the Weather Location within Gadgetbridge's settings.
+To use the weather function in LineageOS/CyanogenMod, simply install the OpenWeatherProvider (already installed on CM/LOS 14 and older) from https://download.lineageos.org/extras and configure the cLock widget. To configure the cLock widget you must register and get the API key from https://openweathermap.org/. Set your API key under *Apps->Clock->Widget Settings->Weatherpanel->Weather source->OpenWeatherMap* and location (from GPS, or as custom location under *Apps->Clock->Widget Settings->Weatherpanel->Use custom location*).
