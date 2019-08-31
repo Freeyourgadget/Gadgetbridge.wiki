@@ -5,6 +5,7 @@ In this section you find pages relevant to end-users:
 - [[Pebble Firmware updates]]: firmware downloads for Pebble devices
 - [[Pebble Language Packs]]: language pack download and installation
 - [[Pebble Watchfaces]]: apps on your Pebble (aka Watchfaces), where to find, how to use/manage, known issues/limitations
+- [Weather information](Weather)
 - [[Pebble System Apps]]: pre-installed system apps supported via Gadgetbridge
 - interacting with [[Calls and SMS]]
 - [[PebbleKit Android App Compatibility]]: other Pebble companion apps with the known state of their compatibility with Gadgetbridge
