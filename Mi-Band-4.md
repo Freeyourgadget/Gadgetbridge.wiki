@@ -30,6 +30,8 @@ sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "se
 
 **NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)!
 
+On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
+
 ### Preparations
 
 - kill or uninstall the MiFit app
