@@ -19,11 +19,11 @@ Exported GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbr
 You can view the GPX file with for example these FLOSS applications:
 
 - on mobile:
- - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
- - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+   - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
+   - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
 
 - on desktop:
- - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
+   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
 
 
 ## Not supported features
