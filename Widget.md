@@ -15,4 +15,4 @@ Actions upon tap to:
 * Tap on device name requests data re-sync and if not connected, attempts to reconnect first
 
 
-![schematics](widget_description.png)
+![schematics](images/widget_description.png)
