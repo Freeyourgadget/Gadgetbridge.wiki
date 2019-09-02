@@ -5,7 +5,7 @@
  - [ReadMe](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/README.md)
  - [[Configuration]]
  - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
- - [[Gadgetbridge-Widgets]]
+ - [[Widget]]
 
 **Device Related**
  - [[Pebble]]
