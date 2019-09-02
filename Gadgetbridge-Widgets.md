@@ -1,9 +1,15 @@
-### Widget
+### Gadgetbridge Widgets
 
-#### Zzz
-There are two widgets in Gadgetbridge. The simple Zzz widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you.
+There are two widgets in Gadgetbridge:
 
-#### Main Widget
+* [[#Zzz widget]] for quick alarm setting
+* [[#Main widget]] which shows current step count, sleep hours, status and allows alarm settings too
+
+#### Zzz widget
+
+The Zzz widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you.
+
+#### Main widget
 
 It shows current step count, sleep hours and battery level/or status if not connected (Not connected/Connecting...). 
 
