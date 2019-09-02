@@ -22,4 +22,4 @@ The widget provides quick access to several actions:
 * Long tap the widget to resize it
 
 
-![schematics](https://i.imgur.com/FIWSIK6.png)
+![widget schema](widget_description.png "Widget Actions")
