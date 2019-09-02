@@ -2,8 +2,8 @@
 
 There are two widgets in Gadgetbridge:
 
-* [[Zzz widget]] for quick alarm setting
-* [[Main widget]] which shows current step count, sleep hours, status and allows alarm settings too
+* ([Zzz widget](#zzz-widget)) for quick alarm setting
+* ([Main widget](#main-main)) which shows current step count, sleep hours, status and allows alarm settings too
 
 #### Zzz widget
 
