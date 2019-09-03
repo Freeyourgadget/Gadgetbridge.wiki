@@ -24,6 +24,10 @@ Under the main menu, go to `Database management`. Exported data will be in the `
 
 For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
 
+Some Android versions might not have yet created the `/storage/emulated/0`, resulting in GB error saying, 'Cannot find export path'. This was probably because there was no /storage/sdcard0/ directory. After inserting external storage and tried exporting, Android probably created the `/storage/sdcard0/` directory. `/storage/sdcard0/` is still in local storage.
+
+
+
 ### Data import
 
 File previously exported via [export function](#data-export) can be re-imported back (current data will be overwritten!) by placing the database file into `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
@@ -166,4 +170,10 @@ c.close()
 ### View data in external applications
 
 * [GadgetStats](https://github.com/tomthe/gadgetStats) is a Companion app for Gadgetbridge, developed with Ionic.
+* [miband2_analysis ](https://framagit.org/chabotsi/miband2_analysis)
+*
 
+#### Original MiBand data analysis, only for reference here:
+
+* https://rstudio-pubs-static.s3.amazonaws.com/178074_8a8f987bb4c047fdb13cbafc81cca58d.html
+* https://github.com/ckesc/miband_analytics
