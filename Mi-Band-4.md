@@ -46,29 +46,29 @@ If you already connected your Mi Band 4 with your phone remove it from Android B
 
 ### Setup
 
-###### 1. Once you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the home screen and tap "(+)":
+#### 1. Once you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the home screen and tap "(+)":
 
 [![main menu](https://i.imgur.com/Q3sSXe7m.png)](https://i.imgur.com/Q3sSXe7.png)
 
-###### 2. Allow acces to location services (required since Android 6) and Bluetooth. Start discovery:
+#### 2. Allow acces to location services (required since Android 6) and Bluetooth. Start discovery:
 
 [![allow location services](https://i.imgur.com/ukl6uEnm.png)](https://i.imgur.com/ukl6uEn.png) [![allow Bluetooth](https://i.imgur.com/HyC8S1Zm.png)](https://i.imgur.com/HyC8S1Z.png) [![start discovery](https://i.imgur.com/9VeoF33m.png)](https://i.imgur.com/9VeoF33.png)
 
-###### 3. After a while, your Mi Band 4 should appear. Long press on "Mi Smart Band 4":
+#### 3. After a while, your Mi Band 4 should appear. Long press on "Mi Smart Band 4":
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png)
 
-###### 4. Scroll down, tap "Auth Key" and enter your own key
+#### 4. Scroll down, tap "Auth Key" and enter your own key
 
 **IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`)
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
 
-###### 5. Go back and tap on "Mi Smart Band 4". Pairing should start now:
+#### 5. Go back and tap on "Mi Smart Band 4". Pairing should start now:
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png) [![pairing](https://i.imgur.com/E2svdjTm.png)](https://i.imgur.com/E2svdjT.png)
 
-###### 6. After successful connection you will see your Mi Band 4 on the home screen.
+#### 6. After successful connection you will see your Mi Band 4 on the home screen.
 
 [![successful](https://i.imgur.com/bWiKpdKm.png)](https://i.imgur.com/bWiKpdK.png)
 
