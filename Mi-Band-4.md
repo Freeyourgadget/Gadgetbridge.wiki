@@ -58,9 +58,9 @@ If you already connected your Mi Band 4 with your phone remove it from Android B
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png)
 
-#### 4. Scroll down, tap "Auth Key" and enter your own key
+#### 4. Scroll down, tap "Auth Key" and enter your own key. Do NOT hit Enter.
 
-**IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`)
+**IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key.
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
 
@@ -82,7 +82,8 @@ If you encounter problems with Bluetooth discovery or pairing process, try the f
 
 * Make sure MiFit is not running
 * Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
-* Make sure that Mi Band 4 is unpaired from the phone
+* Do not press Enter key when typing the key
+* Make sure that Mi Band 4 is unpaired from the phone's Bluetooth
 * Toggle Bluetooth OFF and ON
 * Reboot your smartphone 
 * Reboot your Mi Band 4 (More-> Settings-> Reboot)
