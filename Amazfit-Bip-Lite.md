@@ -9,4 +9,4 @@ Contents
 
 ## Pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, Mi Band 4 is known to be the first device with this enabled from the beggining, Amazefit Bip from firmware version 1.1.6 requires the same. Read page [Server based pairing](Huami-Server-Pairing) for further details.
+New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, Mi Band 4 is known to be the first device with this enabled from the beggining, Amazfit Bip from firmware version 1.1.6 requires the same. Read page [Server based pairing](Huami-Server-Pairing) for further details.
