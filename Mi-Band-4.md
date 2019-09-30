@@ -1,5 +1,5 @@
 ### Contents
-* [Pairing](Server-Based-Pairing)
+* [Pairing](Huami Server Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)
 * [[Mi Band 4 Firmware Update]]
