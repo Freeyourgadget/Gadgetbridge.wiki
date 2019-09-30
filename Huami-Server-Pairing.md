@@ -3,12 +3,6 @@
 * [Preparations](#preparations)
 * [Setup](#setup)
 * [Troubleshooting](#troubleshooting)
-* [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
-* [Weather information](Weather)
-* [[Mi Band 4 Firmware Update]]
-* [Custom watchface](Watchfaces)
-* [[Starting Activity from the band]]
-* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
 ### Server based pairing
 
@@ -25,7 +19,7 @@ On **rooted** phone you may grab the key from MiFit database which means that yo
 
 - install MiFit
 - create an account
-- pair the band
+- pair the band/watch
  
 Then, execute the following command in a root shell terminal:
 
@@ -33,24 +27,24 @@ Then, execute the following command in a root shell terminal:
 sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
 
-**NOTICE:** Every time you hard reset the band, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)!
+**NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit, the pairing key will be invalidated and you must make new pairing in MiFit app.
 
 On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
 
 ### Preparations
 
+- do not unpair the band/watch from MiFit
 - kill or uninstall the MiFit app
 - ensure GPS/location services are enabled
-- unpair the band from your phone's bluetooth (as per below)
+- unpair the band/watch from your phone's bluetooth (as per below)
 
-
-If you already connected your Mi Band 4 with your phone remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for LineageOS 16 (Android 9):
+If you already connected your band/watch with your phone, remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for LineageOS 16 (Android 9):
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
 
 ### Setup
 
-#### 1. Once you own your unique key for your Mi Band 4 and [preparations](#preparations) are done start Gadgetbridge, go to the home screen and tap "(+)":
+#### 1. Once you own your unique key for your band/watch and [preparations](#preparations) are done, start Gadgetbridge, go to the home screen and tap "(+)":
 
 [![main menu](https://i.imgur.com/Q3sSXe7m.png)](https://i.imgur.com/Q3sSXe7.png)
 
@@ -58,21 +52,21 @@ If you already connected your Mi Band 4 with your phone remove it from Android B
 
 [![allow location services](https://i.imgur.com/ukl6uEnm.png)](https://i.imgur.com/ukl6uEn.png) [![allow Bluetooth](https://i.imgur.com/HyC8S1Zm.png)](https://i.imgur.com/HyC8S1Z.png) [![start discovery](https://i.imgur.com/9VeoF33m.png)](https://i.imgur.com/9VeoF33.png)
 
-#### 3. After a while, your Mi Band 4 should appear. Long press on "Mi Smart Band 4":
+#### 3. After a while, your band/watch should appear. Long press on "*Device name*", for example "*Mi Smart Band 4*":
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png)
 
-#### 4. Scroll down, tap "Auth Key" and enter your own key. Do NOT hit Enter.
+#### 4. Scroll down, tap "Auth Key" and enter your own key. Do NOT hit Enter/Return key.
 
 **IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key.
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
 
-#### 5. Go back and tap on "Mi Smart Band 4". Pairing should start now:
+#### 5. Go back and tap on "*Device name*", for example "*Mi Smart Band 4*". Pairing should start now:
 
 [![found device](https://i.imgur.com/73Wgm0Jm.png)](https://i.imgur.com/73Wgm0J.png) [![pairing](https://i.imgur.com/E2svdjTm.png)](https://i.imgur.com/E2svdjT.png)
 
-#### 6. After successful connection you will see your Mi Band 4 on the home screen.
+#### 6. After successful connection you will see your band/watch on the home screen.
 
 [![successful](https://i.imgur.com/bWiKpdKm.png)](https://i.imgur.com/bWiKpdK.png)
 
@@ -85,12 +79,13 @@ Congratulations, you did it!
 If you encounter problems with Bluetooth discovery or pairing process, try the following steps:
 
 * Make sure MiFit is not running
+* Make sure you did not unpair your band/watch from MiFit
 * Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
-* Do not press Enter key when typing the key
-* Make sure that Mi Band 4 is unpaired from the phone's Bluetooth
+* Do not press Enter/Return key when typing the key
+* Make sure that band/watch is unpaired from the phone's Bluetooth
 * Toggle Bluetooth OFF and ON
 * Reboot your smartphone 
-* Reboot your Mi Band 4 (More-> Settings-> Reboot)
+* Reboot your band/watch (More-> Settings-> Reboot)
 
 <!-- removed pairing tip, at least for now
 
