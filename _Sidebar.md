@@ -15,6 +15,7 @@
     - [[Mi Band 3]]
     - [[Mi Band 4]]
     - [[Amazfit Bip]]
+    - [[Amazfit Bip Lite]]
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
  - [[HPlus]]
