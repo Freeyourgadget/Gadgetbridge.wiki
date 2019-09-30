@@ -1,8 +1,5 @@
 ### Contents
-* [Pairing](#Server-Based-Pairing)
-* [Preparations](#preparations)
-* [Setup](#setup)
-* [Troubleshooting](#troubleshooting)
+* [Pairing](Server-Based-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)
 * [[Mi Band 4 Firmware Update]]
