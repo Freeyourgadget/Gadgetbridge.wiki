@@ -1,5 +1,5 @@
 Contents
-* [Pairing](#pairing)
+* [Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)
 * [Export of activities](Amazfit-Bip-export-of-activities)
