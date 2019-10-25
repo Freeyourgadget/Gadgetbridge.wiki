@@ -1,4 +1,4 @@
-Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for weather information without requiring the INTERNET permission for itself, so it needs the help of a *weather provider* on your Android device.
+Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
 
 ## Weather providers
 * Most commonly, you need to install and configure Weather notification, instructions [here](#install-and-configure-weather-notification). 
@@ -24,4 +24,13 @@ Install  Weather notification [link on F-droid website](https://f-droid.org/en/p
 
 ## Install and configure OpenWeatherProvider
 
-To use the weather function in LineageOS/CyanogenMod, simply install the OpenWeatherProvider (already installed on CM/LOS 14 and older) from https://download.lineageos.org/extras and configure the cLock widget. To configure the cLock widget you must register and get the API key from https://openweathermap.org/. Set your API key under *Apps->Clock->Widget Settings->Weatherpanel->Weather source->OpenWeatherMap* and location (from GPS, or as custom location under *Apps->Clock->Widget Settings->Weatherpanel->Use custom location*).
+To use the weather function in LineageOS/CyanogenMod, simply install the OpenWeatherProvider (already installed on CM/LOS 14 and older) from https://download.lineageos.org/extras and configure the cLock widget.
+
+To configure the cLock widget you must register and get the API key from https://openweathermap.org/. 
+
+Set your API key under: *Apps->Clock->Widget Settings->Weatherpanel->Weather source->OpenWeatherMap* 
+and also set location either from GPS, or as custom location under:  *Apps->Clock->Widget Settings->Weatherpanel->Use custom location*)
+
+Then, finally also set a location (does need to be the same as above) in the Gadgetbridge weather settings. The location set in cLock and Gadgetbridge are independent, we cannot query the location from cLock.
+
+
