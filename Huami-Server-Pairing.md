@@ -6,7 +6,7 @@
 
 ### Server based pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4** and **Amzfit Bip Lite** are known to be the first device with this enabled from the beggining.
+New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Amzfit Bip Lite** and **Amzfit GTS** are known to be the first device with this enabled from the beggining.
 
 ### Requirements
 
