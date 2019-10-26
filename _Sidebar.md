@@ -18,6 +18,7 @@
     - [[Amazfit Bip Lite]]
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
+    - [[Amazfit GTS]]
  - [[HPlus]]
  - [[MyKronoz ZeTime]]
  - [[Casio]]
