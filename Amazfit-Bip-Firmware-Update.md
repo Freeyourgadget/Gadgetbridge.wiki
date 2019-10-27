@@ -2,10 +2,19 @@
 
 This page is about the Amazfit Bip (1), Model A1608.
 
-This feature **has the potential to brick your Amazfit Bip**! That said, this has never happened to any of the developers through flashing, but remember **you're doing this at your own risk**. However we had one brick caused by the faulty beta firmware 0.1.0.51 [\[3\]](#fwfootnote3).
+This feature **has the potential to brick your Amazfit Bip**! That said, this has never happened to any of the developers through flashing, but remember **you're doing this at your own risk**. However we had one brick caused by the faulty beta firmware 0.1.0.51 [\[3\]](#fwfootnote3). Over the air update. 
+
 
 ## Getting the firmware
-Since we may not distribute the firmware, you have to do a little work. You need to find and download a Mi Fit APK file. There is an APK Mirror Web site that might help you find Mi Fit. Extract the downloaded .apk file with "unzip", and you will find an `assets/` directory containing `*.fw` files, among others. As of Mi Fit 4.0.1, the apk dropped all included fimware files except for Mi Bands, Shoes and Scales, resulting in OTA (over the air) firmware distribution. This means that you will need to search for the files online, amazfitwatchfaces can be one of the sources (be aware - i am intentionaly not adding a link here).
+
+Since we may not distribute the firmware, you have to do a little work. You need to find and download a Mi Fit APK file. There is an APK Mirror Web site that might help you find Mi Fit. Extract the downloaded .apk file with "unzip", and you will find an `assets/` directory containing `*.fw` files, among others. As of Mi Fit 4.0.1, the apk dropped all included fimware files except for Mi Bands, Shoes and Scales, resulting in OTA.
+
+## OTA
+
+Over the Air update.
+
+As of Mi Fit 4.0.1, the apk dropped all included fimware files except for Mi Bands, Shoes and Scales, resulting in OTA (over the air) firmware distribution. This means that you will need to search for the files online, amazfitwatchfaces can be one of the sources (be aware - i am intentionaly not adding a link here). During OTA, Mi Fit stores the update files temporarily in `/data/data/com.xiaomi.hm.health/files/firmware/xx` directory.
+
 
 The Amazfit Bip requires the  `Mili_chaohu.*` files. For **tested versions** and **known issues** check [below](#known-firmware-versions).
 
