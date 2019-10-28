@@ -13,6 +13,7 @@ Make sure to always keep backups of your data. Commands below could be descructi
 * [Merge data from old Gadgetbridge export](#merge-data-from-old-gadgetbridge-export)
 * [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
 * [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
+* [Import data from MiFit](#import-data-from-mifit)
 * [View data in external applications](#view-data-in-external-applications)
 
 
