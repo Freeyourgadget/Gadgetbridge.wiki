@@ -172,13 +172,21 @@ c.close()
 
 1) get your MiFit data via GDPR data request, either from Mifit or via this [URL](https://account.xiaomi.com/pass/serviceLogin?callback=https%3A%2F%2Faccount.xiaomi.com%2Fsts%2Foauth%3Fsign%3D7QjKYjTipB1s7OliGXsWt1OL9sE%253D%26followup%3Dhttps%253A%252F%252Faccount.xiaomi.com%252Foauth2%252Fauthorize%253Fskip_confirm%253Dfalse%2526client_id%253D428135909242707968%2526pt%253D1%2526redirect_uri%253Dhttps%25253A%25252F%25252Fapi-mifit-cn.huami.com%25252Fhuami.health.loginview.do_not%2526_locale%253Dde_DE%2526response_type%253Dcode%2526scope%253D1%25252016001%25252020000%2525206000%2526_sas%253Dtrue%26sid%3Doauth2.0&sid=oauth2.0&lsrp_appName=In%20%24%7BMi%20Fit%7D%24%20%C3%BCber%20das%20Mi-Konto%20anmelden&_customDisplay=20&scope=1%206000%2016001&_locale=de_DE&_ssign=2%26V1_oauth2.0%266qHWjGF3kaRWOWCGQdM8gIt6lR8%3D
 ).
+
 2) make an export of database in Gadgetbridge (make an extra backup of this exported database)
+
 3) unzip received MiFit data and place the .csv files into a single folder (see list of required files below)
+
 4) put exported Gadgetbridge database file into the same folder
+
 5) put this script into the same folder
+
 6) either remove "numbers" from the .csv file names, or rename the xxx_file_name variables below
+
 7) you may need to edit device_id and user_id. for most people (with one device) this will remain as is below
+
 8) run this script with python3: `python import_from_mifit.py`
+
 9) re-import the updated Gadgetbridge database file to GB
 
 
