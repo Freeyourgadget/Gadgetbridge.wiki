@@ -14,9 +14,9 @@ To set up your band/watch with Gadgetbridge you need Gadgetbridge > 0.35.0 and a
 
 #### Obtaining unique key
 
-On **rooted** phone you may grab the key from MiFit database which means that you must:
+On **rooted** phone you may grab the key from MiFit/Amazfit database which means that you must:
 
-- install MiFit (Amazfit GTS --> Amazfit)
+- install MiFit (for Amazfit GTS install Amazfit)
 - create an account
 - pair the band/watch
  
