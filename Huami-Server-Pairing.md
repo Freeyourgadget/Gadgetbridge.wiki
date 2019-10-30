@@ -16,14 +16,19 @@ To set up your band/watch with Gadgetbridge you need Gadgetbridge > 0.35.0 and a
 
 On **rooted** phone you may grab the key from MiFit database which means that you must:
 
-- install MiFit
+- install MiFit (Amazfit GTS --> Amazfit)
 - create an account
 - pair the band/watch
  
 Then, execute the following command in a root shell terminal:
 
+##### for Mi Band 4, Amzfit Bip Lite and Amzfit GTR
 ```
 sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
+```
+##### for Amazfit GTS
+```
+sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
 
 **NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit, the pairing key will be invalidated and you must make new pairing in MiFit app.
