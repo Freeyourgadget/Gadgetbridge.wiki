@@ -1,10 +1,7 @@
 Contents
-* [Pairing](Huami-Server-Pairing)
+* [Getting started](#getting-started)
+* [Pairing](#pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
-* [Export of activities](Amazfit-export-of-activities)
-
-## Pairing
-
-New devices and older devices with updated firmware require server based pairing.
-This means that the manufacturer's application must be used for the initial pairing. At the moment the coupling via the MiFit App is not possible, but the Amazfit App must be used for this.
-**Read page [Server based pairing](Huami-Server-Pairing) for further details.**
+* [Weather information](Weather)
+* [Export of activities](Amazfit-Bip-export-of-activities)
+* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
