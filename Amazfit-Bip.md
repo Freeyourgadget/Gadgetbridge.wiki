@@ -5,7 +5,7 @@ Contents
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
 * [Weather information](Weather)
-* [Export of activities](Amazfit-Bip-export-of-activities)
+* [Export of activities](Amazfit-export-of-activities)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
