@@ -19,6 +19,7 @@
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
     - [[Amazfit GTR]]
+    - [[Amazfit GTS]]
  - [[HPlus]]
  - [[MyKronoz ZeTime]]
  - [[Casio]]
