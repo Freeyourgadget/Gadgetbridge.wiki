@@ -14,7 +14,7 @@ Steps to follow:
 
 * Install Gadgetbridge
 * If you had your watch previously paired to your phone's bluetooth, make sure to unpair it first.
-* When starting Gadgetbridge the first time, it will automatically attempt to discover and pair your Amazfit Bip. When your Bip notifies the pairing process, tap it quickly a few times in a row to confirm the pairing.
+* When starting Gadgetbridge the first time, it will automatically attempt to discover and pair your device. When your band/watch notifies the pairing process, tap it quickly a few times in a row to confirm the pairing.
 
 
 ## Pairing
