@@ -9,6 +9,8 @@ Currently, this is available in MiBand 2 and Amazfit Bip. (know about mode? Plea
 * Set Enable button action to ✔️
 * Button press count - set to your desired number of consequent presses.
 
+Unless other options are edited, this will result in emitting an Android  broadcast message: `nodomain.freeyourgadget.gadgetbridge.mibandButtonPressed` with a parameter `button_id` **1**.
+
 ### Easer
 
 To make use of these, you need to now catch the sent broadcast message and trigger an action. You need an app to do this, you can install [Easer](https://search.f-droid.org/?q=easer)
@@ -27,3 +29,11 @@ This example shows how to make play/pause toggle:
     * Event: select Broadcast
 
 * _Profit ;)_
+
+**Note:** "Toggle Play/Pause" will hang up a phone call.
+
+
+
+### Advanced configuration
+
+By setting a combination of `Button press count` and `Delay after button action` , the broadcast argument `button_id` can get different values.

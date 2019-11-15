@@ -8,6 +8,7 @@ Contents
 * [Export of activities](Amazfit-export-of-activities)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
+* [Button Actions](Huami-Button-Actions)
 
 ## Amazfit Bip status
 
