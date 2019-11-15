@@ -1,7 +1,7 @@
 ## Configurable button events
 
 Some devices offer a button press to be recognized in the Gadgetbridge and allow assigning actions to these presses.
-Currently, this is available in MiBand 2 and Amazfit Bip. (know about mode? Please help with edits).
+Currently, this is available in MiBand 2, Amazfit Bip and Amazfit Bip Lite. (know about mode? Please help with edits).
 
 ### Gadgetbridge configuration:
 
