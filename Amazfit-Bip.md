@@ -22,6 +22,7 @@ This device acts almost like the Mi Band 2, and almost all features that work on
 * Full text notifications with icons
 * Export of activities with GPS and HR data
 * Flash new watchfaces (with the firmware update tool)
+* Use button for actions
 
 ### Features that work on Mi Band 2 but not on the Bip:
 
