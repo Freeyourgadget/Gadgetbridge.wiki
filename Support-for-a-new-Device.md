@@ -6,4 +6,4 @@ We do encourage and support the implementation for new devices.
 
 When requesting support for a new device, please add the label `device request` to it. If you found documentation or even a specification about the protocol, please reference it. Such documentation very much increases the probability of supporting the device in question with Gadgetbridge.
 
-If you want to learn how to add support for a new device, head over to https://github.com/Freeyourgadget/Gadgetbridge/wiki/New-Device-Tutorial
+If you want to learn how to add support for a new device, head over to https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/New-Device-Tutorial
