@@ -2,6 +2,7 @@
 * [Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)
+* [Alarms](Huami-Alarms)
 * [[Mi Band 4 Firmware Update]]
 * [Custom watchface](Watchfaces)
 * [[Starting Activity from the band]]
