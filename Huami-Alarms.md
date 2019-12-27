@@ -5,7 +5,7 @@
 
 ### Alarms database syncing
 
-As of (probably 0.40.1), the Alarm database is updated during Bluetooth connect. Only alarms' status can be retrieved, but not their times.
+As of (probably 0.40.1), the Alarm database is updated during Bluetooth connect - information about alarms is pulled from the band/watch. Only alarms' status can be retrieved, but not their times.
 
 
 ### Enabling/disabling alarms in the gadget
