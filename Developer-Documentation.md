@@ -15,7 +15,7 @@ sudo apt-get install java-1.8.0-openjdk-amd64 git adb
 
 ## Getting the code
 ```
-git clone https://github.com/Freeyourgadget/Gadgetbridge.git
+git clone https://codeberg.org/Freeyourgadget/Gadgetbridge.git
 ```
 (after you did that once, you can use `git pull` to get the newest Gadgetbridge code)
 
