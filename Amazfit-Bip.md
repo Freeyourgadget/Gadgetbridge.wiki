@@ -5,6 +5,7 @@ Contents
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
+* [BipOS](Amazfit-Bip-OS)
 * [Weather information](Weather)
 * [Export of activities](Amazfit-export-of-activities)
 * [Custom watchface](Watchfaces)
