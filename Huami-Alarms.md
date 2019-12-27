@@ -16,3 +16,8 @@ As of (probably 0.40.1), when alarms are enabled/disabled on the device, info is
 ### Enabled/disabled/unused alarms in Gadgetbridge
 
 Alarms disabled via Gadgetbride are also sent to the device, which can make it a bit confussing and cluttered especially on smaller screen bands (MB3, MB4...), but it is beneficial on devices, where alarms can be enabled/disabled on the device itself (Bip, MB4). So as of (probably  0.40.1, the code is in the master at the moment), alarms can be set as *unused*, via **long tap** on the alarm in the alarm list.
+
+#### Known limitations
+
+When the Alarms activity in Gadgetbridge is open and some changes are done to the Alarms on the watch, the Alarms activity is not being updated.... so if you open the Alarms screen in Gadgetbridge and make changes AND at the same you edit alarms on the device, upon leaving the Alarms screen in Gadgetbridge, the watch/band will be updated/overwritten by the info from Gadgetbridge.
+
