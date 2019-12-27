@@ -13,7 +13,7 @@ As of (probably 0.40.1), the Alarm database is updated during Bluetooth connect 
 As of (probably 0.40.1), when alarms are enabled/disabled on the device, info is pushed to Gadgetbridge either right away (while connected) or on next connect (as per above).
 
 
-### Enabled/disabled/unused alarms in Gadgetbridge
+### Marking alarms as unused in Gadgetbridge
 
 Alarms disabled via Gadgetbride are also sent to the device, which can make it a bit confussing and cluttered especially on smaller screen bands (MB3, MB4...), but it is beneficial on devices, where alarms can be enabled/disabled on the device itself (Bip, MB4). So as of (probably  0.40.1, the code is in the master at the moment), alarms can be set as *unused*, via **long tap** on the alarm in the alarm list. These alarms are then not sent to the device.
 
