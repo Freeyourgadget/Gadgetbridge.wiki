@@ -1,9 +1,9 @@
-**Warning:** Make sure to enable untested features in [Pebble specific settings](https://github.com/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings) before starting. [See #203](https://github.com/Freeyourgadget/Gadgetbridge/issues/203)
+**Warning:** Make sure to enable untested features in [Pebble specific settings](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings) before starting. [See #203](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/203)
 
 You can interact with incoming calls and SMS from your Pebble. For advanced features, you need to prepare your own Canned Replies:
 
 ## Configure Canned Replies
-This can be done from the [Pebble specific settings](https://github.com/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings) in the "Canned Messages" section.
+This can be done from the [Pebble specific settings](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings) in the "Canned Messages" section.
 
 [![CallReject Messages](https://i.imgur.com/I781IQEm.png)](https://i.imgur.com/I781IQE.png) [![CannedReplySuffix](https://i.imgur.com/NgRr67Dm.png)](https://i.imgur.com/NgRr67D.png) [![CannedReply](https://i.imgur.com/WRh7W7rm.png)](https://i.imgur.com/WRh7W7r.png)  
 <sup>Configure messages for call rejection (#1) and other canned replies (#2 and #3)</sup>
@@ -30,4 +30,4 @@ Having set up some **canned messages,** you'll have one additional button availa
 
 
 ## Reply to messages
-As you might have noticed in the [Pebble specific settings](https://github.com/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings), you can also setup another section of canned "Replies". With those you are able to act on incoming SMS, but also on other Android wear compatible notifications such as in Signal or Conversations. It is meant to be general purpose, the only problem is that not many projects support wearable actions. Setup of the messages works the same way as [described above](#configure-canned-replies). Additionally, you can configure a "common suffix" to be appended to each of the canned replies when sending them out.
+As you might have noticed in the [Pebble specific settings](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Configuration#pebble-specific-settings), you can also setup another section of canned "Replies". With those you are able to act on incoming SMS, but also on other Android wear compatible notifications such as in Signal or Conversations. It is meant to be general purpose, the only problem is that not many projects support wearable actions. Setup of the messages works the same way as [described above](#configure-canned-replies). Additionally, you can configure a "common suffix" to be appended to each of the canned replies when sending them out.

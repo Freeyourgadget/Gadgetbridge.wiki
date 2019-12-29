@@ -9,7 +9,7 @@ There are multiple ways to get Gadgetbridge:
 
 * You can build Gadgetbridge from source code.
 
-* There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team. This app migth not be the latest version and we cannot guarantee that the source code is unmodified. Please see issue [#480](https://github.com/Freeyourgadget/Gadgetbridge/issues/480) for some background, discussion and explanation of why the developers of Gadgetbridge will to not publish into the Play Store.
+* There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team. This app migth not be the latest version and we cannot guarantee that the source code is unmodified. Please see issue [#480](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/480) for some background, discussion and explanation of why the developers of Gadgetbridge will to not publish into the Play Store.
 
 ### Pairing/Connecting new device
 

@@ -1,5 +1,5 @@
 ## Mi Fit
-It looks like it is not feasible to have both Mi Fit and Gadgetbridge installed at the same time. https://github.com/Freeyourgadget/Gadgetbridge/issues/330 suggests that Mi Fit restarts itself and automatically connects to your Mi device, preventing Gadgetbridge from functioning properly.
+It looks like it is not feasible to have both Mi Fit and Gadgetbridge installed at the same time. https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/330 suggests that Mi Fit restarts itself and automatically connects to your Mi device, preventing Gadgetbridge from functioning properly.
 
 Maybe it is sufficient to deactivate Mi Fit instead of uninstalling it completely.
 

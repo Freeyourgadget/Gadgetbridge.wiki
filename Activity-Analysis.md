@@ -38,7 +38,7 @@ Besides the display it basically provides the same functionality as Miband 1s in
  * Multiple sets (each 15 minutes long) are aggregated in a single transfer, especially
 * Activity and sleep information use separate message
  * Currently the sleep start/end time are applied over a previously received time range by Gadgetbridge
- * See https://github.com/Freeyourgadget/Gadgetbridge/wiki/Pebble-datalog for further details
+ * See https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Pebble-datalog for further details
 
 ## Sources
 

@@ -52,7 +52,7 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
 * **Location**
   * **Acquire Location:** tapping this causes Gadgetbridge to obtain your location and fill the following two fields.
   * **Latitude/Longitude:** your current location. Gets filled automatically by tapping the entry above. Tapping the latitude/longitude fields also allows you to manually enter your location. These values are used for sunrise/sunset times.
-* **[Canned Messages](https://github.com/Freeyourgadget/Gadgetbridge/wiki/Calls-and-SMS#configure-canned-replies)**
+* **[Canned Messages](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Calls-and-SMS#configure-canned-replies)**
   * **Replies:** define answers to pick from „interactive notifications“, so you can e.g. answer SMS directly from your Gadget.
   * **Call Dismissal:** Here you can setup "canned replies" for call rejection, which enables you to reject a call with an SMS (e.g. informing the calling party you're in a meeting and will call back later).
 * **Developer Options**

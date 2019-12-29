@@ -61,7 +61,7 @@ Moved to [[Mi Band Firmware Update]]
 
 ## 1.0.15.0
 works with Gadgetbridge versions >= 0.23.2
-for older version sync fails, see: https://github.com/Freeyourgadget/Gadgetbridge/issues/915
+for older version sync fails, see: https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/915
 
 ## 1.0.10.14
 | Function | Behavior |

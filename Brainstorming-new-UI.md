@@ -18,4 +18,4 @@
 
 
 ## Also see
-* [More Intuitive User Interface](https://github.com/Freeyourgadget/Gadgetbridge/issues/301)
+* [More Intuitive User Interface](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/301)

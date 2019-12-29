@@ -7,4 +7,4 @@ Touch the "More Options Icon" and than "Advanced".
 Search for gadgetbridge and click on it.
 Set the reading of call log history to "Allowed"
 
-see https://github.com/Freeyourgadget/Gadgetbridge/issues/1477
+see https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1477
