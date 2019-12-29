@@ -18,5 +18,5 @@ Alarms disabled via Gadgetbride are also sent to the device, which can make it a
 
 #### Known limitations
 
-When the Alarms activity in Gadgetbridge is open and some changes are done to the Alarms on the watch, the Alarms activity is not being updated.... so if you open the Alarms screen in Gadgetbridge and make changes AND at the same you edit alarms on the device, upon leaving the Alarms screen in Gadgetbridge, the watch/band will be updated/overwritten by the info from Gadgetbridge.
+When the Alarms activity in Gadgetbridge is open and some changes are done to the Alarms on the watch, the Alarms activity is not being updated.... so if you open the Alarms screen in Gadgetbridge and make changes AND at the same you edit alarms on the device, upon leaving the Alarms screen in Gadgetbridge, the watch/band will be updated/overwritten by the info from Gadgetbridge. This is solved in master, will be out in next release (0.40.2).
 
