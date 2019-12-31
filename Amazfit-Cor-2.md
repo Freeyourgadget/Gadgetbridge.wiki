@@ -8,4 +8,4 @@ This device is very similar to the [[Amazfit Cor]]. We do not have the device at
 Installation instructions and firmware information are available here: [[Amazfit Cor 2 Firmware Update]]
 
 
-Please see wiki pages for other Amazfir devices (mainly [Amazfir Bip](Amazfit-Bip)) and link relevant articles here if they apply to this device, much appreciated!
+Please see wiki pages for other Amazfit devices (mainly [Amazfit Bip](Amazfit-Bip)) and link relevant articles here if they apply to this device, much appreciated!
