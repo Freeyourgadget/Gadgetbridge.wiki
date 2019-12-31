@@ -41,4 +41,4 @@ Upon tapping on the lower side of the screen, it will light and show the default
 Installation instructions and firmware information are available here: [[Amazfit Cor Firmware Update]]
 
 
-Please see wiki pages for other Amazfir devices (mainly [Amazfir Bip](Amazfit-Bip)) and link relevant articles here if they apply to this device, much appreciated!
+Please see wiki pages for other Amazfit devices (mainly [Amazfit Bip](Amazfit-Bip)) and link relevant articles here if they apply to this device, much appreciated!
