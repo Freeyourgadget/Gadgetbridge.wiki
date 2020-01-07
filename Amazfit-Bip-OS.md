@@ -32,7 +32,7 @@ Flash in this order:
 
 ### Tested and working
 
-- - MNVolkov_BipOS_0.5.2_MOD_by_trace_1.1.5.12.fw
+- MNVolkov_BipOS_0.5.2_MOD_by_trace_1.1.5.12.fw
 - BOLD_v6.12_9.ft
 - MNVolkov_BipOS_0.5.2_Apps_Res_by_Ilgruppotester_for_trace_MNVolkov_MOD_11512_v61_music.res
 
