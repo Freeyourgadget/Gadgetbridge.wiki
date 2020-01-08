@@ -40,4 +40,9 @@ Flash in this order:
 ### Buliding own apps
 Currently this is not supported on linux, but compiling works fine. Packaging the resulting .elf files must be done with a windows tool, might run in wine.
 
+### Add application to resource file
+
+`ResPack -a <output_RES_file> <input_RES_file> files to be added`
+
+
 TODO: Test and document the process
