@@ -1,4 +1,4 @@
-### No Sleep detection on Huami devices
+### No Deep Sleep detection on Huami devices
 
 It is present in ALL Huami devices, with the exception of VERY EARLY factory version of the Amazfit Bip and older Mi Band 2 firmwares.
 
