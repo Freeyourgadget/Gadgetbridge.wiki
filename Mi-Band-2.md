@@ -3,6 +3,7 @@
 * [[Mi Band 2 HMZK Font Format]]
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Button Actions](Huami-Button-Actions)
+* [Sleep Detection](Huami-Deep-Sleep-Detection)
 
 ## Fonts
 
