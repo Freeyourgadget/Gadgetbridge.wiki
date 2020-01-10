@@ -18,6 +18,11 @@ Mi Band 3 (with NFC)  | V0.20.131.33   | Mili_chongqing.fw <br>Mili_chongqing.re
 
 Note: After flashing some firmware versions the first time coming from prior versions you have to remove the pairing in Android Bluetooth settings, then press the + button in Gadgetbridge to pair again. Do this if you have problems connecting after a firmware update, you wont lose any data. After that continue with flashing the .res file.
 
+## Wuhan/Hankou/Chongqing...what hardware version do i have?
+
+User this article on [geekdoing.com](https://geekdoing.com/threads/how-to-check-hardware-variants-mili_wuhan-mili_hankou-mili_chongqing-of-the-mi-band-3.848/) to determine version of your band.
+
+
 ## Installing the firmware
 Copy the desired Mi Band 3 .fw and .res files to your Android device and open the .fw file from any file manager on that device. The Gadgetbridge firmware update activity should then be started and guide you through the installation process. Repeat with the .res file (you don't have to do this if the previous version you
 flashed had exactly the same .res version).   
