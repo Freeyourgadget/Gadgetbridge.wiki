@@ -20,7 +20,28 @@ Note: After flashing some firmware versions the first time coming from prior ver
 
 ## Wuhan/Hankou/Chongqing...what hardware version do i have?
 
-User this article on [geekdoing.com](https://geekdoing.com/threads/how-to-check-hardware-variants-mili_wuhan-mili_hankou-mili_chongqing-of-the-mi-band-3.848/) to determine version of your band.
+Use this article on [geekdoing.com](https://geekdoing.com/threads/how-to-check-hardware-variants-mili_wuhan-mili_hankou-mili_chongqing-of-the-mi-band-3.848/) to determine version of your band.
+
+Here is a small recap:
+
+- Model: Mi Band 3 without NFC (Chinese / Global Version), Code Name **Wuhan**:
+    - Hardware Revisions: V0.18.3.2, V0.18.3.4, V0.18.3.6, V0.18.3.8, V0.18.3.10
+    - Hardware Revisions: V0.18.4.1, V0.18.4.3, V0.18.4.5, V0.18.5.1
+    - Model: XMSH05HM
+    - Firmware Files: Mili_wuhan.fw, Mili_wuhan.res
+
+
+- Model: Mi Band 3 without NFC (Global Version), Code Name **Hankou**:
+    - Hardware Revisions: V0.23.18.49, V0.23.19.49, V0.23.35.49
+    - Model: XMSH05HM
+    - Firmware Files: Mili_hankou.fw, Mili_hankou.res
+
+
+- Model: Mi Band 3 with NFC (Chinese Version), Code Name**Chongqing**:
+    - Hardware Revisions: V0.20.131.33
+    - Model: XMSH06HM
+    - Firmware Files: Mili_chongqing.fw, Mili_chongqing.res
+
 
 
 ## Installing the firmware
