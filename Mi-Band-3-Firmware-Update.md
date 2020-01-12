@@ -24,23 +24,23 @@ Use this article on [geekdoing.com](https://geekdoing.com/threads/how-to-check-h
 
 Here is a small recap:
 
-- Model: Mi Band 3 without NFC (Chinese / Global Version), Code Name **Wuhan**:
-    - Hardware Revisions: V0.18.3.2, V0.18.3.4, V0.18.3.6, V0.18.3.8, V0.18.3.10
-    - Hardware Revisions: V0.18.4.1, V0.18.4.3, V0.18.4.5, V0.18.5.1
-    - Model: XMSH05HM
-    - Firmware Files: Mili_wuhan.fw, Mili_wuhan.res
+#### Model: Mi Band 3 without NFC (Chinese / Global Version), Code Name **Wuhan**:
+    Hardware Revisions: V0.18.3.2, V0.18.3.4, V0.18.3.6, V0.18.3.8, V0.18.3.10
+    Hardware Revisions: V0.18.4.1, V0.18.4.3, V0.18.4.5, V0.18.5.1
+    Model: XMSH05HM
+    Firmware Files: Mili_wuhan.fw, Mili_wuhan.res
 
 
-- Model: Mi Band 3 without NFC (Global Version), Code Name **Hankou**:
-    - Hardware Revisions: V0.23.18.49, V0.23.19.49, V0.23.35.49
-    - Model: XMSH05HM
-    - Firmware Files: Mili_hankou.fw, Mili_hankou.res
+#### Model: Mi Band 3 without NFC (Global Version), Code Name **Hankou**:
+    Hardware Revisions: V0.23.18.49, V0.23.19.49, V0.23.35.49
+    Model: XMSH05HM
+    Firmware Files: Mili_hankou.fw, Mili_hankou.res
 
 
-- Model: Mi Band 3 with NFC (Chinese Version), Code Name**Chongqing**:
-    - Hardware Revisions: V0.20.131.33
-    - Model: XMSH06HM
-    - Firmware Files: Mili_chongqing.fw, Mili_chongqing.res
+#### Model: Mi Band 3 with NFC (Chinese Version), Code Name**Chongqing**:
+    Hardware Revisions: V0.20.131.33
+    Model: XMSH06HM
+    Firmware Files: Mili_chongqing.fw, Mili_chongqing.res
 
 
 
