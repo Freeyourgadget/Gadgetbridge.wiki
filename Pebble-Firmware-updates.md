@@ -49,8 +49,6 @@ Flashing a firmware on a Pebble 2 can fail at 0%. Do not panic. Try the followin
 4. Flash the firmware again.
 
 ## Firmware download locations
-If you think there might be something newer available, please check the [Pebble wiki](http://www.pebbledev.org/wiki/Firmware_Updates/) on how to find out for real.
-
 **NOTE:** The original files were removed from their Amazon S3 bucket. Working links (not striked) go to a backup. Use at your own risk!
 
 ### Normal firmware
