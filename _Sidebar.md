@@ -23,6 +23,7 @@
  - [[HPlus]]
  - [[MyKronoz ZeTime]]
  - [[Casio]]
+ - [[Fossil Hybrid HR]]
  - [[Support for a new Device]]
 
 **Development**
