@@ -13,7 +13,7 @@ There are multiple ways to get Gadgetbridge:
 
 ### Pairing/Connecting new device
 
-* It is typically NOT necesarry to install the MiFit app at all. Unfortunatelly, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices (**Mi Band 4**, **Amazfit Bip Lite**, **Amazfit GTR** and **Amazfit GTS**) are known to be the first device with this enabled from the beggining. **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
+* It is typically NOT necesarry to install the MiFit app at all. Unfortunatelly, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices (**Mi Band 4**, **Amazfit Bip Lite**, **Amazfit GTR** and **Amazfit GTS**) are known to be the first device with this enabled from the beginning. **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
 * If you have the MiFit app, make sure it is not running. Kill or uninstall it.
 * Unpair the band/watch from the phone's bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
