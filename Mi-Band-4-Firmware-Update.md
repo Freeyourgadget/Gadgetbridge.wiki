@@ -41,6 +41,7 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 1.0.7.04 | no     | ? | 66 | `3d9a58f2616f0e35caafa2fd6f743a65` | `1745f524af56b8a79d36726b470e0729`
 1.0.7.06 | no     | ? | 68 | `fa1c0064d2b6017d3ec4498df6b261f8` | `faafb3d7cb622004de62f4877beb1021`
 1.0.7.10 | no     | ? | 66 | `e8455e686610bcf1cb5195d9784c0f01` | `1745f524af56b8a79d36726b470e0729`
+1.0.7.60 | yes    | ? | 83 | `62936854f743d2c40eeb70412a809cb6` | `343b6866d43a6cc0cddafa81e7d0b3e5`
 1.0.9.22 | no     | ? | ?? | ??? | ???
 
 
