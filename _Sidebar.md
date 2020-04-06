@@ -16,6 +16,7 @@
     - [[Mi Band 4]]
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
+    - [[Amazfit Bip S]]
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
     - [[Amazfit GTR]]
