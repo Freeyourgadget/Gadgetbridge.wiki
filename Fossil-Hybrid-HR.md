@@ -4,6 +4,18 @@
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery. 
 
+### Known firmware versions:
+
+
+
+| Version  | Comments |
+| -------- | -------- |
+| prod     | Demo firmware which is pre-installed, no real functionality except firmware update |
+| DN1.0.2.14r.v4 | First known firmware, supported in Gadgetbridge >=0.43.0 |
+| DN1.0.2.16r.v9 | Unknown changes, needs Gadgetbridge >=0.43.1 for working notification history |
+
+
+
 ## Obtaining the neccessary secret key
 
 Unfortunately the device is pretty locked down and it is neccessary to use the official app at least once. This is has two reasons:
@@ -15,7 +27,7 @@ Unfortunately the device is pretty locked down and it is neccessary to use the o
 
 #### Requirements
 
-Do do it this way, you need the following
+To do it this way, you need the following
 
 * A rooted Android device (if you can use a junk tablet which is not your phone)
 * A PC running Linux on the same network
