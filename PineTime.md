@@ -1,0 +1,5 @@
+## PineTime
+
+At this point, PineTime seems to have many developmental versions of firmware and the communication between watchúmobile device is not streamlined. Adding support for many versions of PineTime-foo and PineTime-bar are possible, but long term maintenance will be an issue. Merging these efforts would be best.
+
+Initial PineTime support related conversation is in the [Issue tracker](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1824)
