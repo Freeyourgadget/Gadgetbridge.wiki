@@ -1,4 +1,4 @@
-# Gadgetbridge support for Fossil Hybrid HR is WIP and not merged yet, it is not reliable nor feature complete!!! It is intended for developers, not for end users (yet).
+# Gadgetbridge support for Fossil Hybrid HR is WIP, firmware updates and activity tracking is not implemented yet
 
 ## About the device
 
@@ -41,7 +41,6 @@ The procedure is generally speaking (there should be detailed tutorials on using
 
 ### Using Gadgetbridge
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
-* Build and install the fossil-q-hr branch of Gadgetbridge
 * Press the + button in Gadgetbridge, long press on the Found "Fossil" Watch, enter the secret key (make sure you have no line breaks or spaces in your input)
 * Go back and tap on the Fossil watch in the list
 * Should connect
