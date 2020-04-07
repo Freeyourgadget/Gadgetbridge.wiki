@@ -9,6 +9,7 @@
 
 **Device Related**
  - [[Pebble]]
+ - [[PineTime]]
  - [Huami devices](Mi-Band)
     - [[Mi Band 1]]
     - [[Mi Band 2]]
