@@ -10,7 +10,7 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 
 | Version  | Comments |
 | -------- | -------- |
-| prod     | Demo firmware which is pre-installed, no real functionality except firmware update |
+| DN1.0.2.3r.prod.v8 | Pre-installed, probably no real functionality except firmware update |
 | DN1.0.2.14r.v4 | First known firmware, supported in Gadgetbridge >=0.43.0 |
 | DN1.0.2.16r.v9 | Unknown changes, needs Gadgetbridge >=0.43.1 for working notification history |
 
