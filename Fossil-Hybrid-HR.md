@@ -1,4 +1,4 @@
-# Gadgetbridge support for Fossil Hybrid HR is WIP, firmware updates and activity tracking is not implemented yet
+# Gadgetbridge support for Fossil Hybrid HR is WIP, activity tracking is not implemented yet
 
 ## About the device
 
@@ -13,9 +13,12 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.3r.prod.v8 | unknown                          | Pre-installed, probably no real functionality except firmware update |
 | DN1.0.2.12r.v2     | be93342d27f6b837688a05098d240051 |  |
 | DN1.0.2.14r.v4     | 2af029ab917ed7825287f69abd2b4904 |  |
-| DN1.0.2.16r.v9     | 06a7f6d32c36ddea28019805e76c6c32 | needs Gadgetbridge >=0.43.1 for working notification history |
+| DN1.0.2.16r.v9     | 06a7f6d32c36ddea28019805e76c6c32 | Force white background mode and background images are broken when updating to this Firmware with Gadgetbridge |
 
+Notes:
 
+* Firmware update needs Gadgetbridge 0.43.2 (not yet released, code is in master)
+* Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful
 
 ## Obtaining the neccessary secret key
 
