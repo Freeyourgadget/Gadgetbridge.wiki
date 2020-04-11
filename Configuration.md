@@ -1,8 +1,7 @@
 ### Contents
 * [General settings](#general-settings)
 * [Pebble specific settings](#pebble-specific-settings)
-* [Mi Band / Amazfit specific settings](#mi-band--amazfit-specific-settings)
-
+* [Mi Band / Amazfit specific settings](#mi-band-amazfit-specific-settings)
 
 ### General settings
 As we want to configure Gadgetbridge:
