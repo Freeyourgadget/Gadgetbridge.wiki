@@ -1,4 +1,3 @@
-
 # Supporting a new device in Gadgetbridge
 
 This is a step by step tutorial for supporting a new device in Gadgetbridge. There are some differences depending on the transport layer being used (Bluetooth Classic, Bluetooth LE, WiFi, ...), but most of it is independent of that. The tutorial only covers the basics to get you started quickly. For more details, have a look at the existing implementations for other devices. Try to do your implementation in a similar way (where it makes sense), so as to ease maintenance.
@@ -56,6 +55,48 @@ For Bluetooth Classic with `AbstractSerialDeviceSupport` as super class, you wil
 For Bluetooth LE, you will use the `nodomain.freeyourgadget.gadgetbridge.service.btle.Transaction` and `nodomain.freeyourgadget.gadgetbridge.service.btle.BtLEQueue` classes to communicate with the device via GATT events. Theses classes will take care of synchronizing everything.
 
 See the subclasses of `nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.AbstractBleProfile` for some ready-to-be-used implementations of standard BLE services/profiles.
+
+
+## Activity Databases
+Most Fitness devices provide per-minute data which contain things like intensity of movement, activity type (sleep, deep sleep, awake, ...) and heartrate. We store this data in database tables.
+
+### Defining a Database
+Gadgetbridge uses greenDAO. That means we do not use sql directly, but generated classes which are defined here:
+
+```
+./GBDaoGenerator/src/nodomain/freeyourgadget/gadgetbridge/daogen/GBDaoGenerator.java
+```
+
+You can see that each device defines it's own table, some of them more then one. The reasons behind this are.
+
+* Different devices provide different data (some provide HR data, some not), others may have an environment light sensor.
+* Each device uses a different way of encoding the data
+* Some devices provide data though additional data streams (eg. sleep overlay data with from-to timestamps)
+* Most imporant: This allows us to store data as raw as possible and interpreting things on the fly. A good example are Huami devices which encode unknown flags which we store but do not know how to make sense of them, if we did we could properly interpret past data
+
+Start by adding a new method (imagine the Super Band 4000 device again)
+
+```
+private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user, Entity device) 
+```
+
+and add that that in
+
+```
+public static void main()
+```
+
+Do not forget to bump the schema version, if it was at 24, bump it to 25
+
+```
+Schema schema = new Schema(24, MAIN_PACKAGE + ".entities");
+```
+
+Now when you build Gadgetbridge entity classes will be generated and the database you defined will be created
+
+### Writing data to your database
+
+TODO
 
 ## Final Words
 We hope that this tutorial will help you get started with adding support for new devices in Gadgetbridge.
