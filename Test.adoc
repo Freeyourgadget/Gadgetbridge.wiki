@@ -1,0 +1,26 @@
+:authors: vanous
+:subject: Asciidoc test
+:keywords: technical, test
+:publisher: Codeberg
+:updated: Updated 04-Oct-2019
+= Master title
+and text
+
+== Second level
+
+=== Third
+
+==== Fourth
+
+===== Fifth
+
+====== Sixtx
+
+* item
+* item2
+** item2.1
+*** item 2.1.1
+
+NOTE: This is a note
+
+WARNING: Normal adoc warning...
