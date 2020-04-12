@@ -41,6 +41,10 @@ Selected export directory and name of the exported file via `Export location`
 
 Set interval period (in hours) via `Export interval`.
 
+#### Trigger Auto Export manually
+
+One can test the Auto Export via menu `Database management` → `AutoExport` → `Run AutoExport now`.
+
 ### Extracting CSV Data from the SQLite Database
 
 This shows how to access the previously exported database on Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
