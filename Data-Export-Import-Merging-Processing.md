@@ -172,6 +172,46 @@ plt.show()
 c.close()
 ```
 
+### Make data calculattions via SQL commands
+
+#### Steps per day
+
+```
+select date(TIMESTAMP, 'unixepoch') as "Date", sum(STEPS) as "Steps"
+from PEBBLE_HEALTH_ACTIVITY_SAMPLE
+group by date(TIMESTAMP, 'unixepoch')
+```
+
+#### Sleep per day
+
+```
+select
+  round(sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600.0,1) as "Duration",
+  sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600 as "Hours",
+  sum(TIMESTAMP_TO-TIMESTAMP_FROM)%3600/60 as "Minutes",
+  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
+  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
+from PEBBLE_HEALTH_ACTIVITY_OVERLAY
+where RAW_KIND = 1
+group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
+```
+
+#### Sleep, deep sleep, nap and deep nap per day
+
+```
+select
+  round(sum(case when RAW_KIND = 1 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Sleep Duration",
+  round(sum(case when RAW_KIND = 2 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Sleep Duration",
+  round(sum(case when RAW_KIND = 3 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Nap Duration",
+  round(sum(case when RAW_KIND = 4 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Nap Duration",
+  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
+  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
+from PEBBLE_HEALTH_ACTIVITY_OVERLAY
+where RAW_KIND in (1, 2, 3, 4)
+group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
+```
+
+
 ### Import data from MiFit
 
 1) get your MiFit data via GDPR data request, either from Mifit or via this [URL](https://account.xiaomi.com/pass/serviceLogin?callback=https%3A%2F%2Faccount.xiaomi.com%2Fsts%2Foauth%3Fsign%3D7QjKYjTipB1s7OliGXsWt1OL9sE%253D%26followup%3Dhttps%253A%252F%252Faccount.xiaomi.com%252Foauth2%252Fauthorize%253Fskip_confirm%253Dfalse%2526client_id%253D428135909242707968%2526pt%253D1%2526redirect_uri%253Dhttps%25253A%25252F%25252Fapi-mifit-cn.huami.com%25252Fhuami.health.loginview.do_not%2526_locale%253Dde_DE%2526response_type%253Dcode%2526scope%253D1%25252016001%25252020000%2525206000%2526_sas%253Dtrue%26sid%3Doauth2.0&sid=oauth2.0&lsrp_appName=In%20%24%7BMi%20Fit%7D%24%20%C3%BCber%20das%20Mi-Konto%20anmelden&_customDisplay=20&scope=1%206000%2016001&_locale=de_DE&_ssign=2%26V1_oauth2.0%266qHWjGF3kaRWOWCGQdM8gIt6lR8%3D
