@@ -74,13 +74,30 @@ You can see that each device defines it's own table, some of them more then one.
 * Some devices provide data though additional data streams (eg. sleep overlay data with from-to timestamps)
 * Most imporant: This allows us to store data as raw as possible and interpreting things on the fly. A good example are Huami devices which encode unknown flags which we store but do not know how to make sense of them, if we did we could properly interpret past data
 
-Start by adding a new method (imagine the Super Band 4000 device again)
+Start by adding a new method (imagine the Super Band 4000 device again).
+The following would beappropirate for a device which has a step counter, HR, and activity types (sleep, deepsleep, awake,...)
+
+Heart rate is normally in bpm, and steps are an absolute number, so these are pretty straigt forward.
+
+For activity types it is often more complicated because there are often custom or unknown values for different vendors. By keeping the raw value we prevent information loss: We can interpret the values on the fly and charts will be updated accordingly when the code that interprets the value will be updates.
+
+Also the intensity has often differnt ranges, 0-255 or 0-15 for example. We want to keep them raw, they will be normalized by the Sample provider (see next section).
+
+The method that defindes the database table would look like:
 
 ```
-private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user, Entity device) 
+private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user, Entity device) {
+        Entity activitySample = addEntity(schema, "SuperBand4000ActivitySample");
+        addCommonActivitySampleProperties("AbstractActivitySample", activitySample, user, device);
+        activitySample.addIntProperty(SAMPLE_RAW_INTENSITY).notNull().codeBeforeGetterAndSetter(OVERRIDE);
+        activitySample.addIntProperty(SAMPLE_STEPS).notNull().codeBeforeGetterAndSetter(OVERRIDE);
+        activitySample.addIntProperty(SAMPLE_RAW_KIND).notNull().codeBeforeGetterAndSetter(OVERRIDE);
+        addHeartRateProperties(activitySample);
+        return activitySample;
+}
 ```
 
-and add that that in
+add that that in
 
 ```
 public static void main()
@@ -94,6 +111,101 @@ Schema schema = new Schema(24, MAIN_PACKAGE + ".entities");
 
 Now when you build Gadgetbridge entity classes will be generated and the database you defined will be created
 
+### Creating a sample provider
+
+For our band the sample provider would look like the following.
+
+Pay special attention to normalizeType() and normalizeIntensity().
+
+In our example the SuperBand4000 has different sleep types we do not handle yet, they will be mapped to someting close that we support. Still no data is lost.
+
+In normalizeIntensity() you we assume the band stores intensity in a range from 0-255, we normalize that to 0.0f-1.0f so that the charts work properly.
+
+```
+package nodomain.freeyourgadget.gadgetbridge.devices.superband4000;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import de.greenrobot.dao.AbstractDao;
+import de.greenrobot.dao.Property;
+import nodomain.freeyourgadget.gadgetbridge.devices.AbstractSampleProvider;
+import nodomain.freeyourgadget.gadgetbridge.entities.DaoSession;
+import nodomain.freeyourgadget.gadgetbridge.entities.SuperBand4000ActivitySample;
+import nodomain.freeyourgadget.gadgetbridge.entities.SuperBand4000ActivitySampleDao;
+import nodomain.freeyourgadget.gadgetbridge.impl.GBDevice;
+
+public class SuperBand4000SampleProvider extends AbstractSampleProvider<SuperBand4000ActivitySample> {
+    public SuperBand4000SampleProvider(GBDevice device, DaoSession session) {
+        super(device, session);
+    }
+
+    @Override
+    public AbstractDao<SuperBand4000ActivitySample, ?> getSampleDao() {
+        return getSession().getSuperBand4000ActivitySampleDao();
+    }
+
+    @Nullable
+    @Override
+    protected Property getRawKindSampleProperty() {
+        return SuperBand4000ActivitySampleDao.Properties.RawKind;
+    }
+
+    @NonNull
+    @Override
+    protected Property getTimestampSampleProperty() {
+        return SuperBand4000ActivitySampleDao.Properties.Timestamp;
+    }
+
+    @NonNull
+    @Override
+    protected Property getDeviceIdentifierSampleProperty() {
+        return SuperBand4000ActivitySampleDao.Properties.DeviceId;
+    }
+
+    @Override
+    public int normalizeType(int rawType) {
+        switch (rawType) {
+            case 1: //DEEP_NAP
+            case 2: //DEEP_SLEEP
+                return ActivityKind.TYPE_DEEP_SLEEP;
+            case 3: //LIGHT_NAP
+            case 4: //LIGHT_SLEEP
+                return ActivityKind.TYPE_LIGHT_SLEEP;
+            case 5: //ACTIVITY
+            case 6: //WALK
+            case 7: //RUN
+                return ActivityKind.TYPE_ACTIVITY;
+            default:
+                return ActivityKind.TYPE_UNKNOWN;
+        }
+    }
+
+    @Override
+    public int toRawActivityKind(int activityKind) {
+        switch (activityKind) {
+            case ActivityKind.TYPE_ACTIVITY:
+                return 5; // ACTIVITY
+            case ActivityKind.TYPE_DEEP_SLEEP:
+                return 2; // DEEP_SLEEP
+            case ActivityKind.TYPE_LIGHT_SLEEP:
+                return 4; // LIGH_SLEEP
+            default:
+                return 5; //ACTIVITY
+        }
+    }
+
+
+    @Override
+    public float normalizeIntensity(int rawIntensity) {
+        return rawIntensity / 255.0f;
+    }
+
+    @Override
+    public SuperBand4000ActivitySample createActivitySample() {
+        return new SuperBand4000ActivitySample();
+    }
+}
+```
 ### Writing data to your database
 
 TODO
