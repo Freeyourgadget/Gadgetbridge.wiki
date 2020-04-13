@@ -206,9 +206,53 @@ public class SuperBand4000SampleProvider extends AbstractSampleProvider<SuperBan
     }
 }
 ```
+
+Now you have to register that sample provider in your SuperBand4000Coordinator
+
+```
+@Override
+public SampleProvider<? extends ActivitySample> getSampleProvider(GBDevice device, DaoSession session) {
+    return new SuperBand4000SampleProvider(device, session);
+}
+```
+
+Now the Gadgetbridge charts activity is able to access your data, let's see how to get it into the database in the next section
+
 ### Writing data to your database
 
-TODO
+Imaging your device sends you aggregated per-minute data in batches of 16 samples with a simple header containing the number of samples an an initial timestamp. The code would look something like that:
+
+```
+
+private void processSamples(byte[] data) {
+    ByteBuffer buf = ByteBuffer.wrap(data);
+    buf.order(ByteOrder.LITTLE_ENDIAN);    
+    int samples = buf.get();
+    int timestamp = buf.getInt();
+
+    SuperBand4000Samples[] superBand4000Samples = new SuperBand4000Samples[samples];
+
+    try (DBHandler db = GBApplication.acquireDB()) {
+        SuperBand4000SampleProvider sampleProvider = new SuperBand4000Provider(device, db.getDaoSession());
+        Long userId = DBHelper.getUser(db.getDaoSession()).getId();
+        Long deviceId = DBHelper.getDevice(getDevice(), db.getDaoSession()).getId();
+        for (int i = 0; i < samples; i++) {
+            int rawIntensity = buf.get() & 0xff;
+            int steps = buf.getShort();
+            int rawType = buf.get() & 0xff;
+            int hr = buf.get() & 0xff;
+            
+            superBand4000Samples[i] = new SuperBand4000Sample(timestamp + i * 60, deviceId, userId, rawIntensity, steps, rawType, hr);
+        }
+        sampleProvider.addGBActivitySamples(superBand4000Samplers);
+    } catch (Exception e) {
+        LOG.error("Error acquiring database", e);
+    }
+```
+
+Thats it!
+
+If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
 
 ## Final Words
 We hope that this tutorial will help you get started with adding support for new devices in Gadgetbridge.
