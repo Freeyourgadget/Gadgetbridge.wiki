@@ -56,6 +56,6 @@ You can flash through Gadgetbridge a custom .ft font file which will allow the d
 
 You also need to enable `Use custom font` in your device specific settings.
 
-As always, flash at **our own risk**
+As always, flash at **your own risk**
   
 Source: [Geekdoing](https://geekdoing.com/threads/mi-band-4-custom-font-emoticons-accented-letters.1461/), [MyAmazFit.ru](https://myamazfit.ru/threads/mi-band-4-modificirovannyj-shrift-so-smajlikami.1103/)
