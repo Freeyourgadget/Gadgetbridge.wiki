@@ -1,4 +1,4 @@
-# Gadgetbridge support for Fossil Hybrid HR is WIP, activity tracking is not implemented yet
+# Gadgetbridge support for Fossil Hybrid HR is WIP, there is no sleep tracking yet
 
 ## About the device
 
@@ -27,7 +27,7 @@ Unfortunately the device is pretty locked down and it is neccessary to use the o
 1) The device seems to come with a demo firmware that is not functional and needs to be updated once
 2) There is a secret per-device key that gets negotiated with the Fossil servers. This process seems to be cryptographically secure, unfortunately.
 
-### Using mitmproxy (sniffing decrypted https traffic)
+### Method 1: The hard way using mitmproxy (sniffing decrypted https traffic)
 
 #### Requirements
 
@@ -54,6 +54,14 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * This is your key you need for Gadgetbridge (here: 0x7ab8b0a20be399eae28210c51961118f)
 
 **NOTE: You need to fininsh the firmware installation to the Watch, and then activate your watch, if the process is interrupted, you need to start over, and you will get a new key, the old one will be invalid, so keep you mitmproxy running till the watch is usable. **
+
+### Method 2: The easy way using a patched app which will reveal the key
+
+There is a patched original app which will reveal the keys, the code Gadgetbridge developers did not test it, this is not a recommendation, but it might work for you:
+
+https://www.reddit.com/r/FossilHybrids/comments/g5ba38/hybrid_hr_enhanced_android_app_v4301_with_dnd/
+
+
 
 ### Using Gadgetbridge
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
