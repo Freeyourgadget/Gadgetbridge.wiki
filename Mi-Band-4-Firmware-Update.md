@@ -50,3 +50,11 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
 ---------|--------|-------------------|---------|--------|---------
 1.0.5.22 | yes    | ? | ? | `69b78e8315861316b79e5a0ea3c14132` | `ac5b111828961d984982eb566bde9b15`
+
+## Custom Font (Emoji and Accented Characters)
+You can flash through Gadgetbridge a custom .ft font file which will allow the device to display some emojis and accented characters.
+
+You also need to enable `Use custom font` in your device specific settings.
+
+As always, flash at your own risk
+Source [Geekdoing](https://geekdoing.com/threads/mi-band-4-custom-font-emoticons-accented-letters.1461/), [MyAmazFit.ru](https://myamazfit.ru/threads/mi-band-4-modificirovannyj-shrift-so-smajlikami.1103/)
