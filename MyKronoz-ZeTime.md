@@ -20,7 +20,7 @@ The following firmware versions are known to us:
 |Firmware Version         |Notes
 |-------------------------|--------------------------------------------------------
 |N1.0A1.0R1.4T0.3H0.5B0.0 |Got this on the watch preinstalled
-|N1.0A1.0R2.5T0.3H0.5B3.5 |Mapping of weather infomation is broken in Gadgetbridge
+|N1.0A1.0R2.5T0.3H0.5B3.5 |Mapping of weather infomation needs Gadgetbridge >=0.44.0
 
 ## Userland
 
