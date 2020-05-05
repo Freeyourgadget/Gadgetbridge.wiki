@@ -11,6 +11,17 @@ There seem to be different modes the watch can be in:
 * Calibration mode. At least after reaching the normal operation mode this can be triggered at any time by long pressing the upper and lower buttons till the watch turns off and then pressing the same combination again for a very long time (the ZeTime logo will apper, wait and still hold the button until the animation is interruppted and the screen turns black, then quickly release the buttons)
 * Normal operation. This is automatically reached after calibration has been done.
 
+## Known Firmware version
+
+Firmware update is not supported in Gadgetbridge. The official App does not ship firmwares. They are updated via OTA updates.
+
+The following firmware versions are known to us:
+
+|Firmware Version         |Notes
+|-------------------------|--------------------------------------------------------
+|N1.0A1.0R1.4T0.3H0.5B0.0 |Got this on the watch preinstalled
+|N1.0A1.0R2.5T0.3H0.5B3.5 |Mapping of weather infomation is broken in Gadgetbridge
+
 ## Userland
 
 See the support request to find out more about the beginning -> [Issue 1099](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1099).
