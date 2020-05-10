@@ -2,4 +2,4 @@
 
 Mi Band 4 even allows you to start this activity from the band itself and show GPS data on the band (TODO: confirm). Currently, Gadgetbridge does not implement this feature at all. 
 
-If you want combine the data, you would either have to combine the data yourself after activity postprocessing or you could utilize the [[Heart Rate data sharing]] by enabling the Bluetooth HR sensor, this is supported by Gadgetbridge.
+If you want to combine the data, you either have to combine the data yourself after activity postprocessing or you could utilize the [[Heart Rate data sharing]] by enabling the Bluetooth HR sensor, this is supported by Gadgetbridge.
