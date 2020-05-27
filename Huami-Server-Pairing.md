@@ -6,13 +6,15 @@
 
 ### Server based pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first device with this enabled from the beginning.
+New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
 
 ### Requirements
 
 To set up your band/watch with Gadgetbridge you need Gadgetbridge > 0.35.0 and a unique key for your band. There are several ways to obtain the key.
 
-#### Obtaining unique key
+### Obtaining the unique key
+
+#### On rooted phones
 
 On **rooted** phone you may grab the key from MiFit/Amazfit database which means that you must:
 
@@ -32,6 +34,16 @@ sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAM
 ```
 
 **NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit, the pairing key will be invalidated and you must make new pairing in MiFit app.
+
+#### On non-rooted phones
+
+##### Using a python script with your account details
+
+https://github.com/argrento/huami-token
+
+Please see the [README](https://github.com/argrento/huami-token/blob/master/README.md) for a detailed desctiption on the procedure
+
+##### freemyband
 
 On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
 
