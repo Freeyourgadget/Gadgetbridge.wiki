@@ -1,7 +1,15 @@
 ## Amazfit Bip S
 
-First pairing unfortunatelly requires [the server based](#pairing). For the rest of functions, The Bip S is, as far as we are concerned, working mostly in the same way regular [Amazfit Bip](Amazfit-Bip) does, so refer to it's wiki page.
+The Amazfit Bip S is an improved Version of the original Amazfit Bip. It has a few hardware and software improvements:
+- 64 (RGB222) insted of 8 colors (RGB111)
+- Music controls officially supported
+- (probably more)
 
+There are a few protocol changes in comparison to the original Bip, and support in Gadgetbridge is not yet on par with the original Amazfit Bip. Make sure to always use the latest Gadgetbridge release.
+
+That being said, the Bip S is working mostly in the same way regular [Amazfit Bip](Amazfit-Bip) does, so please also refer to it's wiki page.
+
+First pairing unfortunatelly requires [the server based](#pairing). For the rest of functions, 
 
 ## Pairing
 
