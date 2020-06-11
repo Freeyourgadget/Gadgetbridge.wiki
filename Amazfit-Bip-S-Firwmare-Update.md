@@ -14,9 +14,14 @@ TODO
 TODO
 
 
-## Known Firmware Versions (Mi Band 4 without NFC)
+## Known Firmware Versions (Bip S without NFC)
 
 fw ver   | tested | notes | res ver | fw-md5 | res-md5 
 ---------|--------|-------------------|---------|--------|---------
 2.0.0.80 | yes    | pre-installed firmware | ?  | ?                                  |  ?
-2.1.1.08 | WIP    | ? | 93 | ? | ?
+2.1.1.08 | WIP    | needs a new font format | 93 | ? | ?
+
+
+### Notes on Fonts
+- The initial 2.0 firmware was compatible with original Bip font files, also the emoji font. All languages seemed to be supported (eg. German, Russian and Chinese). 
+- With 2.1, the fonts are completely incompatible, it seems that the selectable languages depend on which font is installed. The one we installed took away chinese support and the fonts looks slim (like a Bip latin firmware font). Notably Japansese character AND German umlauts work when English is selected. There is no longer a need for merging fonts but custom emoji fonts for the Bip no longer work.
