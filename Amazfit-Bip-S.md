@@ -1,8 +1,11 @@
 ## Amazfit Bip S
 
-The Amazfit Bip S is an improved Version of the original Amazfit Bip. It has a few hardware and software improvements:
-- 64 (RGB222) insted of 8 colors (RGB111)
+* [Firmware Update](Amazfit-Bip-Firmware-Update)
+
+The Amazfit Bip S is an improved Version of the original Amazfit Bip. It has a few hardware changes and software improvements:
+- 64 (RGB222) insted of 8 colors (RGB111), however the new screen is not as readable in low-light environments as the old one.
 - Music controls officially supported
+- Better HR Sensor
 - (probably more)
 
 There are a few protocol changes in comparison to the original Bip, and support in Gadgetbridge is not yet on par with the original Amazfit Bip. Make sure to always use the latest Gadgetbridge release.
