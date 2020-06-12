@@ -16,10 +16,10 @@ TODO
 
 ## Known Firmware Versions (Bip S without NFC)
 
-fw ver   | tested | notes | res ver | fw-md5 | res-md5 
----------|--------|-------------------|---------|--------|---------
-2.0.0.80 | yes    | pre-installed firmware | ?  | ?                                  |  ?
-2.1.1.08 | WIP    | needs a new font format | 93 | ? | ?
+fw ver   | tested | notes                   | res ver | gps ver           |fw-md5 | res-md5 | gps-md5 |
+---------|--------|-------------------------|---------|-------------------|-------|---------|---------|
+2.0.0.80 | yes    | pre-installed firmware  | ?       | 18344,eb2f43f,126 |   ?    | ?       | ? |
+2.1.1.08 | WIP    | needs a new font format | 93      | 19226,f3a8ad3,135 |   ?    | ?     | 2c95f2a6079bbef04ab47c1ffbe5b5fd |
 
 
 ### Notes on Fonts
