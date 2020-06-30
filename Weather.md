@@ -12,15 +12,19 @@ Install  Weather notification [link on F-droid website](https://f-droid.org/en/p
 
 ## Summary
 
-* keep Weather Location settings (CM/LOS) in Gadgetbridge empty
-* install Weather Notification app
+* Keep Weather Location settings (CM/LOS) in Gadgetbridge empty
+* Install Weather Notification app
 * Configure Weather Notifications app:
-  * set location via GPS or manually
-  * enable Gadgetbridge skin
-  * enable weather notifications
-* open up top notification on phone, select Weather Notification
-* refresh the weather
-* check on your device: weather should be shown
+  * Create and add you OpenWeatherMap API key
+      * Create an account at https://openweathermap.org/api
+      * Confirm you account creation
+      * Wait for the email containing your API key or get it here https://home.openweathermap.org/api_keys
+  * Set location via GPS or manually
+  * Enable Gadgetbridge skin
+  * Enable weather notifications
+* Open up top notification on phone, select Weather Notification
+* Refresh the weather
+* Check on your device: weather should be shown
 
 ## Install and configure OpenWeatherProvider
 
