@@ -4,6 +4,8 @@ This is a step by step tutorial for supporting a new device in Gadgetbridge. The
 
 Before you start - some interesting articles about BLE device communication discovery: https://medium.com/@arunmag
 
+Here you'll find some information how to reverse engineer the BT protocol of your device: https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/BT-Protocol-Reverse-Engineering
+
 See [Appendix: Infrastructure](#appendix-infrastructure) for some general implementation topics and [[Developer-Documentation]] for an overview into Gadgetbridge's inner workings and important classes.
 
 Before going into the details, let's have a short look at the process the user has to go through in order to connect a new device.
