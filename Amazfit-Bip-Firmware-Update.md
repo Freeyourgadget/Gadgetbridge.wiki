@@ -116,17 +116,76 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 
 **1.x.x series**
 
- fw ver  | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
----------|-----------|--------|-------------------|---------|---------|--------|---------|--------
-1.0.1.00 | 3.4.2     | yes     | deep sleep [\[1\]](#fwfootnote1) | 39 | 9567,8b05506,0,0, | 2e4d0a04b7c6a58bcebdb6643a164a5c | de29d2348bef88ce81fa307b2b5adddb | c426b761147dd871e22fb887a8de630f
-1.0.2.00[2] | 3.4.4.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 40 | 9567,8b05506,0,0, | 37ed4544d7b67ae9af2359d6f4583ae0 | 1bd4015d3e4beccd6f20e67404e0799d | c426b761147dd871e22fb887a8de630f
-1.1.1.00[2] | 3.4.4.2   | yes    | deep sleep [\[1\]](#fwfootnote1), slowed a bit | 40 | 9567,8b05506,0,0, | 020d5b055cc32aa1f374641b10388661 | 1bd4015d3e4beccd6f20e67404e0799d | c426b761147dd871e22fb887a8de630f
-1.1.2.05    | 3.4.4     | yes    | deep sleep [\[1\]](#fwfootnote1) | 41 | 9567,8b05506,0,0, | 21edab6ad18108817409107bc5425e36 | c49e723e02f8ba27682641bc473b3519 | c426b761147dd871e22fb887a8de630f
-1.1.5.02    | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | 42ded708876938608d0496eac96dc96e | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
-1.1.5.12    | 3.5.8     | yes    | ? | 42 | 15974,e61dd16,126 | a3cf74275f620b562df030a29b070aed | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
-1.1.5.16    | 3.5.9     | yes    | ? | 42 | 15974,e61dd16,126 | 1196c0164f9b313fd58892dcb636f783 | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652
-1.1.5.24    | OTA       | yes    | ? | 42 | 15974,e61dd16,126 | 560465755e9ef34a054189e5a8fdeca3 | 01e1408f4cc42e6c428b12d586675463 | decbf6ac1bd747a9c78dbe00d77e9652 
-1.1.5.56    | OTA       | yes    | ? | 69 | 18344,eb2f43f,126 | 0d28a72b948d61c562570d240daa86c2 | 5b6990d4733329fd8998f6cad81332d1 | 228366f374fa3cf82a98ddcb0647fbd8 
+fw ver        | fw type   | MiFit ver | tested | known issues | res ver | gps ver | fw-md5
+--------------|-----------|-----------|--------|--------------|---------|---------|-------
+| 1.0.1.00    | ?         | 3.4.2     | yes    | deep sleep [\[1\]](#fwfootnote1) | 39 | 9567,8b05506,0,0, | 2e4d0a04b7c6a58bcebdb6643a164a5c
+| 1.0.2.00[2] | ?         | 3.4.4.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 40 | 9567,8b05506,0,0, | 37ed4544d7b67ae9af2359d6f4583ae0
+| 1.1.1.00[2] | ?         | 3.4.4.2   | yes    | deep sleep [\[1\]](#fwfootnote1), slowed a bit | 40 | 9567,8b05506,0,0, | 020d5b055cc32aa1f374641b10388661
+| 1.1.2.05    | non-latin | 3.4.4     | yes    | deep sleep [\[1\]](#fwfootnote1) | 41 | 9567,8b05506,0,0, | 21edab6ad18108817409107bc5425e36
+| 1.1.2.05    | latin     | 3.4.4     | yes    | deep sleep [\[1\]](#fwfootnote1) | 41 | 9567,8b05506,0,0, | 381b23c23916435e72cf8af354b786c2
+| 1.1.5.02    | non-latin | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | 42ded708876938608d0496eac96dc96e
+| 1.1.5.02    | latin     | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | e036171337c8f437c5fd61197af65dcf
+| 1.1.5.04    | non-latin | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | fd7d4f4108d3a8af88c8ee1adc75c6e3
+| 1.1.5.04    | latin     | 3.5.3     | yes    | deep sleep [\[1\]](#fwfootnote1) | 42 | 15974,e61dd16,126 | 8ee90bef6f7c9ddb336680d5c0202b5f
+| 1.1.5.12    | non-latin | 3.5.8     | yes    | ? | 42 | 15974,e61dd16,126 | a3cf74275f620b562df030a29b070aed
+| 1.1.5.12    | latin     | 3.5.8     | yes    | ? | 42 | 15974,e61dd16,126 | 95978e16fa015422ae22d911404c3f75
+| 1.1.5.16    | non-latin | 3.5.9     | yes    | ? | 42 | 15974,e61dd16,126 | 1196c0164f9b313fd58892dcb636f783
+| 1.1.5.16    | latin     | 3.5.9     | yes    | ? | 42 | 15974,e61dd16,126 | 2c38eca0c09c86c0d6ab0b67bf6fe30f
+| 1.1.5.24    | non-latin | OTA       | yes    | ? | 61 | 15974,e61dd16,126 | 560465755e9ef34a054189e5a8fdeca3
+| 1.1.5.36    | latin     | OTA       | yes    | ? | 61 | 15974,e61dd16,126 | 8c0d17f07928ce316a5c392104e6edeb
+| 1.1.5.56    | non-latin | OTA       | yes    | ? | 69 | 18344,eb2f43f,126 | 0d28a72b948d61c562570d240daa86c2
+| 1.1.5.56    | latin     | OTA       | no     | ? | 69 | 18344,eb2f43f,126 | b3bc16b71eb30747c760c2df4c033048
+| 1.1.6.30    | latin     | OTA       | no     | ? | 83 | 18344,eb2f43f,126 | 845aa68a28f0c7cc772a8e7854ede36d
+| 1.1.6.32    | latin     | OTA       | no     | ? | 83 | 18344,eb2f43f,126 | 73f6721a25afeb02f2ab1b35600d663a
+| 1.1.6.34    | non-latin | OTA       | no     | ? | 84 | 18344,eb2f43f,126 | 005a7e0c7e0524e5aa7c298d9f220430
+| 1.1.6.36    | latin     | OTA       | no     | ? | 84 | 18344,eb2f43f,126 | 8fe059039de9176e34142b4b37bf6993
+| 1.1.6.48    | latin     | OTA       | no     | ? | 85 | 18344,eb2f43f,126 | 984e08969abb5faa3275c9fe25f608d9
+
+**Resource Files**
+
+| Version | md5                              |
+|---------|----------------------------------|
+| 7       | 2283a4d78058321c6eed60ea17dc83b1 |
+| 10      | ddc3c7075de22e8a82229a5d4e660532 |
+| 12      | 88a6675421ae9a58b2d7b85a8782842d |
+| 13      | 8c2953fb1d714b0fe64c4013dd033bfb |
+| 16      | 2a745c9e97a561bff8472f2193086d52 |
+| 17      | e90b394bf0f9a055a108798656877ebe |
+| 19      | 7099605b7e062645476f6b8bb815f6fb |
+| 20      | 656c784e54c9ece7688eea64cb4d32d3 |
+| 21      | fcda343cdffbe12acec6bb8e9e9d20ca |
+| 22      | c9e82528cb97db2e5bb85781d6f38c54 |
+| 23      | 136a07f0f1740d3a9cd3688e50500d44 |
+| 24      | 25e306b149e5a0f574b81521a7ad6951 |
+| 25      | 48a0d11de49f52b12cc2c8a7a72f6218 |
+| 26      | e77e6ec609a6fedf5f8954a2f00011de |
+| 27      | 57733612f256814ab190c6ea244d2035 |
+| 28      | f759680274f023d057d8f529b27fb0f7 |
+| 29      | bfe0e5550f3e6628c2ea11e3c08978d5 |
+| 30      | 4648ed16f3f06ba4af189f5d2f9a2e15 |
+| 31      | 16542e0167d0cb6a2e0be94736af7383 |
+| 32      | e8d954081b4448ce0621caa35ba59c54 |
+| 33      | e7521511a24bf7ee87f4262dfe04d9c8 |
+| 38      | b93943ea00af4f1d4d17434a4b3a9c67 |
+| 39      | de29d2348bef88ce81fa307b2b5adddb |
+| 40      | 1bd4015d3e4beccd6f20e67404e0799d |
+| 41      | c49e723e02f8ba27682641bc473b3519 |
+| 42      | 01e1408f4cc42e6c428b12d586675463 |
+| 61      | e7c9e596adbefc8d652b1bd8d63f0d81 |
+| 69      | 5b6990d4733329fd8998f6cad81332d1 |
+| 83      | ae4a36159cc076954610627709c98f35 |
+| 84      | d9a0b2040a20276941af82fcf23fa1e1 |
+| 85      | b98aeee6b3e5e75fe359f97a1f60da9e |
+
+**GPS Files**
+
+| Version           | md5                              |
+|-------------------|----------------------------------|
+| 9367,8f79a91,0,0, | db27b914056153ff47f137fd0f91209e |
+| 9565,dfbd8fa,0,0, | 97f9794cc46b2ebddaa0b52fe27a4f8f |
+| 9567,8b05506,0,0, | c426b761147dd871e22fb887a8de630f |
+| 15974,e61dd16,126 | decbf6ac1bd747a9c78dbe00d77e9652 |
+| 18344,eb2f43f,126 | 228366f374fa3cf82a98ddcb0647fbd8 |
 
 
 <a name="fwfootnote1">[1]</a>: deep sleep detection does not work properly with Gadgetbridge, see https://github.com/Freeyourgadget/Gadgetbridge/issues/686#issuecomment-343773224
