@@ -116,7 +116,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 
 ### 1.x.x series
 
-fw ver        | fw&nbsp;type   | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5
+fw ver        | fw type   | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5
 --------------|-----------|-----------|--------|--------------|---------|---------|-------
 | 1.0.1.00    | ?         | 3.4.2     | yes    | deep sleep [\[1\]](#fwfootnote1) | 39 | 9567,8b05506,0,0, | `2e4d0a04b7c6a58bcebdb6643a164a5c`
 | 1.0.2.00[2] | ?         | 3.4.4.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 40 | 9567,8b05506,0,0, | `37ed4544d7b67ae9af2359d6f4583ae0`
@@ -186,6 +186,27 @@ fw ver        | fw&nbsp;type   | MiFit ver | tested | known&nbsp;issues | res ve
 | 9567,8b05506,0,0, | `c426b761147dd871e22fb887a8de630f` |
 | 15974,e61dd16,126 | `decbf6ac1bd747a9c78dbe00d77e9652` |
 | 18344,eb2f43f,126 | `228366f374fa3cf82a98ddcb0647fbd8` |
+
+## Firmware types
+### Latin
+Font grid size: 16x9  
+
+**Included languages**
+* Italian
+* French
+* Turkish
+* Spanish (default)
+* Russian
+* Portuguese
+* English (from 1.1.6.48)
+
+### Non-Latin
+Font grid size: 16x16  
+
+**Included languages**
+* Simplified Chinese
+* Traditional Chinese
+* English (default)
 
 
 <a name="fwfootnote1">[1]</a>: deep sleep detection does not work properly with Gadgetbridge, see https://github.com/Freeyourgadget/Gadgetbridge/issues/686#issuecomment-343773224
