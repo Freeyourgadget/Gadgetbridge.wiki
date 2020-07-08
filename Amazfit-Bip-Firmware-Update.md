@@ -50,7 +50,7 @@ Original Firmware Versions:
 - 0.0.7.90 (Tested, pre-installed with Chinese watches manufactured July 2017)
 - 0.0.8.95 (pre-installed with the "English Version" manufactured December 2017)
 
-**0.0.8 series**
+### 0.0.8 series
 
 fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
 ----------|-----------|--------|-------------------|---------|---------|--------|---------|--------
@@ -63,7 +63,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 0.0.8.97  | OTA only  | yes    | deep sleep [\[1\]](#fwfootnote1) | 16 | 9367,8f79a91,0,0, | e19cf338204b9190b88f5666399d66b5 | 2a745c9e97a561bff8472f2193086d52 | db27b914056153ff47f137fd0f91209e
 0.0.8.98  | OTA only  | yes    | deep sleep [\[1\]](#fwfootnote1) | 16 | 9367,8f79a91,0,0, | c2c5737a304b476e197ea38354b81ea8 | 2a745c9e97a561bff8472f2193086d52 | db27b914056153ff47f137fd0f91209e
 
-**0.0.9 series (introduces English language)**
+### 0.0.9 series (introduces English language)
 
  fw ver  | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
 ---------|-----------|--------|-------------------|---------|---------|--------|---------|--------
@@ -73,7 +73,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 0.0.9.49[2] | 3.1.6.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 20 | 9565,dfbd8fa,0,0, | ba17b217a85d5e48e7061f36d9e9554e | 656c784e54c9ece7688eea64cb4d32d3 | 97f9794cc46b2ebddaa0b52fe27a4f8f
 0.0.9.59[2] | 3.1.7.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 20 | 9565,dfbd8fa,0,0, | 617af082c8526b35452702798e6ce33c | 656c784e54c9ece7688eea64cb4d32d3 | 97f9794cc46b2ebddaa0b52fe27a4f8f
 
-**0.1.0 series**
+### 0.1.0 series
 
  fw ver  | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
 ---------|-----------|--------|-------------------|---------|---------|--------|---------|--------
@@ -98,7 +98,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 0.1.0.99[2] | 3.3.2.1   | no     | deep sleep [\[1\]](#fwfootnote1) | 29 | 9567,8b05506,0,0, | d00c5dbe4c1cff2de0904e9f66fd752b | bfe0e5550f3e6628c2ea11e3c08978d5 | c426b761147dd871e22fb887a8de630f
 
 
-**0.1.1 series**
+### 0.1.1 series
 
  fw ver  | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 | res-md5 | gps-md5
 ---------|-----------|--------|-------------------|---------|---------|--------|---------|--------
@@ -114,7 +114,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 0.1.1.41[2] | 3.4.0.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 37 | 9567,8b05506,0,0, | be8d0cee6ccdc89b00c6696229be2083 | 2a092f2bd12410c587dd6a4b26e7a396 | c426b761147dd871e22fb887a8de630f
 0.1.1.45[2] | 3.4.0.2   | yes    | deep sleep [\[1\]](#fwfootnote1) | 38 | 9567,8b05506,0,0, | 8db0857956bff4446277418ca5a54db8 | b93943ea00af4f1d4d17434a4b3a9c67 | c426b761147dd871e22fb887a8de630f
 
-**1.x.x series**
+### 1.x.x series
 
 fw ver        | fw type   | MiFit ver | tested | known issues | res ver | gps ver | fw-md5
 --------------|-----------|-----------|--------|--------------|---------|---------|-------
@@ -141,7 +141,7 @@ fw ver        | fw type   | MiFit ver | tested | known issues | res ver | gps ve
 | 1.1.6.36    | latin     | OTA       | no     | ? | 84 | 18344,eb2f43f,126 | `8fe059039de9176e34142b4b37bf6993`
 | 1.1.6.48    | latin     | OTA       | no     | ? | 85 | 18344,eb2f43f,126 | `984e08969abb5faa3275c9fe25f608d9`
 
-**Resource Files**
+## Resource Files
 
 | Version | md5                                |
 |---------|------------------------------------|
@@ -177,7 +177,7 @@ fw ver        | fw type   | MiFit ver | tested | known issues | res ver | gps ve
 | 84      | `d9a0b2040a20276941af82fcf23fa1e1` |
 | 85      | `b98aeee6b3e5e75fe359f97a1f60da9e` |
 
-**GPS Files**
+## GPS Files
 
 | Version           | md5                                |
 |-------------------|------------------------------------|
