@@ -116,7 +116,7 @@ fw ver    | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5 
 
 ### 1.x.x series
 
-fw ver        | fw type   | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5
+fw ver        | fw&nbsp;type   | MiFit ver | tested | known&nbsp;issues | res ver | gps ver | fw-md5
 --------------|-----------|-----------|--------|--------------|---------|---------|-------
 | 1.0.1.00    | ?         | 3.4.2     | yes    | deep sleep [\[1\]](#fwfootnote1) | 39 | 9567,8b05506,0,0, | `2e4d0a04b7c6a58bcebdb6643a164a5c`
 | 1.0.2.00[2] | ?         | 3.4.4.1   | yes    | deep sleep [\[1\]](#fwfootnote1) | 40 | 9567,8b05506,0,0, | `37ed4544d7b67ae9af2359d6f4583ae0`
