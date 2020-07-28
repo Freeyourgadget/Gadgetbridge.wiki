@@ -15,6 +15,7 @@
     - [[Mi Band 2]]
     - [[Mi Band 3]]
     - [[Mi Band 4]]
+    - [[Mi Band 5]]
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
     - [[Amazfit Bip S]]
@@ -26,6 +27,7 @@
  - [[MyKronoz ZeTime]]
  - [[Casio]]
  - [[Fossil Hybrid HR]]
+ - [[iTag]]
  - [[Support for a new Device]]
 
 **Development**
