@@ -9,15 +9,23 @@ There are multiple ways to get Gadgetbridge:
 
 * You can build Gadgetbridge from source code.
 
-* There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team. This app migth not be the latest version and we cannot guarantee that the source code is unmodified. Please see issue [#480](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/480) for some background, discussion and explanation of why the developers of Gadgetbridge will to not publish into the Play Store.
+* There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team. This app might not be the latest version and we cannot guarantee that the source code is unmodified. Please see issue [#480](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/480) for some background, discussion and explanation of why the developers of Gadgetbridge will to not publish into the Play Store.
 
 ### Pairing/Connecting new device
 
-* It is typically NOT necessary to install the MiFit app at all. Unfortunately, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices (**Mi Band 4**, **Amazfit Bip Lite**, **Amazfit GTR** and **Amazfit GTS**) are known to be the first device with this enabled from the beginning. **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
+* It is typically NOT necessary to install the MiFit app at all. Unfortunately, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices:
+   * **Mi Band 4**
+   * **Amazfit Bip Lite** 
+   * **Amazfit GTR**
+   *  **Amazfit GTS**  
+     are known to be the first device with this enabled from the beginning. 
+     **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
 * If you have the MiFit app, make sure it is not running. Kill or uninstall it.
-* Unpair the band/watch from the phone's bluetooth.
+* Unpair the band/watch from the phone's Bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
 * Make sure to give Location service permissions to Gadgetbridge.
 * Run Gadgedbridge and add new device to Gadgetbridge by pressing the Plus button.
-* After the device has been discovered, follow the instructions.
+* After the device has been discovered, follow the instructions. 
+   * **Pebble** Bluetooth Low Energy support needs to be enabled in the settings before discovery, if you wish to use it
+   * CompanionDevice API support increases the service's reliability, but it needs to be enabled in the settings before discovery, if you wish to use it
 * For further information check out the wiki for details about general configuration, some specifics about your particular device or, FAQ or developer info.
