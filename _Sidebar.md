@@ -31,6 +31,7 @@
 **Development**
  - [[How to Release]]
  - [[Developer Documentation]]
+ - [[Support for a new Device]]
  - [[New Device Tutorial]]
  - [[Translating Gadgetbridge]]
 
