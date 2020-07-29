@@ -1,4 +1,4 @@
-[[Mi Band 3]] and [[Mi Band 4]] with the official app provides a feature to start an Activity which combines GPS data (from the phone) with steps/heart rate data (from the band). 
+[[Mi Band 3]], [[Mi Band 4]] and [[Mi Band 5]] with the official app provides a feature to start an Activity which combines GPS data (from the phone) with steps/heart rate data (from the band). 
 
 Mi Band 4 even allows you to start this activity from the band itself and show GPS data on the band (TODO: confirm). Currently, Gadgetbridge does not implement this feature at all. 
 
