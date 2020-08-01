@@ -9,7 +9,7 @@ Mi Band 5 firmware updates were never part of Mi Fit, but are only made availabl
 
 Device Name                      | HW Revisions                          | Codename | Default Language |
 ---------------------------------|---------------------------------------|----------|------------------|
-Mi Smart Band 5                  | V0.44.19.2                            | Kongming | English          |
+Mi Smart Band 5                  | V0.44.19.2                            | Kongming L| English          |
 
 
 ## Installing the firmware
@@ -24,6 +24,8 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 ---------|--------|-------------------|---------|--------|---------
 1.0.0.76 | yes    | ? | 54 | `347bc1d7be3e758c8e52da0fa419aeff` | `cb4242786e5bd91e3f69bdf11d2e4b59`
 1.0.1.16 | yes    | ? | 57 | `791ba427b4e56daf1fa6f4e27f36c07a` | `c1bf77b16ea34e34799d33c72cf001b6`
+1.0.1.32 | yes    | ? | 63 | `ce39df2453a5e13c3db53628a9129a15` | `31338e2fe2402baa35400ebdf7575cc9`
+
 
 
 
