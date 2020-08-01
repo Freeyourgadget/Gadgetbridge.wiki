@@ -6,7 +6,7 @@ Gadgetbridge supports quite a few different physical devices under the iTag name
 
 It is recommended to pair/bond with the tracker if possible, but some models might crash when you try to do so. Unfortunately detecting if pairing is supported can't be automatically done.
 
-If the device reports battery status, Gadgetbridge will try to display it. If you don't see a battery indicator, the device either does not report battery status or does so non-standard.
+If the device reports battery status, Gadgetbridge will try to display it. If you don't see a battery indicator, the device either does not report battery status or does so in a non-standard way.
 
 
 
