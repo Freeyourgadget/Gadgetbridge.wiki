@@ -1,6 +1,6 @@
 You're on this page probably because you saw a notification with the content being something like:
 
-> Failed to start background service
+> Failed to start background service  
 > Starting the background service failed because…
 
 This notification means that Gadgetbridge was prevented from starting the background service it needs in order to function properly.
