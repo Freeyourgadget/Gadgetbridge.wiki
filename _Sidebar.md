@@ -48,3 +48,5 @@
  - [When will a new release appear on f-droid](When-will-a-new-release-appear-on-f-droid)
  - [[SMS notifications are lost somewhere]]
  - [[Incoming call notification on Lineage OS]]
+ - [[Failed to start background service]]
+ 
