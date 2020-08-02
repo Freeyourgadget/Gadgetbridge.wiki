@@ -11,3 +11,5 @@ Possible fixes:
 * Enable "CompanionDevice Pairing" in Gadgetbridge's settings (available if you have Android 8 or up)
 * Disable battery optimizations on Gadgetbridge
 * Allow "Start on boot" under "Other permissions" if you have a Xiaomi phone
+
+If none of those work and you still see this notification, please open an issue.
