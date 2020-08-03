@@ -81,10 +81,10 @@ Use one of the `nodomain.freeyourgadget.gadgetbridge.util.GB#toast()` methods to
 ```
 import nodomain.freeyourgadget.gadgetbridge.util.GB;
 ...
-GB.toast("Error exporting device specific preferences", Toast.LENGTH_SHORT, GB.ERROR, e);
+GB.toast("My toast message", Toast.LENGTH_SHORT, GB.ERROR, e);
 ```
+<img src="toast_message.png" alt="My toast message" width="200"/>
 
-![toast message](toast_message.png "My toast message")
 
 
 ### Database
