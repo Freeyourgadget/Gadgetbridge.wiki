@@ -63,11 +63,26 @@ https://android.googlesource.com/platform/external/bluetooth/bluedroid/+/android
 ### Logging
 We use `slf4j` for logging, so just use `LoggerFactory.getLogger(Your.class)` and log away. The output will be written to the Android Log (so you can get it with logcat or Android Studio) as well as to the file `/sdcard/Android/data/nodomain.freeyourgadget.gadgetbridge/files/gadgetbridge.log`. File logging needs to be enabled in Gadgetbridge's preferences, first.
 
+```
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+...
+private static final Logger LOG = LoggerFactory.getLogger(Your.class);
+...
+LOG.error("Error accessing database", e);`
+```
+
 ### Information Display
 Use one of the `nodomain.freeyourgadget.gadgetbridge.util.GB#toast()` methods to display information to the user. They
 
-- not only display, but also log warnings and errors
+- the toast when given an exception also logs warnings and errors, so with the toast you not have to use LOG afterwards.
 - can safely be called from a background thread
+
+```
+import nodomain.freeyourgadget.gadgetbridge.util.GB;
+...
+GB.toast("Error exporting device specific preferences", Toast.LENGTH_SHORT, GB.ERROR, e);
+```
 
 ### Database
 We use `greenDAO` for database access. See `nodomain.freeyourgadget.gadgetbridge.daogen.GBDaoGenerator` for entity definition and generation.
