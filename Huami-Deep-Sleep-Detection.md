@@ -9,5 +9,5 @@ We ignore those information completely because despite of some theories and disc
 Having said that, the `Use heart rate sensor to improve sleep detection" works and you get good view into your HR during sleep:
 
 
-<img src="sleep_01.png" alt="Sleep example 1" width="400"/>
-<img src="sleep_02.jpg" alt="Sleep example 2" width="400"/>
+<img src="sleep_01.png" alt="Sleep example 1" width="350"/>
+<img src="sleep_02.jpg" alt="Sleep example 2" width="350"/>
