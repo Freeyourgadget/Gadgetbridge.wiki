@@ -84,5 +84,8 @@ import nodomain.freeyourgadget.gadgetbridge.util.GB;
 GB.toast("Error exporting device specific preferences", Toast.LENGTH_SHORT, GB.ERROR, e);
 ```
 
+![toast message](toast_message.png "My toast message")
+
+
 ### Database
 We use `greenDAO` for database access. See `nodomain.freeyourgadget.gadgetbridge.daogen.GBDaoGenerator` for entity definition and generation.
