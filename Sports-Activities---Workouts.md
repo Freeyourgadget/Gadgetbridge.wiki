@@ -36,6 +36,7 @@ This shows details about the activity. If GPX is part of the activity, it can be
 
 <img src="images/workouts/open_with.jpg" alt="open with" width="200">
 
+Note: as of August 2020, this is unreleased feature.
 
 ## GPX files
 
