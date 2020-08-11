@@ -7,7 +7,7 @@ Contents
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
 * [BipOS](Amazfit-Bip-OS)
 * [Weather information](Weather)
-* [Export of activities](Amazfit-export-of-activities)
+* [Sports Activities - Workouts](Amazfit-export-of-activities)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Button Actions](Huami-Button-Actions)

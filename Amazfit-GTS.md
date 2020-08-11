@@ -2,7 +2,7 @@ Contents
 * [Pairing](Huami-Server-Pairing)
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
-* [Export of activities](Amazfit-export-of-activities)
+* [Sports Activities - Workouts](Amazfit-export-of-activities)
 
 ## Pairing
 
