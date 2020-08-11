@@ -1,0 +1,58 @@
+Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). All workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data, a GPX file can be exported to your phone or shared with another android application. The GPX file also contains Heart Rate data, if it was recorded.
+
+Use the running man icon <img src="images/workouts/icon_running.png" alt="running man icon" width="20"> in the device card to open the Sports Activities page:
+
+<img src="images/workouts/device_menu.jpg" alt="device menu" width="200">
+
+## Sports Activities page
+Here you can synchronize activities from the device, view them and also delete.
+
+<img src="images/workouts/syncing.jpg" alt="activities list" width="200">
+
+
+## Sports Activity data synchronization 
+
+Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched, **you have to sync again to get the next activity and so on**.
+
+
+Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later, by using the three dots menu ⋮ → `Reset fetch time`, setting the time back and re-syncing. This can be usefull for debugging or if parsing during fetching has been improved.
+
+<img src="images/workouts/menu_reset.jpg" alt="menu reset" width="200">
+
+
+
+## Selecting, management and viewing
+
+Tapping on an Activity opens up a detail, long tap allows multiselection and further Delete or Share the GPX file, if the activity contains it. You can also share the GPX later from the Sports Activity Detail page.
+
+<img src="images/workouts/selecting.jpg" alt="selecting" width="200">
+
+
+## Sports Activity Detail
+
+This shows details about the activity. If GPX is part of the activity, it can be shared.
+
+<img src="images/workouts/activity_detail.jpg" alt="activity detail" width="200">
+
+<img src="images/workouts/open_with.jpg" alt="open with" width="200">
+
+
+## GPX files
+
+GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files. The prefix is "gadgetbridge-track-" followed by the date/time.
+
+## View GPX data
+
+You can view the GPX file with for example these FLOSS applications:
+
+- on mobile:
+   - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
+   - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
+   - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+
+- on desktop:
+   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
+
+
+## Not supported features
+Please be aware that not every detail of the workout is currently being stored in Gadgetbridge. Also, interpretting the data is a challenge, if you spot an issue, try to figure out what the correct representation might be and please report.
