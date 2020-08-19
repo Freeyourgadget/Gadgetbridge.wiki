@@ -6,7 +6,7 @@ There is a persistent notification in the Notifications drawer.
 
 <img src=images/notifications/persistent_notification.jpg width=200>
 
-For the most time, this is actually required, to ensure that Gadgetbridge keeps running an background and keeps Bluetooth connection with the band/watch (even if the application is not currently open and used), that is required by Android itself. This notification can be hidden via Settings →  "Hide the Gadgetbridge notification". In Android 10, this settings might not be working anymore, but you can hide the notification on Android 10 when you long-press on the notification and hide it from there.
+For the most time, this is actually required, to ensure that Gadgetbridge keeps running in the background and keeps Bluetooth connection with the band/watch (even if the application is not currently open and used), that is required by Android itself. This notification can be hidden via Settings →  "Hide the Gadgetbridge notification". In Android 10, this settings might not be working anymore, but you can hide the notification on Android 10 when you long-press on the notification and hide it from there.
 
 ### Phone Calls, SMS, generic notification support
 
@@ -22,13 +22,15 @@ Notification when you reach your daily goal, like steps etc. Some devices might 
 
 ### Notification blacklist management
 
+You can adjust very previse notification filtering for each individual application installed on the Android device.
+
 #### App blacklisting
 
-For each app on the Android device, you can choose if notifications are Enabled or Disabled.
+For each app (you can search for a particular app), you can choose if notifications are Disabled (blacklisted) by checking the NOTIF checkbox.
 
 <img src=images/notifications/list.jpg width=200>
 
-This can also be done in bulk for all apps, via dots **⋮** menu.
+You can also set all apps to enabled/disabled in bulk via the dots **⋮** menu.
 
 <img src=images/notifications/bulk_menu.jpg width=200>
 
