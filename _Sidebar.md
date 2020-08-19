@@ -4,6 +4,7 @@
  - [[Home]]
  - [ReadMe](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/README.md)
  - [[Configuration]]
+ - [[Notifications]]
  - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
  - [[Widget]]
 
