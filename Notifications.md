@@ -28,13 +28,13 @@ For each app on the Android device, you can choose if notifications are Enabled 
 
 <img src=images/notifications/list.jpg width=200>
 
-This can also be done in bulk for all apps, via dots ⋮ menu.
+This can also be done in bulk for all apps, via dots **⋮** menu.
 
 <img src=images/notifications/bulk_menu.jpg width=200>
 
 #### Detailed per app filtering
 
-For each app, you can establish detailed filtering rules, allowing to forward or block particular notification based on it's content.
+For each app, you can establish detailed filtering rules, allowing to forward or block particular notification based on it's content. Click on the hamburger menu of each app **☰**, so the the required rules.
 
 <img src=images/notifications/filter01.jpg width=200>
 <img src=images/notifications/filter02.jpg width=200>
