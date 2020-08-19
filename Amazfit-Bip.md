@@ -1,6 +1,7 @@
 Contents
 * [Amazfit Bip status](#amazfit-bip-status)
 * [Getting started](#getting-started)
+* [[Notifications]]
 * [Pairing](#pairing)
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
