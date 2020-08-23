@@ -28,13 +28,22 @@ Tapping on an Activity opens up a detail, long tap allows multiselection and fur
 <img src="images/workouts/selecting.jpg" alt="selecting" width="200">
 
 
+## Filtering and summary statistics
+
+You can use the Filter icon to define a filter, then see statistics of the filtered activities by tapping the Statistics icon.
+
+<img src="images/workouts/filter.jpg" alt="activity detail" width="200">
+<img src="images/workouts/statistics.jpg" alt="open with" width="200">
+
 ## Sports Activity Detail
 
-This shows details about the activity. If GPX is part of the activity, it can be shared.
+This shows details about the activity. If GPX is part of the activity, it can be shared. You can edit Name of the activity by tapping the pencil icon.
 
 <img src="images/workouts/activity_detail.jpg" alt="activity detail" width="200">
-
 <img src="images/workouts/open_with.jpg" alt="open with" width="200">
+
+
+
 
 Note: as of August 2020, this is unreleased feature.
 
