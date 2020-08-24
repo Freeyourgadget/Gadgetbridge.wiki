@@ -37,7 +37,7 @@ You can use the Filter icon to define a filter, then see statistics of the filte
 
 ## Sports Activity Detail
 
-This shows details about the activity. If GPX is part of the activity, it can be shared. You can edit Name of the activity by tapping the pencil icon.
+This shows details about the activity. If GPX is part of the activity, it can be shared. You can edit Name of the activity by tapping the pencil icon. There is a hidden function here: if you long tap on the activity icon, the values will switch from recalculated (for example min/km) to raw, as provided by the band (for example sec/m). This is useful for troubleshooting.
 
 <img src="images/workouts/activity_detail.jpg" alt="activity detail" width="200">
 <img src="images/workouts/open_with.jpg" alt="open with" width="200">
