@@ -30,19 +30,22 @@ Tapping on an Activity opens up a detail, long tap allows multiselection and fur
 
 ## Filtering and summary statistics
 
-You can use the Filter icon to define a filter, then see statistics of the filtered activities by tapping the Statistics icon.
+You can use the Filter icon <img src="images/workouts/filter.jpg" alt="icon filter" width="20"> to define a filter, then see statistics of the filtered activities by tapping the Statistics icon <img src="images/workouts/ic_stats.png" alt="stats icon" width="20">.
 
-<img src="images/workouts/filter.jpg" alt="activity detail" width="200">
-<img src="images/workouts/statistics.jpg" alt="open with" width="200">
+<img src="images/workouts/filter.jpg" alt="filter window" width="200">
+<img src="images/workouts/statistics.jpg" alt="statistics drawer" width="200">
 
 ## Sports Activity Detail
 
-This shows details about the activity. If GPX is part of the activity, it can be shared. You can edit Name of the activity by tapping the pencil icon. There is a hidden function here: if you long tap on the activity icon, the values will switch from recalculated (for example min/km) to raw, as provided by the band (for example sec/m). This is useful for troubleshooting.
+This shows details about the activity. If GPX is part of the activity, it can be shared. There is a hidden function here: if you long tap on the activity icon, the values will switch from recalculated (for example min/km) to raw, as provided by the band (for example sec/m). This is useful for troubleshooting.
 
 <img src="images/workouts/activity_detail.jpg" alt="activity detail" width="200">
 <img src="images/workouts/open_with.jpg" alt="open with" width="200">
 
+You can edit Name of the activity by tapping the pencil icon <img src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
+
+<img src="images/workouts/label.jpg" alt="edit name" width="200">
 
 
 Note: as of August 2020, this is unreleased feature.
