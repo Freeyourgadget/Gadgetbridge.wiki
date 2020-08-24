@@ -30,7 +30,7 @@ Tapping on an Activity opens up a detail, long tap allows multiselection and fur
 
 ## Filtering and summary statistics
 
-You can use the Filter icon <img src="images/workouts/filter.jpg" alt="icon filter" width="20"> to define a filter, then see statistics of the filtered activities by tapping the Statistics icon <img src="images/workouts/ic_stats.png" alt="stats icon" width="20">.
+You can use the Filter icon <img src="images/workouts/ic_filter.png" alt="icon filter" width="20"> to define a filter, then see statistics of the filtered activities by tapping the Statistics icon <img src="images/workouts/ic_stats.png" alt="stats icon" width="20">.
 
 <img src="images/workouts/filter.jpg" alt="filter window" width="200">
 <img src="images/workouts/statistics.jpg" alt="statistics drawer" width="200">
