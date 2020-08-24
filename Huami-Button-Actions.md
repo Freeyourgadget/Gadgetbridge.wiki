@@ -6,6 +6,8 @@ Currently, this is available in MiBand 2, Amazfit Bip and Amazfit Bip Lite. (kno
 You can configure Gadgetbridge to trigger an action or send a broadcast message with a variable `button_id, which is a number indicating an id of the triggered event.
 
 
+<img src="images/button_actions.jpg" alt="button actions" width="200">
+
 ### Gadgetbridge configuration:
 
 * In `Device specific settings` go to `Button actions`.

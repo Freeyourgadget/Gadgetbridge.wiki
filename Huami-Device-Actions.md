@@ -6,6 +6,7 @@ Currently, this is available in MiBand and Amazfit devices (know about mode? Ple
 
 You can configure Gadgetbridge to either trigger a pre-built action or send a broadcast message.
 
+<img src="images/device_actions.jpg" alt="device actions" width="200">
 
 ### Gadgetbridge configuration:
 
