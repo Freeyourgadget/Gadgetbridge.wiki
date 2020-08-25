@@ -2,6 +2,7 @@ The information present in this page is the result of reverse engineering the co
 
 __This article is work in progress__
 
+(there is a Kaitai format protocol [implementation](https://github.com/ildar/kaitai_struct_formats/tree/ble_peripheral/network/ble_peripheral))
 # Device operation logic
 
 These smart watches operate in a autonomous way without requiring permanent connection to another device (e.g, smartphone). Once configured, they will operate accordingly. Some devices, such as the Makibes F68 provide a screen that can be used to configure their operation. Others will rely on a configuration provided by a host device.
