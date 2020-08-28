@@ -28,7 +28,19 @@ The Data Export function exports database with your activity, sports activities 
 
 NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!
 
-The Gadgetbridge activity database can be exported to SQLite format to extract its data for further analysis.
+#### Exported files:
+
+
+* `Export_preference` - your global preferences
+* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences
+* `Gadgetbridge` - activity, sleep, activity data
+* `gadgetbridge-track-2020-04-14T17_14_29+02_00.gpx` - GPX file (might contain GPS, Heartrate...)
+
+#### Database
+
+The Gadgetbridge activity database is be exported to SQLite format and can be used for further analysis or visualization.
+
+#### Database management
 
 Under the main menu, go to `Database management`. Exported data will be in the `Gadgdetbridge` file under a directory shown on the screen.
 
