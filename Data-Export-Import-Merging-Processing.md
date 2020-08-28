@@ -1,6 +1,10 @@
-### Data Export, Import, Merging, Processing...
+### Backup your data
 
-Make sure to always keep backups of your data. Commands below could be descructive. You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data.
+Make sure to always keep backups of your data. Commands below could be descructive. You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data. 
+
+The Data Export function exports database with your activity, sports activities and other data. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`.
+
+NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!
 
 
 #### Contents
@@ -19,6 +23,10 @@ Make sure to always keep backups of your data. Commands below could be descructi
 
 ### Data export
 
+The Data Export function exports database with your activity, sports activities and other data. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`.
+
+NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!
+
 The Gadgetbridge activity database can be exported to SQLite format to extract its data for further analysis.
 
 Under the main menu, go to `Database management`. Exported data will be in the `Gadgdetbridge` file under a directory shown on the screen.
@@ -26,7 +34,6 @@ Under the main menu, go to `Database management`. Exported data will be in the `
 For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
 
 Some Android versions might not have yet created the `/storage/emulated/0`, resulting in GB error saying, 'Cannot find export path'. This was probably because there was no /storage/sdcard0/ directory. After inserting external storage and tried exporting, Android probably created the `/storage/sdcard0/` directory. `/storage/sdcard0/` is still in local storage.
-
 
 
 ### Data import
