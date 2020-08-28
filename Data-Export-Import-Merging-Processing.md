@@ -9,6 +9,7 @@ The Data Export function exports database with your activity, sports activities 
 
 #### Contents
 
+* [Data Backup](#backup-your-data)
 * [Data export](#data-export)
 * [Data import](#data-import)
 * [Data Auto export](#data-auto-export)
