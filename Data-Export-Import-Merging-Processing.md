@@ -4,8 +4,8 @@ Make sure to always keep backups of your data. Commands below could be descructi
 
 The Data Export function exports database with your activity, sports activities and other data. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`.
 
-**NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!
-**
+**NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!**
+
 
 #### Contents
 
