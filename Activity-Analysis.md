@@ -40,6 +40,12 @@ Besides the display it basically provides the same functionality as Miband 1s in
  * Currently the sleep start/end time are applied over a previously received time range by Gadgetbridge
  * See https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Pebble-datalog for further details
 
+### Issue tracker topics
+
+There are **many** issues in the tracker about this. Even if you simply sort issues by "most commented", you will get those interesting discussions. Here is one of them, with some tables of decoded/thougt of activity analysis.
+
+* https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/686
+
 ## Sources
 
 Ainsworth, B. E., Haskell, W. L., Whitt, M. C., Irwin, M. L., Swartz, A. M., Strath, S. J., O'brien, W. L., Bassett, D. R., Jr., Schmitz, K. H., Emplaincourt, P. O., Jacobs, D. R. Jr., & Leon, A. S. (2000, September). Compendium of physical activities: An update of activity codes and MET intensities. Medicine & Science in Sports & Exercise, 32, 498-516. doi:10.1097/00005768-200009001-00009. Retrieved from http://www.juststand.org/portals/3/literature/compendium-of-physical-activities.pdf 
