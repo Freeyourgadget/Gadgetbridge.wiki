@@ -4,7 +4,7 @@ Currently not implemented, but there's the possibility to use companion device p
 
 You might use this method of pairing devices for initial configuration of a BLE-capable smart watch, for example. See more details here: https://developer.android.com/guide/topics/connectivity/companion-device-pairing
 
-To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect it (long tap the device in Gadgetbridge Control Center), then press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, see the device listed (it might say Already bonded), tap it and follow the process:
+To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect it (long tap the device in Gadgetbridge Control Center), then press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, see the device listed (it might say Already bonded), tap it and follow the process. See step by step:
 
 * Disconnect first:
 
