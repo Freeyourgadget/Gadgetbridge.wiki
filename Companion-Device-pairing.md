@@ -2,7 +2,7 @@ On phones running Android 8.0 (API level 26) and higher, it's possible to use co
 
 You might use this method of pairing devices for initial configuration of a BLE-capable smart watch, for example. See more details here: https://developer.android.com/guide/topics/connectivity/companion-device-pairing
 
-To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect it (long tap the device in Gadgetbridge Control Center), then press the + icon, see the device listed (it might say Already bonded), tap it and follow the process:
+To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect it (long tap the device in Gadgetbridge Control Center), then press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, see the device listed (it might say Already bonded), tap it and follow the process:
 
 * Disconnect first:
 
