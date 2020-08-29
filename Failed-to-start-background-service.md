@@ -8,7 +8,7 @@ This notification means that Gadgetbridge was prevented from starting the backgr
 Possible fixes:
 
 * Enable "Autostart" under the application's settings available in the Settings **of your phone**
-* Enable "CompanionDevice Pairing" in Gadgetbridge's settings (available if you have Android 8 or up)
+* Enable [CompanionDeviceManager Pairing](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Companion-pairing) in Gadgetbridge's settings (available if you have Android 8 or up)
 * Disable battery optimizations on Gadgetbridge
 * Allow "Start on boot" under "Other permissions" if you have a Xiaomi phone
 
