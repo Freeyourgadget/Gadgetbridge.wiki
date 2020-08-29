@@ -10,7 +10,7 @@ To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect
 
 <img src="images/pairing/pairing-02.jpg" alt="disconnected" width="200">
 
-* Tap the <img src="images/pairing/plus.jpg" alt="plus icon" width="200"> and select device in the list:
+* Tap the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> and select device in the list:
 
 <img src="images/pairing/pairing-03.jpg" alt="list" width="200">
 
