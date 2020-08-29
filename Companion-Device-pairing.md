@@ -22,7 +22,7 @@ To utilize this in Gadgetbridge, you must re-pair your device. Simply disconnect
 
 <img src="images/pairing/pairing-04.jpg" alt="pairing" width="200">
 
-* Select yes on the Link question:
+* Select OK on the Link question:
 
 <img src="images/pairing/pairing-05.jpg" alt="linking" width="200">
 
