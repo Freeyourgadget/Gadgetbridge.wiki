@@ -1,8 +1,8 @@
 ## Configurable device events
 
-Some devices provide information when a particular event has been detected (for example Wake up, Falling asleep). In Gadgetbridge, you can assign a actions to these events.
+Some devices provide information when a particular event has been detected (for example Wake up, Falling asleep). In Gadgetbridge, you can assign actions to these events.
 
-Currently, this is available in MiBand and Amazfit devices (know about mode? Please help with edits).
+Currently, this is available in MiBand and Amazfit devices (know about more? Please help with edits).
 
 You can configure Gadgetbridge to either trigger a pre-built action or send a broadcast message.
 
