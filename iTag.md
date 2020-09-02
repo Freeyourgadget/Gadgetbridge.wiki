@@ -8,5 +8,6 @@ It is recommended to pair/bond with the tracker if possible, some of the iTag de
 
 If the device reports battery status, Gadgetbridge will try to display it. If you don't see a battery indicator, the device either does not report battery status or does so in a non-standard way.
 
+See also similar [Nut devices](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Nut).
 
 
