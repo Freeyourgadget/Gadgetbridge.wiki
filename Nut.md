@@ -6,9 +6,30 @@ As with the iTag series, the Nut devices function as low-powered BLE beacons wit
 
 Purchasing of these devices **is not recommended**. They do not use standard methods for providing the needed functionality and without Gadgetbridge's support the devices require sign-up to use the official app. There's also the issue of account-based DRM, the devices get locked to a single account and have no official way of reuse. The price is also extraorbitant when iTag devices are 5-10x cheaper.
 
-
 The OTA firmware images `firmware_sys.hex` or `firmware_sys.zip` use the AES key `16e92d2456e3d7a5`, "standard" Nordic DFU is used for firmware upload.
+
 
 ### Nut Mini
 
 Based on the nRF51802 MCU.
+
+UUIDs used to communicate with the device:
+```
+   1803-0000-1000-8000-00805f9b34fb
+   1802-0000-1000-8000-00805f9b34fb
+   2a06-0000-1000-8000-00805f9b34fb
+   180a-0000-1000-8000-00805f9b34fb
+   2a26-0000-1000-8000-00805f9b34fb
+   2a27-0000-1000-8000-00805f9b34fb
+   2a29-0000-1000-8000-00805f9b34fb
+   180f-0000-1000-8000-00805f9b34fb
+   2a19-0000-1000-8000-00805f9b34fb
+   ff00-0000-1000-8000-00805f9b34fb
+   ff02-0000-1000-8000-00805f9b34fb
+   ff05-0000-1000-8000-00805f9b34fb
+   ff01-0000-1000-8000-00805f9b34fb
+   ffe0-0000-1000-8000-00805f9b34fb
+   ffe1-0000-1000-8000-00805f9b34fb
+   1530-0000-1000-8000-00805f9b34fb
+   2902-0000-1000-8000-00805f9b34fb
+```
