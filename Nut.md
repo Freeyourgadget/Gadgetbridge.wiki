@@ -1,6 +1,6 @@
 The devices are very similar to the [iTag series](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/iTag). Gadgetbridge does **not support** these devices at the moment. 
 
-There are various models available called "Nut Nutale", "Nut Find3", "Nut Mini"  and  "Nut Smart", there's also probably a "Nut Find2". The devices might also be sold under the names of "Nut Find 3" and "NutMini".
+There are various models available called "Nut Nutale", "Nut Find3", "Nut Mini"  and  "Nut Smart", there's also probably a "Nut Find2". The devices might also be sold under the names of "Nut Find 3", "Nutale Focus" and "NutMini".
 
 As with the iTag series, the Nut devices function as low-powered BLE beacons with the option to make sound and/or flash lights to locate the thing they're attached to. 
 
