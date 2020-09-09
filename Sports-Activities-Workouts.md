@@ -1,5 +1,8 @@
 Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). All workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data, a GPX file can be exported to your phone or shared with another android application. The GPX file also contains Heart Rate data, if it was recorded.
 
+**If you have activities synced before August 2020 showing only date information + GPX and if these activities are still on the device, you can re-fetch them to get more information, thanks to new parsing implemented in August 2020. See details [here](#sports-activity-data-synchronization).**
+
+
 Use the running man icon <img src="images/workouts/icon_running.png" alt="running man icon" width="20"> in the device card to open the Sports Activities page:
 
 <img src="images/workouts/device_menu.jpg" alt="device menu" width="200">
@@ -12,10 +15,10 @@ Here you can synchronize activities from the device, view them and also delete.
 
 ## Sports Activity data synchronization 
 
-Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched, **you have to sync again to get the next activity and so on**.
+Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched at a time, **you have to sync again to get the next activity and so on**.
 
 
-Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later, by using the three dots menu ⋮ → `Reset fetch time`, setting the time back and re-syncing. This can be usefull for debugging or if parsing during fetching has been improved.
+* Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later, by using the three dots menu ⋮ → `Reset fetch time`, setting the time back and re-syncing. This can be usefull for debugging or if parsing during fetching has been improved.
 
 <img src="images/workouts/menu_reset.jpg" alt="menu reset" width="200">
 
