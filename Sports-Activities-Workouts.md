@@ -18,7 +18,7 @@ Here you can synchronize activities from the device, view them and also delete.
 Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched at a time, **you have to sync again to get the next activity and so on**.
 
 
-* Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later, by using the three dots menu ⋮ → `Reset fetch time`, setting the time back and re-syncing. This can be usefull for debugging or if parsing during fetching has been improved.
+Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later by using the three dots menu ⋮ → `Reset fetch time`, setting the time back (to date before this activity happened) and re-syncing.
 
 <img src="images/workouts/menu_reset.jpg" alt="menu reset" width="200">
 
