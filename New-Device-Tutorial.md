@@ -313,8 +313,9 @@ runtime automatically!
 If you need a setting that is not availible in any of the xml files, you have to
 create your own. But please keep in mind to use generic key names, do not
 prefix them with your device name or anything! Try to create xml files that
-can be reused for other devices. If you think it is very unlikely that is
-can be reused.
+can be reused for other devices. If you think you need settings that are
+unlikely being reused by other devices, create a
+devicesettings_superband4000.xml file where you collect those setting.
 
 ### Accessing settings from you device's support class
 
