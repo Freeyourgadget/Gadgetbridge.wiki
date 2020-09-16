@@ -74,18 +74,18 @@ You can see that each device defines it's own table, some of them more then one.
 * Different devices provide different data (some provide HR data, some not), others may have an environment light sensor.
 * Each device uses a different way of encoding the data
 * Some devices provide data though additional data streams (eg. sleep overlay data with from-to timestamps)
-* Most imporant: This allows us to store data as raw as possible and interpreting things on the fly. A good example are Huami devices which encode unknown flags which we store but do not know how to make sense of them, if we did we could properly interpret past data
+* Most important: This allows us to store data as raw as possible and interpreting things on the fly. A good example are Huami devices which encode unknown flags which we store but do not know how to make sense of them, if we did we could properly interpret past data
 
 Start by adding a new method (imagine the Super Band 4000 device again).
-The following would beappropirate for a device which has a step counter, HR, and activity types (sleep, deepsleep, awake,...)
+The following would be appropriate for a device which has a step counter, HR, and activity types (sleep, deepsleep, awake,...)
 
-Heart rate is normally in bpm, and steps are an absolute number, so these are pretty straigt forward.
+Heart rate is normally in bpm, and steps are an absolute number, so these are pretty straight forward.
 
 For activity types it is often more complicated because there are often custom or unknown values for different vendors. By keeping the raw value we prevent information loss: We can interpret the values on the fly and charts will be updated accordingly when the code that interprets the value will be updates.
 
-Also the intensity has often differnt ranges, 0-255 or 0-15 for example. We want to keep them raw, they will be normalized by the Sample provider (see next section).
+Also the intensity has often different ranges, 0-255 or 0-15 for example. We want to keep them raw, they will be normalized by the Sample provider (see next section).
 
-The method that defindes the database table would look like:
+The method that defines the database table would look like:
 
 ```
 private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user, Entity device) {
@@ -255,6 +255,70 @@ private void processSamples(byte[] data) {
 Thats it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
+
+## Per-Device settings
+
+Historcally Gadgetbridge had device type specific settings, which were
+submenus in the global Settings activity. While there are still some
+submenus like "Pebble" or "Mi Band/Amazfit" those are considered deprecated
+and new devices should implement settings by relying on the "per-device"
+settings "framework" which Gadgetbridge provides. Using the framework will
+make a "settings" icon visible inside the device card in the Gadgetbridge
+main screen.
+
+There are multiple reasons why we are switching to per-device settings:
+
+1) A growing list of devices that are supported let the menu grow and it was
+already  cluttered while most of the devices listed are completely
+uninteresting to users who only uses one single devie
+
+2) Per-device settings allows to configure devices of the same type in a
+different way, this is even necessary for paring keys that some newer
+devices require to be obtained before using Gadgetbridge.
+
+3) Amazfit/Mi Band devices all have a different feature set, and people will
+not understand why they are presented options that won't work on their
+device.
+
+### Adding list of supported settings to the device coordinator class
+
+Technically you provide a list of xml snippets that are combined to a
+settings activity during runtime.
+
+You can find those that are already present here in 
+
+```
+./app/src/main/res/xml/devicesettings_*.xml
+```
+
+To specify which ones are supported for you device add a list in your SuperBand4000Coordinator
+
+```
+    @Override
+    public int[] getSupportedDeviceSpecificSettings(GBDevice device) {
+        return new int[]{
+                R.xml.devicesettings_timeformat,
+                R.xml.devicesettings_disconnectnotification,
+                R.xml.devicesettings_pairingkey
+        };
+    }
+```
+
+In this example, your super band supports switching the time format bewtween am/pm
+and 24h, allows you to receive a disconnect notification if the Bluetooth
+connection drops and a pairing key can be specified to use with the device.
+Those three settings will be combined into a settings activity during
+runtime automatically!
+
+If you need a setting that is not availible in any of the xml files, you have to
+create your own. But please keep in mind to use generic key names, do not
+prefix them with your device name or anything! Try to create xml files that
+can be reused for other devices. If you think it is very unlikely that is
+can be reused.
+
+### Accessing settings from you device's support class
+
+TODO
 
 ## Final Words
 We hope that this tutorial will help you get started with adding support for new devices in Gadgetbridge.
