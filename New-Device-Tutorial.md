@@ -297,16 +297,14 @@ To specify which ones are supported for you device add a list in your SuperBand4
     @Override
     public int[] getSupportedDeviceSpecificSettings(GBDevice device) {
         return new int[]{
-                R.xml.devicesettings_timeformat,
+                R.xml.devicesettings_dateformat,
                 R.xml.devicesettings_disconnectnotification,
                 R.xml.devicesettings_pairingkey
         };
     }
 ```
 
-In this example, your super band supports switching the time format bewtween am/pm
-and 24h, allows you to receive a disconnect notification if the Bluetooth
-connection drops and a pairing key can be specified to use with the device.
+In this example, your super band supports switching the date format, allows you to receive a disconnect notification if the Bluetooth connection drops, and a pairing key can be specified to use with the device.
 Those three settings will be combined into a settings activity during
 runtime automatically!
 
@@ -319,7 +317,36 @@ devicesettings_superband4000.xml file where you collect those setting.
 
 ### Accessing settings from you device's support class
 
-TODO
+To access a SharedPreferences object which is specific to the device in use there is a helper function in `GBApplicaction` called `getDeviceSpecificSharedPrefs()`. 
+
+```
+SharedPreferences prefs = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress());
+````
+No you can access the settings by the same key that was defined in the corresponding devicesettings_*xml file.
+
+### Reacting to changes on the fly
+
+Most alredy defined preferences have a handler that will cause `onSendConfiguration(String config)` to be called in your Support class.
+
+For the example of the date format it can look like this:
+
+```
+public void onSendConfiguration(String config) {
+    TransactionBuilder builder;
+    switch (config) {
+        case DeviceSettingsPreferenceConst.PREF_DATEFORMAT:
+            String dateFormat = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress()).getString("dateformat", "MM/dd/yyyy");
+            // send something to the watch
+            break;
+    }
+           
+```
+
+If you created a new xml file with a new setting you can add a new change handler for the key you specified in the devicesetting_*xml file by adding one line to `DeviceSpecificSettingsFragment.java`
+
+```
+    addPreferenceHandlerFor(PREF_MYNEWPREF);
+```
 
 ## Final Words
 We hope that this tutorial will help you get started with adding support for new devices in Gadgetbridge.
