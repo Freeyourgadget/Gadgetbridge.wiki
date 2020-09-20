@@ -54,9 +54,6 @@ You can edit Name of the activity by tapping the pencil icon <img src="images/wo
 
 <img src="images/workouts/label.jpg" alt="edit name" width="200">
 
-
-Note: as of August 2020, this is unreleased feature.
-
 ## GPX files
 
 GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files. The prefix is "gadgetbridge-track-" followed by the date/time.
