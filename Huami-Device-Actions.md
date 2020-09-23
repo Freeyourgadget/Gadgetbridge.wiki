@@ -18,3 +18,13 @@ You can configure Gadgetbridge to either trigger a pre-built action or send a br
 
 You can use apps like Easer or Tasker to run additional appliacations, command or actions when the Broadcast messages are sent. See [example configuration](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Huami-Button-Actions#user-content-easer) in a similar topic.
 
+
+#### Tasker example configuration
+
+This shows how intent broadcasts can be used with Tasker. Please feel free to expand this.
+
+<img src="images/device_actions/tasker01.png" alt="Tasker 1" width="200"/>
+
+<img src="images/device_actions/tasker02.png" alt="Tasker 2" width="200"/>
+
+
