@@ -50,6 +50,8 @@ This example shows how to make play/pause toggle to the broadcast `nodomain.free
 **Note:** "Toggle Play/Pause" via Easer will hang up a phone call.
 
 
+### Tasker example:
 
+[Device actions Tasker example](Huami-Device-Actions#user-content-tasker-example-configuration)
 
 
