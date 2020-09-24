@@ -1,5 +1,5 @@
-|Name      |Manufacturer| supportsActivityDataFetching | supportsActivityTracking | supportsActivityTracks | allowFetchActivityData | supportsScreenshots | supportsSmartWakeup | supportsAlarmSnoozing | |  
-|----------|------------| ---------------------------- | ------------------------ |
+|Name      |Manufacturer| supportsActivityDataFetching | supportsActivityTracking | supportsActivityTracks | allowFetchActivityData | supportsScreenshots | supportsSmartWakeup | supportsAlarmSnoozing
+|----------|------------| ---------------------------- | ------------------------ | ---------------------- | ---------------------- |-------------------- |-------------------- |--------------------- |
 |Mi Band 5 |Huami |Yes |Yes |Yes |No |No |No |Yes 
 |Mi Scale 2 |Huami |No |No |No |No |No |No |No 
 |Amazfit Bip |Huami |Yes |Yes |Yes |No |No |No |Yes 
