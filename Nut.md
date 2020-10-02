@@ -4,32 +4,13 @@ There are various models available called "Nut Nutale", "Nut Find3", "Nut Mini" 
 
 As with the iTag series, the Nut devices function as low-powered BLE beacons with the option to make sound and/or flash lights to locate the thing they're attached to. 
 
-Purchasing of these devices **is not recommended**. They do not use standard methods for providing the needed functionality and without Gadgetbridge's support, the devices require sign-up to use the official app. There's also the issue of account-based DRM, the devices get locked to a single account and have no official way of reuse. The price is also extraorbitant when iTag devices are 5-10x cheaper.
+Purchasing of these devices **is not recommended**. They do not use standard methods for providing the needed functionality and Gadgetbridge does not support setting the devices up, the devices require sign-up to use the proprietary app.
+
+There's also the issue of account-based DRM, the devices get locked to a single account and have no official way of reuse. The price is also extraorbitant when iTag devices are 5-10x cheaper.
 
 The OTA firmware images `firmware_sys.hex` or `firmware_sys.zip` use the AES key `16e92d2456e3d7a5`, "standard" Nordic DFU is used for firmware upload.
 
 
-### Nut Mini
+### Nut Mini 3
 
-Based on the nRF51802 MCU.
-
-UUIDs used to communicate with the device:
-```
-   00001530-0000-1000-8000-00805f9b34fb
-   00001802-0000-1000-8000-00805f9b34fb
-   00001803-0000-1000-8000-00805f9b34fb
-   0000180a-0000-1000-8000-00805f9b34fb
-   0000180f-0000-1000-8000-00805f9b34fb
-   00002902-0000-1000-8000-00805f9b34fb
-   00002a06-0000-1000-8000-00805f9b34fb
-   00002a19-0000-1000-8000-00805f9b34fb
-   00002a26-0000-1000-8000-00805f9b34fb
-   00002a27-0000-1000-8000-00805f9b34fb
-   00002a29-0000-1000-8000-00805f9b34fb
-   0000ff00-0000-1000-8000-00805f9b34fb
-   0000ff01-0000-1000-8000-00805f9b34fb
-   0000ff02-0000-1000-8000-00805f9b34fb
-   0000ff05-0000-1000-8000-00805f9b34fb
-   0000ffe0-0000-1000-8000-00805f9b34fb
-   0000ffe1-0000-1000-8000-00805f9b34fb
-```
+Based on the nRF51802 MCU. Requires an authentication key to work. You can get the authentication key by just capturing a hci_dump, when you just connect to the device it will contain only three packets. The first two are the challenge (starts with `0x01`) and the response (begins with `0x02`), third contains `0x03 0x55` that just says the authentication was correct (`0x03 0xaa` means failure).
