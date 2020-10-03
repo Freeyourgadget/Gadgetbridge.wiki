@@ -25,10 +25,9 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
 
 1. Add a new device type constant SUPERBAND_4000 to `nodomain.freeyourgadget.gadgetbridge.model.DeviceType`. Pick a new number as the `key` and leave 10 numbers "room" to the last number. These are reserved so that related devices can have nearby numbers. Also specify a default icon (coloured) and a disabled icon (greyscale). If you don't have any yet, reuse some other icons.
 
-```java
-SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_disabled, "SuperBand 4000");
-
-```
+    ```java
+    SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_disabled, "SuperBand 4000");
+    ```
 
 2. Create a new package `nodomain.freeyourgadget.gadgetbridge.devices.superband4000`.
 3. In that package, create a class `SuperBand4000DeviceCoordinator` that extends `nodomain.freeyourgadget.gadgetbridge.devices.AbstractDeviceCoordinator`. This class tells Gadgetbridge whether a discovered device is supported and what features are supported (with the implementation in Gadgetbridge, not in general).
@@ -37,7 +36,6 @@ SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_
     public class SuperBand4000DeviceCoordinator extends AbstractDeviceCoordinator {
 
     }
-
     ```
 
 
@@ -105,8 +103,7 @@ SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_
 
     7. There are several more methods that you need to implement, mostly `supportsXXX()` where `XXX` is a certain feature a device may support or not. As soon as you implement support for one such feature, make sure to announce it by returning `true` in the corresponding `supportsXXX()` method. Otherwise the feature will not be available in Gadgetbridge.
 
-    ```java
-        
+    ```java        
     @Override
     public boolean supportsWeather() {
         return false;
@@ -121,14 +118,14 @@ SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_
 
 4. Register your `SuperBand4000DeviceCoordinator` class with `nodomain.freeyourgadget.gadgetbridge.util.DeviceHelper#createCoordinators()` so that it will be used.
 
-```java
-    private List<DeviceCoordinator> createCoordinators() {
-        List<DeviceCoordinator> result = new ArrayList<>();
-      
-        result.add(new SuperBand4000DeviceCoordinator());
+    ```java
+        private List<DeviceCoordinator> createCoordinators() {
+            List<DeviceCoordinator> result = new ArrayList<>();
 
-    }
-```
+            result.add(new SuperBand4000DeviceCoordinator());
+
+        }
+    ```
 
 So, that was the first part. With these changes, Gadgetbridge should be able to find and display your device in the Discovery view. If that is not the case, add breakpoints in your device coordinator's `getSupportedType()` method to find out why. Also check the `ScanFilter`s, if any. Only once your device is found and displayed during discovery, does it make sense to continue with the next steps.
 
