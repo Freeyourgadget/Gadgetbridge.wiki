@@ -2,8 +2,8 @@
 
 Make sure to always keep backups of your data. There are many simple ways to **loose** your data:
 - commands below could be descructive
-- uninstalling Gadgetbridge without export will cause loosing your data
-- reinstalling (uninstalling and installing again, for example if you want to replace F-Droid version with own compiled apk version) without export will cause loosing your data
+- uninstalling Gadgetbridge without export and backup will cause loosing your data
+- reinstalling (uninstalling and installing again, for example if you want to replace F-Droid version with own compiled apk version) without export and backup will cause loosing your data
 
 You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data, here is how: 
 
@@ -27,16 +27,16 @@ The Data Export function exports database with your activity, sports activities 
 
 ### Data export
 
-The Data Export function exports database with your activity, sports activities and other data. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`.
+You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data.
 
-NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!
+The Data Export function exports database with your activity, sports activities and other data, like prefrence settings. Activity data is exported as sqlite database. Sports activities (if captured as GPX) are exported as GPX files. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in internal storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`. So this is a system folder. From here, you **must copy** the data into some permanent storage, because **this folder is erased if you uninstall Gadgetbridge. So make sure to copy/move/backup your files after export!**
 
 #### Exported files:
 
 
-* `Export_preference` - your global preferences
-* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences
-* `Gadgetbridge` - activity, sleep, activity data
+* `Export_preference` - your global preferences, XML file
+* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences, XML files
+* `Gadgetbridge` - activity, sleep, activity data, sqlite database
 * `gadgetbridge-track-2020-04-14T17_14_29+02_00.gpx` - GPX file (might contain GPS, Heartrate...)
 
 #### Database
