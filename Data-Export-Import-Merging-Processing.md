@@ -1,10 +1,13 @@
 ### Backup your data
 
-Make sure to always keep backups of your data. Commands below could be descructive. You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data. 
+Make sure to always keep backups of your data. There are many simple ways to **loose** your data:
+- commands below could be descructive
+- uninstalling Gadgetbridge without export will cause loosing your data
+- reinstalling (uninstalling and installing again, for example if you want to replace F-Droid version with own compiled apk version) without export will cause loosing your data
 
-The Data Export function exports database with your activity, sports activities and other data. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`.
+You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data, here is how: 
 
-**NOTE: this folder is erased if you uninstall Gadgetbridge. So make sure to move/backup your files after export!**
+The Data Export function exports database with your activity, sports activities and other data, like prefrence settings. Activity data is exported as sqlite database. Sports activities (if captured as GPX) are exported as GPX files. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in internal storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`. So this is a system folder. From here, you **must copy** the data into some permanent storage, because **this folder is erased if you uninstall Gadgetbridge. So make sure to copy/move/backup your files after export!**
 
 
 #### Contents
@@ -440,7 +443,7 @@ conn.close()
 
 * [GadgetStats](https://github.com/tomthe/gadgetStats) is a Companion app for Gadgetbridge, developed with Ionic.
 * [miband2_analysis ](https://framagit.org/chabotsi/miband2_analysis)
-*
+
 
 #### Original MiBand data analysis, only for reference here:
 
