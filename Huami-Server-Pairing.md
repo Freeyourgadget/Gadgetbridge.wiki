@@ -66,6 +66,8 @@ If you already connected your band/watch with your phone, remove it from Android
 
 #### 2. Allow acces to location services (required since Android 6) and Bluetooth. Start discovery:
 
+You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
+
 [![allow location services](https://i.imgur.com/ukl6uEnm.png)](https://i.imgur.com/ukl6uEn.png) [![allow Bluetooth](https://i.imgur.com/HyC8S1Zm.png)](https://i.imgur.com/HyC8S1Z.png) [![start discovery](https://i.imgur.com/9VeoF33m.png)](https://i.imgur.com/9VeoF33.png)
 
 #### 3. After a while, your band/watch should appear. Long press on "*Device name*", for example "*Mi Smart Band 4*":
