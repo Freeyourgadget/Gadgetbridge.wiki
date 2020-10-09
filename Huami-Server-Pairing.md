@@ -54,6 +54,8 @@ On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE 
 - ensure GPS/location services are enabled
 - unpair the band/watch from your phone's bluetooth (as per below)
 
+You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
+
 If you already connected your band/watch with your phone, remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for LineageOS 16 (Android 9):
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
