@@ -8,6 +8,7 @@ Contents
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
 * [BipOS](Amazfit-Bip-OS)
 * [Weather information](Weather)
+* [Activity List](Activity-List)
 * [Sports Activities - Workouts](Sports-Activities-Workouts)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
