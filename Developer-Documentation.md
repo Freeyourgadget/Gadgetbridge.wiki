@@ -92,4 +92,7 @@ We use `greenDAO` for database access. See `nodomain.freeyourgadget.gadgetbridge
 
 To add a column to a database, simply add a new field to a particular class in `nodomain.freeyourgadget.gadgetbridge.daogen.GBDaoGenerator`, then build the project, which will trigger generating of corresponding ...dao.class files. Also, make sure to set a new schema version `Schema schema = new Schema(xx`... and prepare a migration file in `src/main/java/nodomain/freeyourgadget/gadgetbridge/database/schema/`.
 
+### Icons
+
+All icons should be provided as vector drawables, do not use PNGs anymore. If you are drawing the original design in SVG, make sure to export as regular uncompressed SVG, because Android Studio handles these files better. Then, import it to Android Studio via right click in Project panel → New → Vector Asset → Local file. Then, use [Avocado](https://github.com/alexjlockwood/avocado) optimizer for Android VectorDrawable (VD) and AnimatedVectorDrawable (AVD) xml files. Avocado rewrites the VectorDrawable using the smallest number of <group>s and <path>s possible, reducing their file sizes and making them faster to parse and draw at runtime.
 
