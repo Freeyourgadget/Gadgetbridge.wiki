@@ -14,12 +14,16 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.12r.v2     | be93342d27f6b837688a05098d240051 |  |
 | DN1.0.2.14r.v4     | 2af029ab917ed7825287f69abd2b4904 |  |
 | DN1.0.2.16r.v9     | 06a7f6d32c36ddea28019805e76c6c32 | recommended |
-| DN1.0.2.17r.v3(v5) |                                  | reporded as v3 via BLE protocol, but v5 on the watch. Setting alarms with Gadgetbrige is broken. Reject calls option is not available
+| DN1.0.2.17r.v3(v5) |                                  | reported as v3 via BLE protocol, but v5 on the watch. Reject call does not work when upgrading through Gadgetbridge
+| DN1.0.2.18r.v9     |                                  | Tons of problems when upgrading through Gadgetbridge
+| DN1.0.2.19r.v5     |                                  | Tons of problems when upgrading through Gadgetbridge
 
 Notes:
 
-* Firmware update needs Gadgetbridge 0.43.2 (not yet released, code is in master)
 * Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful
+* When upgrading through Gadgetbridge features seem to break, this does not seem to be the case when upgrading through the official app
+    *  From 1.0.2.17 rejecting calls option vanishes
+    *  From 1.0.2.18 menu items vanish (music control, stop watch, etc), setting button functions break, so most features are inaccessible
 
 ## Obtaining the neccessary secret key
 
