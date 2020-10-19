@@ -14,7 +14,15 @@ After the new release has been "picked up", the actual application must be built
 
 ### How to check if f-droid built a new release (that was picked up)
 
+
+Open this link: https://f-droid.org/wiki/index.php?title=nodomain.freeyourgadget.gadgetbridge/lastbuild to see when was last built being process and whether it suceeded or failed, listed at the bottom of the page.
+
+
+<!--
+Older info:
+
 Open the [wiki page](https://f-droid.org/wiki/page/nodomain.freeyourgadget.gadgetbridge). The blue box on the right contains a label ``Updated:``. This is the last time the application was built by f-droid, and if you follow the link you will see the "build status". You will notice that the page title (and URL) contain a number, something like ``lastbuild_100``, in this case 100 is the build number. You can change the URL manually using the build number you noted in the previous step, if you want to be sure that you are seeing the results of that version. (Currently, the update process to these wiki pages seems to be broken)
+-->
 
 After the new release has been built, the resulting apk must be signed by f-droid, the index of the main repository must be rebuilt and the new apk made available. This happens automatically, usually within a few days, but **we have no control over this part of the process**.
 
