@@ -1,10 +1,10 @@
 ## Activity list
 
-It detects active parts of the day and lists them, without the need to turn on activity tracking on the watch. This is an initial concept, which already works quite well:
+This screen allows observing and analyzing your movement/activities throughout the day without having to turn on explicit Activity Tracking on the watch. This is an initial concept, which already works quite well:
 
-- an activity is detected by steps per minute, to stay device agnostic
+- an activity is detected by steps per minute or by movement intensity to stay device agnostic
 - activities are split by a pause longer then specified interval
-- only active steps are used (>80)
+- minumum steps per minut or intensity can be set via settings
 - running is detected as well (steps/m > 120)
 - all above mentioned values are available via menu settings
 
