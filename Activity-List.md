@@ -25,3 +25,9 @@ This is an initial concept, which already works quite well:
 
 <img src="images/activity_list/activity_list_preferences.png" alt="activity list preferences" width="200">
 
+## Icons meaning:
+
+- <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Steps
+- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance
+- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Intensity
+- <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Heart rate
