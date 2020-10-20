@@ -1,11 +1,15 @@
 ## Activity list
 
-This screen allows observing and analyzing your movement/activities throughout the day without having to turn on explicit Activity Tracking on the watch. This is an initial concept, which already works quite well:
+This screen allows observing and analyzing your movement/activities throughout the day without having to turn on explicit Activity Tracking on the watch. 
 
-- an activity is detected by steps per minute or by movement intensity to stay device agnostic
+Make sure to adjust your step length (Gadgetbridge `Settings → About you → Step length`), for the displayed distance to be more realistic.
+
+This is an initial concept, which already works quite well:
+
+- an activity is detected by steps per minute or by movement intensity
 - activities are split by a pause longer then specified interval
-- minumum steps per minut or intensity can be set via settings
-- running is detected as well (steps/m > 120)
+- minumum steps per minut (this is internally linked to minimal intensity) can be set via settings
+- running is detected if steps/m > 120
 - all above mentioned values are available via menu settings
 
 <img src="images/activity_list/activity_list.png" alt="activity list" width="200">
@@ -13,7 +17,7 @@ This screen allows observing and analyzing your movement/activities throughout t
 ### Further possible improvements:
 
 - detect activities by ActivityKind (if stored in db)
-- better detection of activities splits
+- better detection of activities - right now, there is one generic threshold. Maybe we could try to detect more "levels of activity" and split activities by these levels.
 - add nicer names to some activities (e.g. Morning walk)
 - ... :)
 
