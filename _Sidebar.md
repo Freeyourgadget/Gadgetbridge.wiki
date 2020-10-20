@@ -10,6 +10,12 @@
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Companion Device pairing]]
 
+
+**Sports/Activities**
+- [[Sports Activities Workouts]]
+- [[Activity List]]
+- [[Activity and Sleep Charts]]
+
 **Device Related**
  - [[Pebble]]
  - [[PineTime]]
