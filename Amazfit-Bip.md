@@ -2,7 +2,7 @@ Contents
 * [Amazfit Bip status](#amazfit-bip-status)
 * [Getting started](#getting-started)
 * [[Notifications]]
-* [Pairing](#pairing)
+* [[Pairing]]
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
@@ -48,10 +48,3 @@ Steps to follow:
 * When starting Gadgetbridge the first time, it will automatically attempt to discover and pair your Amazfit Bip. When your Bip notifies the pairing process, tap it quickly a few times in a row to confirm the pairing.
 
 
-## Pairing
-
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4** and **Amazfit Bip Lite** are known to be the first device with this enabled from the beggining. **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
-
-## [[Companion Device pairing]]
-
-## [Auth Key](Pairing-and-Auth-Key#user-content-application-determined-secret)

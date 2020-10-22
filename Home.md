@@ -20,7 +20,7 @@ There are multiple ways to get Gadgetbridge:
    * **Amazfit GTR**
    *  **Amazfit GTS**  
      are known to be the first device with this enabled from the beginning. 
-     **Read page [Server based pairing](Huami-Server-Pairing) for further details.**
+     **Read page [[Pairing]] for further details.**
 * If you have the MiFit app, make sure it is not running. Kill or uninstall it.
 * Unpair the band/watch from the phone's Bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
