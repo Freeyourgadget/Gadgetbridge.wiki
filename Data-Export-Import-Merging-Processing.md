@@ -1,7 +1,7 @@
 ### Backup your data
 
 Make sure to always keep backups of your data. There are many simple ways to **loose** your data:
-- commands below could be descructive
+- commands below could be destructive
 - uninstalling Gadgetbridge without export and backup will cause loosing your data
 - reinstalling (uninstalling and installing again, for example if you want to replace F-Droid version with own compiled apk version) without export and backup will cause loosing your data
 
