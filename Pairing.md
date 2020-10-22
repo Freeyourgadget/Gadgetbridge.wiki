@@ -1,1 +1,15 @@
-Welcome to the Wiki.
+## Pairing
+
+Pairing establishing a connection between two Bluetooth devices. It can be a complex process and the type of pairing can determine what possibilities are given to the connected device during day-to-day operation.
+
+## [[Pairing types and Auth Key]]
+
+This describes types of pairing and how Gadgetbridge uses an auth key as a secret. Read more [here](Pairing-types-and-Auth-Key).
+
+## [[Huami Server Pairing]]
+
+Some device (Mi Bands, Amazfit watches and perhaps other brands too) require server based pairing. This means, that you absolutely must use MiFit app or other official app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Read more [here](Huami-Server-Pairing).
+
+## [[Companion Device pairing]]
+
+Companion Device Management is a new Android way to establish entrusted connection between devices. Read more [here](Companion-Device-pairing).
