@@ -8,7 +8,7 @@
  - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
  - [[Widget]]
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
- - [[Companion Device pairing]]
+ - [[Pairing]]
 
 
 **Sports/Activities**
