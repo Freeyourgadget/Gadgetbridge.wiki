@@ -1,18 +1,45 @@
 The Charts section in Gadgetbridge provides comprehensive overview of sleep time, activity time, number of steps and so on.
 
 
+### Activity and sleep
+
+This displays activity intensity (movement) on Y axis, time on X axis:
 
 <img src="images/charts/ActivityAndSleep.png" alt="charts image sleep" width="200">
 
+### Sleep
+
+Detailed view just for the past night. You can adjust the view interval as  `Noon to noon` or `Past 24 hours`. The circular chart shows light/deep sleep break down. Do note, that for most watches, the deep sleep detection is not reliable. But, what you mostly care about is heart rate, often this can be enabled as `Continuous HR measurement` or `Improve sleep detection by using HR` in settings.
+
 <img src="images/charts/Sleep.png" alt="charts image sleep" width="200">
+
+### Activity Sessions
+
+See more details in [[Activity Sessions]]
 
 <img src="images/charts/ActivityList.jpg" alt="charts image list" width="200">
 
+### Sleep per week/month
+
+The Y axis shows light/deep sleep, make sure to add them up for total amount of sleep. Average and over/lack of sleep is displayed.
+
 <img src="images/charts/SleepPerWeek.png" alt="charts image sleep" width="200">
+
+### Steps per week/month
 
 <img src="images/charts/StepsPerWeek.png" alt="charts image steps" width="200">
 
 <img src="images/charts/StepsPerMonth.png" alt="charts image steps" width="200">
+
+### Speed zones
+
+See breakdown by steps per minute.
+
+<img src="images/charts/SpeedZones.png" alt="charts image live activity" width="200">
+
+#### Live activity
+
+You can get a chart of life values (if your device supports that).
 
 <img src="images/charts/LiveActivity.png" alt="charts image live activity" width="200">
 
