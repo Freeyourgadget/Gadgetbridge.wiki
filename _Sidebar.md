@@ -13,7 +13,7 @@
 
 **Sports/Activities**
 - [[Sports Activities Workouts]]
-- [[Activity List]]
+- [[Activity Sessions]]
 - [[Activity and Sleep Charts]]
 
 **Device Related**
