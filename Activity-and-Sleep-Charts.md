@@ -3,7 +3,7 @@ The Charts section in Gadgetbridge provides comprehensive overview of sleep time
 
 ### Activity and sleep
 
-This displays activity intensity (movement) on Y axis, time on X axis:
+This displays activity intensity (movement) on Y axis, heart rate on Y axis, time on X axis:
 
 <img src="images/charts/ActivityAndSleep.png" alt="charts image sleep" width="200">
 
