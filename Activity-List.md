@@ -6,20 +6,19 @@ Make sure to adjust your step length (Gadgetbridge `Settings → About you → S
 
 This is an initial concept, which already works quite well:
 
-- an activity is detected by steps per minute or by movement intensity
-- activities are split by a pause longer then specified interval
-- minumum steps per minut (this is internally linked to minimal intensity) can be set via settings
-- running is detected if steps/m > 120
-- all above mentioned values are available via menu settings
+- Activity is detected by steps per minute or by activity intensity. Minumum steps per minut for activity to be detected (this is internally linked to minimal intensity) (can be set in the settings).
+- Activity must have a minumum length (can be set in the settings)
+- Activities are split by a pause longer then interval (can be set in the settings)
+- Activity is marked as Running if steps/m > 120 (can be set in the settings).
 
 <img src="images/activity_list/activity_list.png" alt="activity list" width="200">
 
 ## Icons meaning:
 
-- <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Steps
-- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance
-- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Intensity
-- <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Heart rate
+- <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Total Steps
+- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Total Distance (steps * Step length (in the settings))
+- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Total Activity Intensity
+- <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Average Heart rate
 
 
 ## Preference settings:
