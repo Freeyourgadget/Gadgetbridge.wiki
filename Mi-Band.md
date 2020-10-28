@@ -15,3 +15,6 @@ Gadgetbridge has support for the following watches from the Huami/Mi Band family
 - [[Amazfit-Cor-2]]
 - [[Amazfit-GTR]]
 - [[Amazfit-GTS]]
+
+
+[[Amazfit-Bip]] is one of the best documented devices and in reality, many options described there might work for some other Huami gadgets.
