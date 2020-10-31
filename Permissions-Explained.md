@@ -18,7 +18,7 @@
 - android.permission.READ_CONTACTS
 - android.permission.READ_EXTERNAL_STORAGE
 - android.permission.READ_CALENDAR
-- android:name="android.permission.MEDIA_CONTENT_CONTROL
+- android.permission.MEDIA_CONTENT_CONTROL
 
 ## Used for background service
 - android.permission.RECEIVE_BOOT_COMPLETED
