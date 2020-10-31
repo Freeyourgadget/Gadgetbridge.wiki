@@ -9,6 +9,7 @@
  - [[Widget]]
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Pairing]]
+ - [[Permissions Explained]]
 
 
 **Sports/Activities**
