@@ -35,3 +35,10 @@
 - lineageos.permission.READ_WEATHER
 - org.omnirom.omnijaws.READ_WEATHER
 
+
+
+### Note
+
+- page started based on https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2062
+- permission and the initial explanation taken from current manifest file
+- open for interested users to explore the source code and provide more details
