@@ -150,7 +150,7 @@ For Bluetooth LE, you will use the `nodomain.freeyourgadget.gadgetbridge.service
 See the subclasses of `nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.AbstractBleProfile` for some ready-to-be-used implementations of standard BLE services/profiles.
 
 
-## Activity Databases
+## Part 3: Activity Databases
 Most Fitness devices provide per-minute data which contain things like intensity of movement, activity type (sleep, deep sleep, awake, ...) and heartrate. We store this data in database tables.
 
 ### Defining a Database
@@ -347,7 +347,7 @@ Thats it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
 
-## Per-Device settings
+## Part 4: Per-Device settings
 
 Historcally Gadgetbridge had device type specific settings, which were
 submenus in the global Settings activity. While there are still some
