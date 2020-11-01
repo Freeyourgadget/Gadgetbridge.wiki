@@ -138,6 +138,8 @@ This code lives in a separate package because it is used by a contiuously runnin
 2. Create a `SuperBand4000DeviceSupport` class in that package. As the super class, choose one of the existing abstract classes like `nodomain.freeyourgadget.gadgetbridge.service.serial.AbstractSerialDeviceSupport` or `nodomain.freeyourgadget.gadgetbridge.service.btle.AbstractBTLEDeviceSupport`, depending on the transport layer.
 3. Edit `nodomain.freeyourgadget.gadgetbridge.service.DeviceSupportFactory#createBTDeviceSupport()` and add the code to instantiate your support class for `DeviceType.SUPERBAND_4000`.
 
+Do note that some fields in DeviceAttributes entity are mandatory, so you must have to set it to an empty string if needed. See details [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1182).
+
 ## Bluetooth Classic
 For Bluetooth Classic with `AbstractSerialDeviceSupport` as super class, you will usually create at least two other classes: a `SuperBand4000IOThread` and a `SuperBand4000Protocol`.
 
@@ -148,6 +150,7 @@ For Bluetooth Classic with `AbstractSerialDeviceSupport` as super class, you wil
 For Bluetooth LE, you will use the `nodomain.freeyourgadget.gadgetbridge.service.btle.Transaction` and `nodomain.freeyourgadget.gadgetbridge.service.btle.BtLEQueue` classes to communicate with the device via GATT events. Theses classes will take care of synchronizing everything.
 
 See the subclasses of `nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.AbstractBleProfile` for some ready-to-be-used implementations of standard BLE services/profiles.
+
 
 
 ## Part 3: Activity Databases
