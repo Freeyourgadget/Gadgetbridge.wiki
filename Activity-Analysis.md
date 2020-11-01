@@ -45,6 +45,7 @@ Besides the display it basically provides the same functionality as Miband 1s in
 There are **many** issues in the tracker about this. Even if you simply sort issues by "most commented", you will get those interesting discussions. Here is one of them, with some tables of decoded/thougt of activity analysis.
 
 * https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/686
+* https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/232
 
 ## Sources
 
