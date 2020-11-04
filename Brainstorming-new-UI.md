@@ -19,3 +19,5 @@
 
 ## Also see
 * [More Intuitive User Interface](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/301)
+
+* https://codeberg.org/Freeyourgadget/Gadgetbridge/issues?labels=1257
