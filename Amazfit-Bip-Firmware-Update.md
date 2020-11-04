@@ -140,6 +140,7 @@ fw ver        | fw type   | MiFit ver | tested | known&nbsp;issues | res ver | g
 | 1.1.6.34    | non-latin | OTA       | no     | ? | 84 | 18344,eb2f43f,126 | `005a7e0c7e0524e5aa7c298d9f220430`
 | 1.1.6.36    | latin     | OTA       | no     | ? | 84 | 18344,eb2f43f,126 | `8fe059039de9176e34142b4b37bf6993`
 | 1.1.6.48    | latin     | OTA       | no     | ? | 85 | 18344,eb2f43f,126 | `984e08969abb5faa3275c9fe25f608d9`
+| 1.1.7.02    | latin     | OTA       | no     | ? | 86 | 18344,eb2f43f,126 | `f8ba89ce321dfe370ee54960faaf2856`
 
 ## Resource Files
 
@@ -176,6 +177,7 @@ fw ver        | fw type   | MiFit ver | tested | known&nbsp;issues | res ver | g
 | 83      | `ae4a36159cc076954610627709c98f35` |
 | 84      | `d9a0b2040a20276941af82fcf23fa1e1` |
 | 85      | `b98aeee6b3e5e75fe359f97a1f60da9e` |
+| 86      | `05f53bea6436668fe3842ec494b086f5` |
 
 ## GPS Files
 
