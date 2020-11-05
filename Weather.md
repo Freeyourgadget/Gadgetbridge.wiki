@@ -6,8 +6,12 @@ Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a
 * If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
 
 ## Install and configure "Weather notification"
-Install  Weather notification [link on F-droid website](https://f-droid.org/en/packages/ru.gelin.android.weather.notification/). After installing, you must enable the Gadgetbridge skin in the "Weather notification" app → start the app, and flip the Gadgetbridge skin switch as shown in the screenshot. Also make sure that you have the "Enable notification" switch enabled. Set the location as desired and feel free to adjust the other settings (some of them apply only for Pebble watches, and don't affect the Amazefit Bip/MiBands).
-You will also need to add an [OpenWeatherMap](https://home.openweathermap.org) API key.
+- Install  Weather notification [link on F-droid website](https://f-droid.org/en/packages/ru.gelin.android.weather.notification/). 
+- After installing, you must enable the Gadgetbridge skin in the "Weather notification" app → start the app, and flip the Gadgetbridge skin switch as shown in the screenshot. 
+- Also make sure that you have the "Enable notification" switch enabled. 
+- Set the location as desired and feel free to adjust the other settings (some of them apply only for Pebble watches, and don't affect the Amazefit Bip/MiBands).
+- If you use dynamic location (from GPS) make sure Wether Notification app has access to your location.
+- You will also need to add an [OpenWeatherMap](https://home.openweathermap.org) API key.
 
 ![weather notification app settings](https://i.imgur.com/AeWeT5Z.png)
 
