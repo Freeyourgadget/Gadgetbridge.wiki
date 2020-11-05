@@ -13,7 +13,9 @@ Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a
 - If you use dynamic location (from GPS) make sure Wether Notification app has access to your location.
 - You will also need to add an [OpenWeatherMap](https://home.openweathermap.org) API key.
 
-![weather notification app settings](https://i.imgur.com/AeWeT5Z.png)
+<img src="images/weather_notification_settings.png" width="300" alt="weather notification settings"/>
+
+<img src="images/weather_location_permission.png" width="300" alt="weather location permission"/>
 
 ## Summary
 
