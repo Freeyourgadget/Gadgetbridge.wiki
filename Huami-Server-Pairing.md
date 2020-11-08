@@ -6,7 +6,7 @@
 
 ### Server based pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
+New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use the original MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 5**, **Mi Band 4**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
 
 ### Requirements
 
@@ -24,7 +24,7 @@ On **rooted** phone you may grab the key from MiFit/Amazfit database which means
  
 Then, execute the following command in a root shell terminal:
 
-##### for Mi Band 4, Amazfit Bip Lite and Amazfit GTR
+##### for Mi Band 4/5, Amazfit Bip Lite and Amazfit GTR
 ```
 sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
@@ -33,7 +33,7 @@ sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "se
 sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
 
-**NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit, the pairing key will be invalidated and you must make new pairing in MiFit app.
+**NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit/Amazfit/Zepp the pairing key will be invalidated and you must make new pairing in MiFit/Amazfit/Zepp app.
 
 #### On non-rooted phones
 
@@ -49,8 +49,8 @@ On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE 
 
 ### Preparations
 
-- do not unpair the band/watch from MiFit
-- kill or uninstall the MiFit app
+- do not unpair the band/watch from MiFit/Amazfit/Zepp app
+- kill or uninstall the MiFit/Amazfit/Zepp app
 - ensure GPS/location services are enabled
 - unpair the band/watch from your phone's bluetooth (as per below)
 
@@ -98,8 +98,8 @@ Congratulations, you did it!
 
 If you encounter problems with Bluetooth discovery or pairing process, try the following steps:
 
-* Make sure MiFit is not running
-* Make sure you did not unpair your band/watch from MiFit
+* Make sure MiFit/Amazfit/Zepp is not running
+* Make sure you did not unpair your band/watch from MiFit/Amazfit/Zepp
 * Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
 * Make sure 0x is really 0x , some keyboards might use different symbols, [see here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1775#issuecomment-47662).
 * Do not press Enter/Return key when typing the key
