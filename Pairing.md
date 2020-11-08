@@ -8,7 +8,7 @@ This describes types of pairing and how Gadgetbridge uses an auth key as a secre
 
 ## [[Huami Server Pairing]]
 
-Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certain version of their firmware require server based pairing. For example Mi Band 3 does not require this. Mi Band 4 and Mi Band 5 do require this. This means that for devices that require server base pairing you absolutely must use MiFit app or other official app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Read more [here](Huami-Server-Pairing).
+Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certain version of their firmware require server based pairing. For example Mi Band 3 does not require this. Mi Band 4 and Mi Band 5 do require this. This means that for devices that require server base pairing you absolutely must use the original MiFit, Amzfit, Zepp or other official app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Read more [here](Huami-Server-Pairing).
 
 ## [[Companion Device pairing]]
 
