@@ -11,6 +11,7 @@ Contents
 * [Activity List](Activity-List)
 * [Sports Activities - Workouts](Sports-Activities-Workouts)
 * [Custom watchface](Watchfaces)
+* [Heartrate measurement](Huami-Heartrate-measurement)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Button Actions](Huami-Button-Actions)
 * [Device Actions](Huami-Device-Actions)
