@@ -2,6 +2,7 @@
 * [[Pairing]]
 * [[Mi Band 2 Firmware Update]]
 * [[Mi Band 2 HMZK Font Format]]
+* [[Huami Heartrate measurement]]
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Button Actions](Huami-Button-Actions)
 * [Sleep Detection](Huami-Deep-Sleep-Detection)
