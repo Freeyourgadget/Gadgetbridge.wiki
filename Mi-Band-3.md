@@ -4,7 +4,7 @@
 * [Alarms](Huami-Alarms)
 * [Weather information](Weather)
 * [[Starting Activity from the band]]
-* [[Huami Heartrate measurement]]
+* [Heartrate measurement](Huami-Heartrate-measurement)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Sleep Detection](Huami-Deep-Sleep-Detection)
 
