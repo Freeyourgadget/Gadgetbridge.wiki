@@ -442,6 +442,13 @@ If you created a new xml file with a new setting you can add a new change handle
     addPreferenceHandlerFor(PREF_MYNEWPREF);
 ```
 
+## Part 5: Data about the user
+
+
+You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains class `ActivityUser`, holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accesing the class methods, like for example `activityUser.getHeightCm()`
+
+
+
 ## Final Words
 We hope that this tutorial will help you get started with adding support for new devices in Gadgetbridge.
 
