@@ -3,21 +3,23 @@ The Charts section in Gadgetbridge provides comprehensive overview of sleep time
 
 ### Activity and sleep
 
-This displays activity intensity (movement) on Y axis, heart rate on Y axis, time on X axis:
+This displays activity intensity (movementi) on Y axis (green during the dy, blue during night), heart rate on Y axis (orange), time on X axis:
 
 <img src="images/charts/ActivityAndSleep.png" alt="charts image sleep" width="200">
 
 ### Sleep
 
-Detailed view just for the past night. You can adjust the view interval as  `Noon to noon` or `Past 24 hours`. The circular chart shows light/deep sleep break down. Do note, that for most watches, the deep sleep detection is not reliable. But, what you mostly care about is heart rate, often this can be enabled as `Continuous HR measurement` or `Improve sleep detection by using HR` in settings.
+Detailed view just for the past night. You can adjust the view interval as  `Noon to noon` or `Past 24 hours`. The circular chart shows light/deep sleep break down. Do note, that for most watches, the deep sleep detection is not reliable. But, what you mostly care about is heart rate, often this can be enabled as `Continuous HR measurement` or `Improve sleep detection by using HR` in settings. Minimum/maximum and average heart rate is displayed in the heart icon. Also, movement intensity (the blue lines on Y axis) is displayed as total for the night in the intensity icon.
 
 <img src="images/charts/Sleep.png" alt="charts image sleep" width="200">
 
 ### Activity Sessions
 
-See more details in [[Activity Sessions]]
+See more details in [[Activity Sessions list]]
 
 <img src="images/charts/ActivityList.jpg" alt="charts image list" width="200">
+
+<img src="images/charts/Activity_list_dashboard.jpg" alt="charts image list dashboard" width="200">
 
 ### Sleep per week/month
 
