@@ -4,7 +4,9 @@
 2. Add/commit translations, if applicable
 3. Update CHANGELOG.md and commit
 4. Adjust **versionName** and **versionCode** in app/build.gradle
-5. Make sure it builds and testcases succeed
-6. Push the changes
-7. Tag the version and push the tag
-8. Party!
+5. Unarchive Github, push to it
+6. Make sure it builds and testcases succeed
+7. Archive Github
+8. Push the changes
+9. Tag the version and push the tag
+10. Party!
