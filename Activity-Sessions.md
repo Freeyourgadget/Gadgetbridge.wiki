@@ -31,7 +31,7 @@ You can change how activities are being detected, via Charts → `Settings → A
 - <img src="images/activity_list/ic_total_steps.png" alt="icon steps total" width="20"> Total Steps
 - <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Active Steps
 - <img src="images/activity_list/ic_duration.png" alt="icon duration" width="20"> Duration of activity
-- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance (steps * Step)
+- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance (steps * Step length)
 - <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Movement Intensity (as reported by the band)
 - <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Average Heart rate
 
@@ -46,5 +46,6 @@ You can change how activities are being detected, via Charts → `Settings → A
 - detect activities by ActivityKind (if stored in db)
 - better detection of activity sessions - right now, there is one generic threshold. Maybe we could try to detect more "levels of activity" and split activities by these levels.
 - add nicer names to some activity sessions (e.g. Morning walk)
+- burned calories
 - ... :)
 
