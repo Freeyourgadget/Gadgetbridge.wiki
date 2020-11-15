@@ -37,6 +37,7 @@ adb install app/build/outputs/apk/app-debug.apk
 
 Android Studio does all this automatically when you press the `Run` or `Debug` button.
 
+<img src="images/android_studio_run.png" width="600" alt="Android Studio run button" />
 # Short Introduction to Gadgetbridge's Source Code
 ## Important Classes
 - [PebbleSupport](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/service/devices/pebble/PebbleSupport.java) (see class hierarchy)
