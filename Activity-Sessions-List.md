@@ -1,4 +1,4 @@
-## Activity Sessions
+## Activity (Sessions) List
 
 This screen allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch.
 
