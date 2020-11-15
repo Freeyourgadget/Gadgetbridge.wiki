@@ -15,7 +15,7 @@ Detailed view just for the past night. You can adjust the view interval as  `Noo
 
 ### Activity Sessions
 
-See more details in [[Activity Sessions list]]
+See more details in [[Activity Sessions List]]
 
 <img src="images/charts/ActivityList.jpg" alt="charts image list" width="200">
 
