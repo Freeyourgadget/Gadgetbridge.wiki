@@ -1,24 +1,37 @@
 ## Activity Sessions
 
-This screen allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch. 
+This screen allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch.
 
-Make sure to adjust your step length (Gadgetbridge `Settings → About you → Step length`), for the displayed distance to be more realistic.
 
-This is an initial concept, which already works quite well:
+Make sure to adjust your personal settings and goals, available in `menu → Settings → About you` (or now also available via `Settings → About you` in the Charts screens.
 
-- Activity session is detected by steps per minute or by activity intensity. Minumum steps per minute ([this is internally linked to minimum intensity](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/activities/charts/StepAnalysis.java#L49)) required for an activity to be detected as activity session can be set in the settings
-- Activity session must have a minumum duration (can be set in the settings)
-- Activity sessions are split by a pause longer then a given interval (can be set in the settings)
-- Activity session is marked as Running if steps/m > 120 (can be set in the settings)
+- `Step length` → this will be used to calculate distance from the number of Active steps.
+
+The following items will be used to calculate percentage charts between your achievement and your goal:
+
+- `Daily target: distance`
+- `Daily target: active time`
+- `Daily step target`
+
+You can change how activities are being detected, via Charts → `Settings → Activity list`. Here are the determinig factors:
+
+- Activity session is detected by steps per minute or by activity intensity. Minumum steps per minute ([this is internally linked to minimum intensity](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/activities/charts/StepAnalysis.java#L49)) required for an activity to be detected as activity session can be set in the settings `Minimal steps per minute to detect activity`
+- Activity session must be at least X minutes long, this minimal duration can be set in the settings `Minimal activity length`
+- Activity session ends with a pause longer then a given interval, it can be set in the settings `Pause length to split activities`
+- Activity session is marked as Running if steps/m > 120, this can be set in the settings `Minimal steps per minute to detect run`
 - Activity session is [marked as Excercise](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/activities/charts/StepAnalysis.java#L147) if it has less the 200 steps but has heartRateAverage > 90 && intensity > 15
+
+<img src="images/activity_list/activity_list_dashboard.png" alt="activity list dashboard" width="200">
 
 <img src="images/activity_list/activity_list.png" alt="activity list" width="200">
 
+
 ## Icons meaning:
 
-- <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Total Steps
-- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Total Distance (steps * Step length (in the settings))
-- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Total Activity Intensity
+- <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Active Steps
+- <img src="images/activity_list/ic_total_steps.png" alt="icon steps" width="20"> Total Steps
+- <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance (steps * Step length)
+- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Movement Intensity (as reported by the band)
 - <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Average Heart rate
 
 
