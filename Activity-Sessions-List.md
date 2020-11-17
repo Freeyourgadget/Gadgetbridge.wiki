@@ -3,7 +3,9 @@
 This screen allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch.
 
 
-Make sure to adjust your personal settings and goals, available in `menu → Settings → About you` (or now also available via `Settings → About you` in the Charts screens.
+### Activity List dashboard
+
+Make sure to adjust your personal settings and goals, available in menu: `Settings → About you` (or now also available via `Settings → About you` in the Charts screens → Settings icon.
 
 - `Step length` → this will be used to calculate distance from the number of Active steps.
 
@@ -12,6 +14,8 @@ The following items will be used to calculate percentage charts between your ach
 - `Daily target: distance`
 - `Daily target: active time`
 - `Daily step target`
+
+### Activity sessions
 
 You can change how activities are being detected, via Charts → `Settings → Activity list`. Here are the determinig factors:
 
