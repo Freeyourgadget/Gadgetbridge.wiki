@@ -61,7 +61,7 @@ displayed result is not calculated as an average but rather as a total sum of
 the intensity of a particular activity in activity list or in your sleep.
 Hopefully you'll find it useful.
 
-<img src="images/movement_intensity.png" width="200">
+<a href="images/movement_intensity.png"><img src="images/movement_intensity.png" width="200"></a>
 
 ### Further possible improvements:
 
