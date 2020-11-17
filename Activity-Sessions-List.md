@@ -44,6 +44,23 @@ You can change how activities are being detected, via Charts → `Settings → A
 
 <img src="images/activity_list/activity_list_preferences.png" alt="activity list preferences" width="200">
 
+## Intensity of activity
+
+One of the new items in Activity List but also in the Sleep charts is
+`intensity`. It is an interesting value which typically does not surface as a
+number, but in fact it has been used throughout Gadgetbridge charts a lot: the
+green spikes on axis Y in activity charts? Intensity. The light and dark blue
+spikes on axis Y in your sleep charts? Also intensity. It is a value (normalized
+to decimal between 0 and 1) that is representing a strength or an intensity of
+your activity, as determined by the bracelet. At night, the more you move, the
+higher this intensity is. During an activity or walk, the more your arm moves,
+the number seems to go up. So it seems good to expose this number even more, to
+be able to observe it, typically labeling it as `Movement intensity`. The
+displayed result is not calculated as an average but rather as a total sum of
+the intensity of a particular activity in activity list or in your sleep.
+Hopefully you'll find it useful.
+
+<img src="images/movement_intensity.png" width="200">
 
 ### Further possible improvements:
 
