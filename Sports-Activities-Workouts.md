@@ -46,7 +46,7 @@ You can see statistics calculation for the listed activities by tapping the Stat
 
 This shows details about the activity. If GPX is part of the activity, it can be shared. There is a hidden function here: if you long tap on the activity icon, the values will switch from recalculated (for example min/km) to raw, as provided by the band (for example sec/m). This is useful for troubleshooting.
 
-<img src="images/workouts/activity_detail.jpg" alt="activity detail" width="200">
+<img src="images/workouts/activity_detail.png" alt="activity detail" width="200">
 <img src="images/workouts/open_with.jpg" alt="open with" width="200">
 
 You can edit Name of the activity by tapping the pencil icon <img src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
