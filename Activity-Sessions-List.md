@@ -36,7 +36,7 @@ You can change how activities are being detected, via Charts → `Settings → A
 - <img src="images/activity_list/ic_steps.png" alt="icon steps" width="20"> Active Steps
 - <img src="images/activity_list/ic_duration.png" alt="icon duration" width="20"> Duration of activity
 - <img src="images/activity_list/ic_distance.png" alt="icon distance" width="20"> Distance (Active steps * Step length)
-- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> Movement Intensity (as reported by the band)
+- <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> [Movement Intensity](#intensity-of-activity) (as reported by the band)
 - <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Average Heart rate
 
 
@@ -47,7 +47,8 @@ You can change how activities are being detected, via Charts → `Settings → A
 ## Intensity of activity
 
 One of the new items in Activity List but also in the Sleep charts is
-`intensity`. It is an interesting value which typically does not surface as a
+`intensity` <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20">.
+It is an interesting value which typically does not surface as a
 number, but in fact it has been used throughout Gadgetbridge charts a lot: the
 green spikes on axis Y in activity charts? Intensity. The light and dark blue
 spikes on axis Y in your sleep charts? Also intensity. It is a value (normalized
