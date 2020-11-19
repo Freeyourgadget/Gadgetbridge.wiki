@@ -3,6 +3,7 @@ Contents
 * [Getting started](#getting-started)
 * [[Notifications]]
 * [[Pairing]]
+* [aGPS data for GPS chip](HUAMI-GPS)
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Firmware Update](Amazfit-Bip-Firmware-Update)
