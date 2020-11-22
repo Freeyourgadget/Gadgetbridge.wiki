@@ -35,7 +35,7 @@
     - [[Amazfit GTS]]
  - [[HPlus]]
  - [[MyKronoz ZeTime]]
- - [[Casio devices]]
+ - [Casio devices](Casio)
      - [GB-5600B/GB-6900B/GB-X6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B)
      - [GBX-100](Casio-GBX-100)
  - [[Fossil Hybrid HR]]
