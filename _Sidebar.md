@@ -26,6 +26,7 @@
     - [[Mi Band 3]]
     - [[Mi Band 4]]
     - [[Mi Band 5]]
+    - [[Amazfit Band 5]]
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
     - [[Amazfit Bip S]]
