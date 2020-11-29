@@ -16,6 +16,7 @@
 - [[Sports Activities Workouts]]
 - [[Activity Sessions List]]
 - [[Activity and Sleep Charts]]
+- [Heartrate measurement](Huami-Heartrate-measurement)
 
 **Device Related**
  - [[Pebble]]
