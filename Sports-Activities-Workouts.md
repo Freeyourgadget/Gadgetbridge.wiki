@@ -1,3 +1,5 @@
+TODO: new screenshots :)
+
 Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). All workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data, a GPX file can be exported to your phone or shared with another android application. The GPX file also contains Heart Rate data, if it was recorded.
 
 **If you have activities synced before August 2020 showing only date information + GPX and if these activities are still on the device, you can re-fetch them to get more information, thanks to new parsing implemented in August 2020. See details [here](#sports-activity-data-synchronization).**
