@@ -20,16 +20,20 @@ The Use heartrate sensor to improve sleep detection enables HR measurement when 
 
 ### Bluetooth Heart rate sensor
 
-Some devices ([[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]]) support acting as a BLE HR sensors. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. 
-
-Do note, that this can contribute to very slightly higher energy consumption of the band/watch.
+Some devices ([[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]]) support acting as a BLE HR sensors. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that this can contribute to very slightly higher energy consumption of the band/watch.
 
 Once enabled, Gadgetbridge doesn't need to be running and the data is still available via Bluetooth LE. You need to either run an Activity on the band/watch or, be in the Status screen (Bip), for the Heart rate data to be sent or hare [Whole day HR measurement](#whole-day-hr-measurement) enabled.
 
+Note: As tested and prooved, in fact, the band/watch provides this HR data via BLE HR even if the settings is not enabled. This settings only changes if this feature is announced on BLE or not.
+
+
 Some example known apps to work with these data:
 
+- [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
+- [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness)
 - [BLE Explorer](https://f-droid.org/packages/org.ligi.blexplorer)
-- [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox)
+- [BLE Monitor](https://android.izzysoft.de/repo/apk/com.huc.android_ble_monitor)
+- [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox) ([on Play Store](https://play.google.com/store/apps/details?id=no.nordicsemi.android.nrftoolbox&hl=en&gl=US))
 
 
 ### Here is how you can see your HR in BLE Explorer
