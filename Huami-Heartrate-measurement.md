@@ -20,9 +20,9 @@ The Use heartrate sensor to improve sleep detection enables HR measurement when 
 
 ### Bluetooth Heart rate sensor
 
-Some devices ([[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]]) support acting as a BLE HR sensors. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that this can contribute to very slightly higher energy consumption of the band/watch.
+Some devices ([[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]]) support acting as a BLE HR sensors. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note that this can contribute to very slightly higher energy consumption of the band/watch.
 
-Once enabled, Gadgetbridge doesn't need to be running and the data is still available via Bluetooth LE. You need to either run an Activity on the band/watch or, be in the Status screen (Bip), for the Heart rate data to be sent or hare [Whole day HR measurement](#whole-day-hr-measurement) enabled.
+Once enabled, Gadgetbridge doesn't even need to be running and the data is still available via Bluetooth LE. For the Heart rate data to be actually measured and sent you need to either run an Activity on the band/watch or be in the Heartrate/Status screen (one time value only), or have [Whole day HR measurement](#whole-day-hr-measurement) enabled. Because the wholeday measurement detects activity automatically, once you get moving, HR measurements are taken frequently.
 
 Note: As tested and prooved, in fact, the band/watch provides this HR data via BLE HR even if the settings is not enabled. This settings only changes if this feature is announced on BLE or not.
 
