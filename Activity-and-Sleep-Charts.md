@@ -1,4 +1,11 @@
-The Charts section in Gadgetbridge provides comprehensive overview of sleep time, activity time, number of steps and so on.
+The Charts section in Gadgetbridge provides comprehensive overview of sleep time, activity time, number of steps and so on. Visibility and position of each tab can be adjusted on per device basis on Device specific preference settings:
+
+<img src="images/ic_device_preferences.jpg" alt="device preferences icon" width="20">
+
+<img src="images/device.jpg" alt="device" width="200">
+
+<img src="images/charts/ChartsTabsSettings.jpg" alt="charts tabs settings" width="200">
+
 
 
 ### Activity and sleep
