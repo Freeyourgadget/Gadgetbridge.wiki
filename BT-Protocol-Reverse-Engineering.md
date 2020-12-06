@@ -6,14 +6,14 @@ Improve wrinting/information.
 Some pictures would be really nice to illustrate the procedure.
 
 ## Helpful Tools
-* [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile) *Powerful generic Bluetooth Low Energy scanning and exploration tool*
-    * Scanning for devices
-    * Detecting supported GATT services
-    * Reading/writing of characteristics for quick testing
-* [Wireshark](https://www.wireshark.org/) *Network protocol analyzer*
+- [BLE Explorer](https://f-droid.org/packages/org.ligi.blexplorer)
+- [BLE Monitor](https://android.izzysoft.de/repo/apk/com.huc.android_ble_monitor)
+- [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox) ([on Play Store](https://play.google.com/store/apps/details?id=no.nordicsemi.android.nrftoolbox&hl=en&gl=US))
+- [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile)
+- [Wireshark](https://www.wireshark.org/) *Network protocol analyzer*
 
 ## Part 1: Collecting Basic Information
-By using **nRF Connect**, basic information like BT MAC address and supported GATT services can already be collected.
+By using a BLE scanner (listed above), basic information like BT MAC address, supported GATT services and ATT layer communication can already be collected.
 
 ## Part 2: Sniff Original Data Packets
 The most simple approach to "decode" the protocol would be sniffing packets sent by the original app.
@@ -29,7 +29,7 @@ The logging process (on Android 10) requires the following steps:
 7. Copy bugreport including BT log to PC `adb bugreport` or by `adb pull data/misc/bluetooth/logs/btsnoop_hci.log` **Paths can vary depending on device / android version**
 8. Find the log in the .zip package if you choose the bugreport way 
 
-## Part 3: Analyze Logs
+## Part 3: Analyze Logs, generic approach
 Now that we have the log we can feed wireshark.
 
 1. Open the btsnoop_hci.log you just pulled with wireshark
@@ -38,4 +38,20 @@ Now that we have the log we can feed wireshark.
 4. Once found a simple command and its associated packet you can use it as "marker". Make use of the packet colorization function and set up a rule for this marker packet. (e.g. `btatt contains ab:00:00:00:01:02:07:01`).
 5. Fire a couple marker commands, then a command you want to know the packet for and afterwards some marker commands again. By varying the amount of markers you can easily differentiate between the different unknown commands.
 
+
 Once you found the first functions and its associated command bytes it makes to check the existing Gadgetbridge sources. It's really likely someone already uses this protocol (Or at least a similar version). That can make things a lot easier.
+
+## Part 4: Following the data
+
+1. In Wireshark, set a filter to `btatt`, to only see the data flow and not all other stuff
+2. Find the place, where the phone did some action, to set something on the device (or the other way)
+3. Look at the `handle` and `value` in the Bluetooth Attribute Protocol tree:
+ 
+```
+Bluetooth Attribute Protocol
+    Opcode: Write Command (0x52)
+    Handle: 0x0038 (Anhui Huami Information Technology Co., Ltd.: Unknown)
+    Value: 06140001
+```
+
+4. This gives you the characteristics and the data value.
