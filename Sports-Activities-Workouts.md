@@ -1,5 +1,3 @@
-TODO: new screenshots :)
-
 Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). All workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data, a GPX file can be exported to your phone or shared with another android application. The GPX file also contains Heart Rate data, if it was recorded.
 
 **If you have activities synced before August 2020 showing only date information + GPX and if these activities are still on the device, you can re-fetch them to get more information, thanks to new parsing implemented in August 2020. See details [here](#sports-activity-data-synchronization).**
@@ -40,7 +38,7 @@ You can use the Filter icon <img src="images/workouts/ic_filter.png" alt="icon f
 
 ## Summary statistics
 
-You can see statistics calculation for the listed activities by tapping the Statistics icon <img src="images/workouts/ic_stats.png" alt="stats icon" width="20">. You can also use the Filter icon <img src="images/workouts/ic_filter.png" alt="icon filter" width="20"> and get statistics for the filtered activities only.
+You can see statistics calculation for the listed activities as a first item of the list. You can also use the Filter icon <img src="images/workouts/filter.png" alt="icon filter" width="20"> and get statistics for the filtered activities only.
 
 <img src="images/workouts/statistics.jpg" alt="statistics drawer" width="200">
 
@@ -65,9 +63,13 @@ GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbridge/file
 You can view the GPX file with for example these FLOSS applications:
 
 - on mobile:
-   - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
-   - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
-   - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+    - [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
+    - [OSM Dashboard for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
+    - [OSM Dashboard Offline for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
+    - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness)
+    - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
+    - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+    - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
 
 - on desktop:
    - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
