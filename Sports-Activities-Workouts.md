@@ -66,7 +66,7 @@ You can view the GPX file with for example these FLOSS applications:
     - [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
     - [OSM Dashboard for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
     - [OSM Dashboard Offline for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
-    - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness)
+    - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) (not via sharing icon, but by using import function in FitoTrack)
     - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
     - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
     - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
