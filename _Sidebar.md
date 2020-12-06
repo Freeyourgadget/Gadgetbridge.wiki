@@ -47,6 +47,7 @@
 **Development**
  - [[How to Release]]
  - [[Developer Documentation]]
+ - [[BT Protocol Reverse Engineering]]
  - [[Support for a new Device]]
  - [[New Device Tutorial]]
  - [[Translating Gadgetbridge]]
