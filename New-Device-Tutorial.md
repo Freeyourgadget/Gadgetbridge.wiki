@@ -207,18 +207,20 @@ Schema schema = new Schema(24, MAIN_PACKAGE + ".entities");
 
 Now when you build Gadgetbridge entity classes will be generated and the database you defined will be created
 
-#### Syntecially generate sample data on the fly
+#### Synthetically generate sample data on the fly
 
-There might be cases when devices do not preprocess data enough so that you can easily have, say, get something like "intensity" but you have something like steps and calories. Or you might get data which you do not fully understand and therefore just put them in a raw database field and want to be able to retroactively make sense of that data. In those cases you can put a layer in between sample classes.
+There might be cases when devices do not give you an "intensity", but you have something like steps and calories. Or you might get data which you do not fully understand and therefore just put them in a raw database field and want to be able to retroactively make sense of that data. In those cases you can put a layer in between sample classes.
 
 1) In GBDaoGenerator change
 
 ```
-        addCommonActivitySampleProperties("AbstractActivitySample", activitySample, user, device);
+addCommonActivitySampleProperties("AbstractActivitySample", activitySample, user, device);
+```
 
 to
 
-        addCommonActivitySampleProperties("AbstractSuperBand4000ActivitySample", activitySample, user, device);
+```
+addCommonActivitySampleProperties("AbstractSuperBand4000ActivitySample", activitySample, user, device);
 ```
 
 2) Actually create the AbstractSuperBand4000ActivitySample class in the nodomain.freeyourgadget.gadgetbridge.entities package
@@ -243,7 +245,7 @@ public abstract class AbstractSuperBand4000ActivitySample extends AbstractActivi
 This is just a stupid example to show how to use both calories and steps.
 In any case you should know you minimum and maximum values so that you can adjust normalizeIntensity() in the sample provider accordingly. It could also be enough just to map calories to intensity.
 
-This example is a bit unfortunate, because should be handled in a generic way by Gadgetbridge.
+This example is a bit unfortunate, because calories should handled in a generic way by Gadgetbridge.
 
 
 ### Creating a sample provider
