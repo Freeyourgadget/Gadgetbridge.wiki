@@ -12,6 +12,11 @@ Some pictures would be really nice to illustrate the procedure.
 - [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile)
 - [Wireshark](https://www.wireshark.org/) *Network protocol analyzer*
 
+## Helpful articles
+- https://www.instructables.com/Reading-Values-From-a-BLE-Device-Using-CSR1010-and/
+- https://medium.com/@arunmag/my-journey-towards-reverse-engineering-a-smart-band-bluetooth-le-re-d1dea00e4de2
+
+
 ## Part 1: Collecting Basic Information
 By using a BLE scanner (listed above), basic information like BT MAC address, supported GATT services and ATT layer communication can already be collected.
 
