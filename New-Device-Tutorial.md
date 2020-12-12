@@ -2,8 +2,6 @@
 
 This is a step by step tutorial for supporting a new device in Gadgetbridge. There are some differences depending on the transport layer being used (Bluetooth Classic, Bluetooth LE, WiFi, ...), but most of it is independent of that. The tutorial only covers the basics to get you started quickly. For more details, have a look at the existing implementations for other devices. Try to do your implementation in a similar way (where it makes sense), so as to ease maintenance.
 
-Before you start - some interesting articles about BLE device communication discovery: https://medium.com/@arunmag
-
 Here you'll find some information how to reverse engineer the BT protocol of your device: [[BT Protocol Reverse Engineering]]
 
 See [Appendix: Infrastructure](#appendix-infrastructure) for some general implementation topics and [[Developer-Documentation]] for an overview into Gadgetbridge's inner workings and important classes.
@@ -236,7 +234,7 @@ public abstract class AbstractSuperBand4000ActivitySample extends AbstractActivi
 
     @Override
     public int getRawIntensity() {
-        return getCalories()*getSteps();
+        return getCalories()*getSteps()*specialExampleConstant;
     }
 }
 
