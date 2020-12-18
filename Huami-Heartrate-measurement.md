@@ -20,7 +20,7 @@ The Use heartrate sensor to improve sleep detection enables HR measurement when 
 
 ### Bluetooth Heart rate sensor
 
-Some devices ([[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]]) support acting as a BLE HR sensors. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that some devices seem to have this actually ON all the time and it cannot be disabled (Amazfit Bip, Amazfit Cor2, AmazfitBipLite, MiBand2).
+Some devices (probably all or most Huami bands like [[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]] and more) support acting as a BLE HR sensor. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that some devices seem to have this actually ON all the time and it cannot be disabled (Amazfit Bip, Amazfit Cor2, AmazfitBipLite, MiBand2).
 
 Once enabled, Gadgetbridge doesn't even need to be running and the data is still available via Bluetooth LE. For the Heart rate data to be actually measured and sent you need to either run an Activity on the band/watch or be in the Heartrate/Status screen (one time value only), or have [Whole day HR measurement](#whole-day-hr-measurement) enabled. Because the whole day measurement detects activity automatically, once you get moving, HR measurements are taken frequently.
 
