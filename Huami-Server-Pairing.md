@@ -43,6 +43,14 @@ https://github.com/argrento/huami-token
 
 Please see the [README](https://github.com/argrento/huami-token/blob/master/README.md) for a detailed desctiption on the procedure
 
+##### Using the huafetcher app with your account details
+
+https://codeberg.org/vanous/huafetcher
+Please see the [README](https://codeberg.org/vanous/huafetcher/src/branch/master/README.md) for a detailed desctiption on the procedure
+
+This allows you to run the huami-token script right on your phone, so that you can easily copy and paste the key. 
+
+
 ##### freemyband
 
 On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
