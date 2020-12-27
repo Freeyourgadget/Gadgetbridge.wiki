@@ -355,7 +355,7 @@ Now the Gadgetbridge charts activity is able to access your data, let's see how 
 
 ### Writing data to your database
 
-Imaging your device sends you aggregated per-minute data in batches of 16 samples with a simple header containing the number of samples an an initial timestamp. The code would look something like that:
+Imagine your device sends you aggregated per-minute data in batches of 16 samples with a simple header containing the number of samples and an initial timestamp. The code would look something like that:
 
 ```
 
