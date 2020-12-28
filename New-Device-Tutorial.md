@@ -149,9 +149,26 @@ For Bluetooth LE, you will use the `nodomain.freeyourgadget.gadgetbridge.service
 
 See the subclasses of `nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.AbstractBleProfile` for some ready-to-be-used implementations of standard BLE services/profiles.
 
+## Part 3: Initialization
+
+After pairing, your device will have to be marked as "initialized" to be displayed by GadgetBridge. `SuperBand4000DeviceSupport` is responsible for this implementation.
+
+```
+@Override
+protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
+    // mark the device as initializing
+    builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZING, getContext()));
+
+    // ... custom initialization logic ...
+
+    // mark the device as initialized
+    builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZED, getContext()));
+    return builder;
+}
+```
 
 
-## Part 3: Activity Databases
+## Part 4: Activity Databases
 Most Fitness devices provide per-minute data which contain things like intensity of movement, activity type (sleep, deep sleep, awake, ...) and heartrate. We store this data in database tables.
 
 ### Defining a Database
@@ -389,7 +406,7 @@ Thats it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
 
-## Part 4: Per-Device settings
+## Part 5: Per-Device settings
 
 Historcally Gadgetbridge had device type specific settings, which were
 submenus in the global Settings activity. While there are still some
@@ -481,7 +498,7 @@ If you created a new xml file with a new setting you can add a new change handle
     addPreferenceHandlerFor(PREF_MYNEWPREF);
 ```
 
-## Part 5: Data about the user
+## Part 6: Data about the user
 
 
 You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains class `ActivityUser`, holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accesing the class methods, like for example `activityUser.getHeightCm()`
