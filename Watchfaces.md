@@ -2,7 +2,13 @@ Gadgetbridge supports watchfaces via it's FW installer - watchface files are upl
   
 Watchface files for Xiaomi/Amazfit devices can be found for example on [[https://amazfitwatchfaces.com/]]. 
 
-Download preferred .bin file to your mobile device, then via file manager open it with FW installer. One custom watchface can be used. It cannot be deleted from the watch/band with Gadgetbridge.
+Download preferred .bin file to your mobile device, then via file manager open it with FW installer. 
+
+In the Amazfit Bip/Bip Lite, One custom watchface can be used. 
+Amazfit Band 5/MB5 have slots for 3 custom watchfaces.
+
+Custom watchface cannot be deleted from the watch/band with Gadgetbridge, but can be overwritten by another one. Also, the stock watchfaces always remain and can be chosen from at any time.
+
 
 ### Example
 
