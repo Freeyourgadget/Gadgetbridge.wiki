@@ -14,14 +14,15 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.12r.v2     | | be93342d27f6b837688a05098d240051 |  |
 | DN1.0.2.14r.v4     | | 2af029ab917ed7825287f69abd2b4904 |  |
 | DN1.0.2.16r.v9     | | 06a7f6d32c36ddea28019805e76c6c32 | ok |
-| DN1.0.2.17r.v3(v5) | |                                  | ok |
+| DN1.0.2.17r.v3(v5) | 4.3.0 |                                  | ok |
 | DN1.0.2.18r.v9     | |                                  | works ,but see notes
 | DN1.0.2.19r.v5     | |                                  | works, but see notes
-| DN1.0.2.20r.v5     | 2.6.0 |                                  | not working with GB 0.51.0
+| DN1.0.2.19r.v7     | 4.5.0 |                                  | unknown
+| DN1.0.2.20r.v5     | 4.6.0 |                                  | unknown
 
 Notes:
 
-* Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful
+* Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful, and downgrade from DN1.0.2.20r.v5 to DN1.0.2.19r.v7 to DN1.0.2.17r.v5 as well
 * When upgrading through Gadgetbridge features seem to break, this does not seem to be the case when upgrading through the official app
     *  From 1.0.2.18 menu items vanish (music control, stop watch, etc), setting button functions break, so most features are inaccessible, this is because watchapps are now seperate and are only installed through the official app. There is a way to flash them with Gadgetbridge but we cannot re-distribute them.
 
