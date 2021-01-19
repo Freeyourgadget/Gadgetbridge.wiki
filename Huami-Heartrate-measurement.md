@@ -11,7 +11,7 @@ You can set an interval of minimal HR checking:
 - Every 30 minutes
 - Once an hour
 
-And the band will take measurements at least once in this interval. If an activity is detected, more frequent measurements are taken, capturing the enire activity in detail. So it is often sufficient to use the `Once an hour` interval and the band will capture all your active time, plus one sample per hour during idle time.
+And the band will take measurements at least once in this interval. If an activity is detected, more frequent measurements are taken, capturing the entire activity in detail. So it is often sufficient to use the `Once an hour` interval and the band will capture all your active time, plus one sample per hour during idle time.
 
 
 ### Sleep HR measurement
@@ -20,9 +20,11 @@ The Use heartrate sensor to improve sleep detection enables HR measurement when 
 
 ### Bluetooth Heart rate sensor
 
-Some devices (probably all or most Huami bands like [[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]] and more) support acting as a BLE HR sensor. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that some devices seem to have this actually ON all the time and it cannot be disabled (Amazfit Bip, Amazfit Cor2, AmazfitBipLite, MiBand2).
+Some devices (probably all or most Huami bands like [[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]] and more) support acting as a BLE HR sensor. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that some devices seem to have this actually ON all the time and it cannot be disabled (Amazfit Bip, Amazfit Cor2, AmazfitBipLite, MiBand2). 
 
-Once enabled, Gadgetbridge doesn't even need to be running and the data is still available via Bluetooth LE. For the Heart rate data to be actually measured and sent you need to either run an Activity on the band/watch or be in the Heartrate/Status screen (one time value only), or have [Whole day HR measurement](#whole-day-hr-measurement) enabled. Because the whole day measurement detects activity automatically, once you get moving, HR measurements are taken frequently.
+There is another settings, to actually make the device visible: _Visible while connected_, make sure this is also enabled, so the below mentioned apps can actually find the sensor over bluetooth.
+
+Once enabled (_Visible while connected_ and _3rd party realtime HR access_) , Gadgetbridge doesn't even need to be running and the data is still available via Bluetooth LE. For the Heart rate data to be actually measured and sent you need to either run an Activity on the band/watch or be in the Heartrate/Status screen (few seconds value only), or have [Whole day HR measurement](#whole-day-hr-measurement) enabled. Because the whole day measurement detects activity automatically, once you get moving, HR measurements are taken frequently.
 
 Some example known apps to work with these data:
 
