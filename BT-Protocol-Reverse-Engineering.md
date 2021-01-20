@@ -15,6 +15,7 @@ Some pictures would be really nice to illustrate the procedure.
 ## Helpful articles
 - https://www.instructables.com/Reading-Values-From-a-BLE-Device-Using-CSR1010-and/
 - https://medium.com/@arunmag/my-journey-towards-reverse-engineering-a-smart-band-bluetooth-le-re-d1dea00e4de2
+- https://reverse-engineering-ble-devices.readthedocs.io/en/latest/index.html
 
 
 ## Part 1: Collecting Basic Information
