@@ -61,3 +61,20 @@ Bluetooth Attribute Protocol
 ```
 
 4. This gives you the characteristics and the data value.
+
+## Part 5: Isolated parts of the data
+
+In order to analyze data capture it is useful to isolate specific portion of the snoop. Here is one of the ways to do this. Basic capturing and exporting knowledge as describe above is presumed.
+
+1. Start the app in question, connect it to your band, go to the screen where you will want to perform the action of interest, wait for all syncing to happen.
+2. Capture the bt_snoop, open it in wireshark, go to last line and note the line number.
+3. In the app, now perform the action of your interest, do only minimal actions, no screen switching etc.
+4. Capture the bt_snoop, open it in wireshark. Go to line number as noted in step #2. Select all lines from here down (Shift + arrow down). (You might like to first apply the `btatt` filter, to only list relevant lines).
+5. Export only these lines via wireshark `menu` → `Export specific packets` → Choose `Export as Symbian OS btsnoop`, `Selected packets only`
+
+This now gives you only the performed action captured as bt_snoop. It seems, that MAC addresses are now reset to 00:00. This is not a bad thing in order to be able to share it.
+
+
+
+
+
