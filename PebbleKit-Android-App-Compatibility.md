@@ -5,7 +5,7 @@
 * [Notification Center](https://play.google.com/store/apps/details?id=com.matejdro.pebblenotificationcenter&hl=en_US)
 * [PebbleTasker](https://play.google.com/store/apps/details?id=com.kodek.pebbletasker&hl=en)
 * [RunnerUp](https://f-droid.org/repository/browse/?fdfilter=runnerup&fdid=org.runnerup)
-* [Ventoo](https://play.google.com/store/apps/details?id=com.njackson)
+* [JayPS](https://android.izzysoft.de/repo/apk/com.njackson)
 
 ## Apps with issues / workarounds
 
