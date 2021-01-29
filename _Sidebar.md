@@ -7,6 +7,7 @@
  - [[Notifications]]
  - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
  - [[Widget]]
+- [[Weather]]
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Pairing]]
  - [[Permissions Explained]]
