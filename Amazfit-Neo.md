@@ -33,7 +33,7 @@ Does not work:
 
 The watch allows you to cycle through the "display items" or pages using the "up" and "down" buttons.
 
-Currently, 7 out of the 10 pages are shown on the watch:
+Currently, 7 out of the 11 pages are shown on the watch:
 - PAI
 - DND
 - heart rate
@@ -42,10 +42,11 @@ Currently, 7 out of the 10 pages are shown on the watch:
 - alarm
 - world clock
 
-The 3 missing pages:
+The 4 missing pages:
 - step count
 - "distance"
 - "consumption" (calories burned)
+- battery level
 
 Presumably because of the missing pages, cycling through them becomes strange, going "up" on the world clock page has no effect. It is still possible to reach the other 7 pages, only looping around by going "up" from the world clock page is broken.
 
