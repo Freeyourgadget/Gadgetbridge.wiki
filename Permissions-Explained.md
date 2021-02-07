@@ -1,12 +1,26 @@
+Gadgetbridge requires a ton of permissions, because it forwards most of what is going on on the phone to the wearable and therefore it needs access to the data: call logs, phone state, sms... Wearable devices ever since allowed for example calendar syncing, therefore access to calendar must exist and so on. One notable permission is access to location, which is caused by Android permission system: *Because discoverable devices might reveal information about the user's location, the device discovery process [requires location access](https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions)*.
+
+To ensure that none of the accessed data is ever forwarded anywhere, Gadgetbridge does not have (and will not have) Android network permission, which means that Gadgetbridge has no means of sending any data anywhere. This is one of the most critical safeguards in the Gadgetbridge  permission system.
+
 ## Used for Bluetooth access
+These permissions are needed to discover and connect to Bluetooth devices. Because discoverable devices might reveal information about the user's location, the device discovery process [requires location access](https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions). 
+
 
 - android.permission.BLUETOOTH
+    - Allows applications to connect to paired bluetooth devices. https://developer.android.com/reference/android/Manifest.permission#BLUETOOTH
 - android.permission.BLUETOOTH_ADMIN
+    - Allows applications to discover and pair bluetooth devices. https://developer.android.com/reference/android/Manifest.permission#BLUETOOTH_ADMIN
 - android.permission.ACCESS_COARSE_LOCATION
+    - Because discoverable devices might reveal information about the user's location, the device discovery process requires location access. https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions
 
-## Since Android 10
+## Since Android 10, more permissions are required
+
+This is to indicate access to user data, such a call log, calls, contacts and more. 
+
 - android.permission.ACCESS_FINE_LOCATION
+    - Because discoverable devices might reveal information about the user's location, the device discovery process requires location access. https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions
 - android.permission.ACCESS_BACKGROUND_LOCATION
+    - Because discoverable devices might reveal information about the user's location, the device discovery process requires location access. https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions
 - android.permission.READ_CALL_LOG
 - android.permission.READ_PHONE_STATE
 - android.permission.PROCESS_OUTGOING_CALLS
@@ -21,6 +35,8 @@
 - android.permission.MEDIA_CONTENT_CONTROL
 
 ## Used for background service
+Top keep the Bluetooth connection running even is the app is not in direct usage by the user at the moment, it needs services to keep it from being killed by the system.
+
 - android.permission.RECEIVE_BOOT_COMPLETED
 - android.permission.FOREGROUND_SERVICE
 - android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND
@@ -29,13 +45,13 @@
 - android.permission.VIBRATE
 
 ## Used for weather provider access
+Weather information is forwarded to Gadgetbridge from 
+
 - cyanogenmod.permission.ACCESS_WEATHER_MANAGER
 - cyanogenmod.permission.READ_WEATHER
 - lineageos.permission.ACCESS_WEATHER_MANAGER
 - lineageos.permission.READ_WEATHER
 - org.omnirom.omnijaws.READ_WEATHER
-
-
 
 ### Note
 
