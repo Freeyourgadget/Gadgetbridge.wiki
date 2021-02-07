@@ -28,11 +28,13 @@ This is to indicate access to user data, such a call log, calls, contacts and mo
 - android.permission.ACCESS_NOTIFICATION_POLICY
 - android.permission.CALL_PHONE
 - android.permission.ANSWER_PHONE_CALLS
+    - Call control, such as hanging up
 - android.permission.RECEIVE_SMS
 - android.permission.SEND_SMS
 - android.permission.READ_CONTACTS
 - android.permission.READ_EXTERNAL_STORAGE
 - android.permission.READ_CALENDAR
+    - Calendar event sync
 - android.permission.MEDIA_CONTENT_CONTROL
 
 ## Used for background service
