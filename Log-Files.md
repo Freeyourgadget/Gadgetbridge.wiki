@@ -21,3 +21,18 @@ You will find the logfile at `/sdcard/btsnoop_hci.log`.
     adb shell cat /etc/bluetooth/bt_stack.conf | grep BtSnoop
 
 See [here](https://stackoverflow.com/questions/28445552/bluetooth-hci-snoop-log-not-generated#30352487) for further details.
+
+# Getting bt_snoop on LOS
+
+While the above explanations are correct, getting the bt_snoop easily is a critical skill and should be as fast as possible. Pulling data with `adb bugreport`, extracting the bt_snoop or even generating it with `pybtsnooz.py` takes a very long time and can often result in files which actually do not contain required data. Getting the bt_snoop is super easy on a rooted phone or an open ROM, like LOS, which actually provides rooted adb access directly (no installation of super su needed) in the Developer options in settings:
+
+- enable Developer options
+- enable Adnroid debugging
+- enable Rooted debugging
+- enable root adb with `adb root` on the computer
+- get the log with `adb pull /data/misc/bluetooth/logs/btsnoop_hci.log btsnoop.log`
+
+
+
+
+
