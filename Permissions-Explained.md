@@ -20,6 +20,7 @@ This is to indicate access to user data, such a call log, calls, contacts and mo
 - android.permission.ACCESS_FINE_LOCATION
     - Because discoverable devices might reveal information about the user's location, the device discovery process requires location access. https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions
 - android.permission.ACCESS_BACKGROUND_LOCATION
+    - "Only when the app is open" is unsuitable because GB needs to sometimes scan in a background worker.
     - Because discoverable devices might reveal information about the user's location, the device discovery process requires location access. https://developer.android.com/guide/topics/connectivity/bluetooth-le.html#permissions
 - android.permission.READ_CALL_LOG
 - android.permission.READ_PHONE_STATE
@@ -40,6 +41,7 @@ Top keep the Bluetooth connection running even is the app is not in direct usage
 - android.permission.RECEIVE_BOOT_COMPLETED
 - android.permission.FOREGROUND_SERVICE
 - android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND
+    - Required to restart the background service in the background when it's needed, read more here [Companion Device Pairing](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Companion-Device-pairing)
 
 ## Used for reverse find device
 - android.permission.VIBRATE
