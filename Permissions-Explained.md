@@ -41,7 +41,7 @@ Top keep the Bluetooth connection running even is the app is not in direct usage
 - android.permission.RECEIVE_BOOT_COMPLETED
 - android.permission.FOREGROUND_SERVICE
 - android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND
-    - Required to restart the background service in the background when it's needed, read more here [Companion Device Pairing](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Companion-Device-pairing)
+    - This is used to (re)start the background service while also being in the background, read more here [Companion Device Pairing](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Companion-Device-pairing)
 
 ## Used for reverse find device
 - android.permission.VIBRATE
