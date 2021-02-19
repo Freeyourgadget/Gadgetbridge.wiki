@@ -15,11 +15,11 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.14r.v4     | | 2af029ab917ed7825287f69abd2b4904 |  |
 | DN1.0.2.16r.v9     | | 06a7f6d32c36ddea28019805e76c6c32 | ok |
 | DN1.0.2.17r.v3(v5) | 4.3.0 |                                  | ok |
-| DN1.0.2.18r.v9     | |                                  | works ,but see notes
+| DN1.0.2.18r.v9     | |                                  | works, but see notes
 | DN1.0.2.19r.v5     | |                                  | works, but see notes
 | DN1.0.2.19r.v7     | 4.5.0 |                                  | unknown
 | DN1.0.2.20r.v5     | 4.6.0 |                                  | unknown
-| DN1.0.2.21r.v1     | 4.6.0 |                                  | unknown
+| DN1.0.2.21r.v1     | 4.6.0 |                                  | connection, health stats and notifications work, widgets not tested yet
 
 Notes:
 
