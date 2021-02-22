@@ -70,15 +70,31 @@ https://www.reddit.com/r/FossilHybrids/comments/g5ba38/hybrid_hr_enhanced_androi
 
 
 
-### Using Gadgetbridge
+## Using Gadgetbridge
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
 * Press the + button in Gadgetbridge, long press on the Found "Fossil" Watch, enter the secret key (make sure you have no line breaks or spaces in your input)
 * Go back and tap on the Fossil watch in the list
 * Should connect
 
 
+## Using Tasker
+Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comments/en03r9/q_hr_hacks_and_custom_widgets/fva90vk/), [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-50206) and [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-58637).
 
+### Commute app
+1. Configure one or more Actions in Gadgetbridge. These will be your Commute destinations. Example: "Test"
+2. Create a profile in Tasker with the event "Intent Received" with the following content:
+   * Action: nodomain.freeyourgadget.gadgetbridge.Q_COMMUTE_MENU
+3. Create a task in Tasker with the following content:
+   * If: %extra_action EQ Test
+   * Send Intent
+       * Action: nodomain.freeyourgadget.gadgetbridge.Q_SET_MENU_MESSAGE
+       * Extra: EXTRA_MESSAGE:Test action received!
+       * Extra: EXTRA_FINISHED:true
 
+You may set EXTRA_FINISHED to false if the watch is to wait for more content from the phone, and then send another intent with more content.
 
-
-
+### Custom widgets
+1. Configure a custom widget in Gadgetbridge
+2. Create a task in Tasker and add the action Send Intent with the following content:
+   * Action: "nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT"
+   * Extra: "EXTRA_WIDGET_ID_temp:78°F"
