@@ -1,7 +1,14 @@
-Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). All workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data, a GPX file can be exported to your phone or shared with another android application. The GPX file also contains Heart Rate data, if it was recorded.
+Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). Many workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data ([if the band/watch supports that](#GPS-data)), a GPX file can be exported to your phone or shared with another Android application. The GPX file also contains Heart Rate data, if it was recorded.
 
 **If you have activities synced before August 2020 showing only date information + GPX and if these activities are still on the device, you can re-fetch them to get more information, thanks to new parsing implemented in August 2020. See details [here](#sports-activity-data-synchronization).**
 
+## GPS data
+
+Gadgetbridge does not provide GPS data for activity tracking. If you think it does provide GPS because Location permission is required, it is not correct. Location permission is required for Bluetooth scanning, because on Android this is considered as a possible way to reveal information about the user's locationm please see the explanation [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
+
+So if the band/watch does not have it's own GPS, the recorded Activity will not have GPS in the form of GPX file. So MB3/4/5... do not have GPS recorded with their "Workout" or "Sports" recorded activities. Some watches that do have GPS are for example the [[Amazfit Bip]] and they do contain GPS track.
+
+## Sports Activities
 
 Use the running man icon <img src="images/workouts/icon_running.png" alt="running man icon" width="20"> in the device card to open the Sports Activities page:
 
@@ -15,8 +22,9 @@ Here you can synchronize activities from the device, view them and also delete.
 
 ## Sports Activity data synchronization 
 
-Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched at a time, **you have to sync again to get the next activity and so on**.
+Syncing is always manual and it is not part of the automatic syncing. This allows you to sync tour activities when you need (rather then when the app decides), because it can take quite some time due to their size and the band is not really usable during the sync.
 
+Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched at a time, **you have to sync again to get the next activity and so on**.
 
 Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later by using the three dots menu ⋮ → `Reset fetch time`, setting the time back (to date before this activity happened) and re-syncing.
 
