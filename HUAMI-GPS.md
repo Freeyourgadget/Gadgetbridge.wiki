@@ -12,3 +12,7 @@ That will download the following two files:
 - cep_alm_pak.zip
 
 From the cep_alm_pak.zip you unzip `cep_pak.bin` and `gps_alm.bin` and flash into the watch.
+
+You can also do the same with the huami-token python script wrapped into python GUI kivi and packaged for Android as the Huafetcher https://codeberg.org/vanous/huafetcher .
+
+It downloads and unzips the `cep_pak.bin` and `gps_alm.bin` into `/storage/emulated/0`.
