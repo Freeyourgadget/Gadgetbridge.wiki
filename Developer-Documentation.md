@@ -35,7 +35,7 @@ And install it to your mobile or tablet by executing
 adb install app/build/outputs/apk/app-debug.apk
 ```
 
-Android Studio does all this automatically when you press the `Run` or `Debug` button.
+Android Studio does all this automatically when you press the `Run` or `Debug` button, you may have to open the root directory of the repo for the configuration to be loaded.
 
 <img src="images/android_studio_run.png" width="600" alt="Android Studio run button" />
 # Short Introduction to Gadgetbridge's Source Code
