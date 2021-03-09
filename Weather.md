@@ -1,9 +1,18 @@
 Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
 
 ## Weather providers
-* Most commonly, you need to install and configure Weather notification, instructions [here](#install-and-configure-weather-notification). 
+Most commonly, you need to install and configure a weather provider app, two options are:
+* `Tiny Weather Forecast Germany`, instructions [here](install-and-configure-tiny-weather-forecast-germany).
+* `Weather notification`, instructions [here](#install-and-configure-weather-notification). 
+    
+If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
 
-* If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
+## Install and configure "Tiny Weather Forecast Germany"
+- It does provide also non-German data, just use city/town names in German or a GPS to determine location, see details below 
+- Install  Tiny Weather Forecast Germany [link on F-droid website](https://f-droid.org/packages/de.kaffeemitkoffein.tinyweatherforecastgermany/). 
+- After installing, you must enable the Gadgetbridge support in the `Tiny Weather Forecast Germany` app → start the app, Settings → Gadgetbridge support → Enable.
+- Set the location as desired and feel free to adjust the other settings. As city names are in German language, best is to use the "Find by location" and either write GPS coordinates or enable GPS permission (even just temporarily), and let the app to determine closest meteo stations.
+
 
 ## Install and configure "Weather notification"
 - Install  Weather notification [link on F-droid website](https://f-droid.org/en/packages/ru.gelin.android.weather.notification/). 
@@ -33,6 +42,7 @@ Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a
 * Open up top notification on phone, select Weather Notification
 * Refresh the weather
 * Check on your device: weather should be shown
+
 
 ## Install and configure OpenWeatherProvider
 
