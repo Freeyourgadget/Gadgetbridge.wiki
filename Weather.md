@@ -2,7 +2,7 @@ Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a
 
 ## Weather providers
 Most commonly, you need to install and configure a weather provider app, two options are:
-* `Tiny Weather Forecast Germany`, instructions [here](install-and-configure-tiny-weather-forecast-germany).
+* `Tiny Weather Forecast Germany`, instructions [here](#install-and-configure-tiny-weather-forecast-germany).
 * `Weather notification`, instructions [here](#install-and-configure-weather-notification). 
     
 If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
