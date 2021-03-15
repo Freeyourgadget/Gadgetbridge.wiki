@@ -22,4 +22,4 @@ The widget provides quick access to several actions:
 * Long tap the widget to resize it
 
 
-<img src="images/widget/widget_description.png" alt="Widget Actions" width="500">
+<img src="images/widget/widget_description.png" alt="Widget Actions" >
