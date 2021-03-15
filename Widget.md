@@ -7,18 +7,18 @@ There are two widgets in Gadgetbridge:
 
 #### Zzz widget
 
-Upon tapping the Zzz, this widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you.
+Upon tapping the Zzz, this widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you. This alarm is set by overwriting the first alarm on the device.
 
 #### Main widget
 
-It shows current device name, step count, sleep hours and battery level/or status if not connected (Not connected/Connecting/Battery percentage). 
+It shows current device name, Total step count, Total distance (steps * step length), sleep hours and battery level/or status if not connected (Not connected/Connecting/Battery percentage). 
 
 The widget provides quick access to several actions:
 
 * Tap on the Device name requests data re-sync. If device is currently not connected via Bluetooth, Gadgetbridge attempts to reconnect first
-* Clock icon opens Alarm popup to quickly set an alarm for 5/10/20mins/1hour/8hours (last item uses hours value as is set in your Preferences → About you → Preferred sleep duration).
+* Clock icon opens Alarm popup to quickly set an alarm for 5/10/20mins/1hour/8hours (last item uses hours value as is set in your Preferences → About you → Preferred sleep duration). This alarm is set by overwriting the first alarm on the device.
 * Gadgetbridge icon opens the Gadgetbridge app
-* Steps/sleep opens up the Activity charts in Gadgetbridge
+* Steps/distance/sleep opens up the Activity charts in Gadgetbridge
 * Long tap the widget to resize it
 
 
