@@ -7,7 +7,7 @@ There are two widgets in Gadgetbridge:
 
 #### Zzz widget
 
-Upont tapping the Zzz, this widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you.
+Upon tapping the Zzz, this widget quickly sets an alarm after "Preferred sleep duration" as set in Preferences → About you.
 
 #### Main widget
 
@@ -22,4 +22,4 @@ The widget provides quick access to several actions:
 * Long tap the widget to resize it
 
 
-![widget schema](widget_description.png "Widget Actions")
+<img src="images/widget/widget_description.png" alt="Widget Actions" width="500">
