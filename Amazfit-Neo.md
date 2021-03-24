@@ -15,16 +15,16 @@ Works:
 - download/sync activity data
 - setting automatic heart rate measurement interval
 - synchronizing time
+- weather
 
 Feedback needed:
 - inactivity notification
 - workout screen
 - "PAI"
-- notifications
-- disconnect notification
 
 Does not work:
-- weather
+- disconnect notification
+- notifications
 - enabling/disabling beeps (it keeps what is set in the proprietary app)
 - a few display items are not shown (see below)
 - cycling through the display items loops only in one direction
@@ -33,28 +33,23 @@ Does not work:
 
 The watch allows you to cycle through the "display items" or pages using the "up" and "down" buttons.
 
-Currently, 7 out of the 11 pages are shown on the watch:
 - PAI
 - DND
 - heart rate
 - weather
 - stopwatch
-- alarm
-- world clock
-
-The 4 missing pages:
+- alarm 
 - step count
 - "distance"
 - "consumption" (calories burned)
 - battery level
 
-Presumably because of the missing pages, cycling through them becomes strange, going "up" on the world clock page has no effect. It is still possible to reach the other 7 pages, only looping around by going "up" from the world clock page is broken.
 
+Currectly removed, does not seem to do anything:
+
+- world clock
 
 ### To Do
-
-- figure out which `menuitem`s need to be added (and where) to reach the 3 missing pages
-- make weather synchronization work
 - figure out how to enable / disable beeps
 - make an icon (using the Amazfit Bip icon currently)
 - testing / feedback
