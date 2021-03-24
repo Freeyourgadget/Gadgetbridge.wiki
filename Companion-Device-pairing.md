@@ -2,7 +2,9 @@ On phones running Android 8.0 (API level 26) and higher, it's possible to use co
 
 In the future there might be a possibility to use companion device pairing to perform a Bluetooth (or Wi-Fi) scan of nearby devices, without requiring the `ACCESS_FINE_LOCATION` or `BLUETOOTH_ADMIN` permission. This would minimize the number of permissions needed. Currently, these permissions are still required. See more details here: https://developer.android.com/guide/topics/connectivity/companion-device-pairing
 
-To utilize this in Gadgetbridge, first enable it in the settings and then you must re-pair your device. You can either un-pair it in your phone's settings and re-pair it, or disable "Ignore paired devices" in the settings. After that is done, you can simply disconnect it (long tap the device in Gadgetbridge Control Center) and press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, locate the device in the list (it might say `Already bonded`), tap it and follow the process. 
+To utilize this in Gadgetbridge, enable the `Companion device pairing` in the setting and add your new device via the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon.
+
+For devices already in Gadgetbridge, you must re-pair (re-bond) them: keep you device added in Gadgetbridge, un-pair it in your phone's bluetooth settings, disable "Ignore paired devices" in the settings. After that is done, you can simply disconnect it (long tap the device in Gadgetbridge Control Center) and press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, locate the device in the list (it might say `Already bonded`), tap it and follow the process.
 
 See step by step:
 
