@@ -7,6 +7,7 @@ To pair the watch with Gadgetbridge for the first time, you will need to use the
 Most features were added in #2117 but a few features are not supported yet.
 
 Works:
+- notifications
 - find phone / watch
 - set alarm
 - live heart rate
@@ -16,6 +17,7 @@ Works:
 - setting automatic heart rate measurement interval
 - synchronizing time
 - weather
+- enabling/disabling beeps
 
 Feedback needed:
 - inactivity notification
@@ -24,10 +26,6 @@ Feedback needed:
 
 Does not work:
 - disconnect notification
-- notifications
-- enabling/disabling beeps (it keeps what is set in the proprietary app)
-- a few display items are not shown (see below)
-- cycling through the display items loops only in one direction
 
 ### Display items / pages
 
@@ -43,14 +41,9 @@ The watch allows you to cycle through the "display items" or pages using the "up
 - "distance"
 - "consumption" (calories burned)
 - battery level
-
-
-Currectly removed, does not seem to do anything:
-
 - world clock
 
 ### To Do
-- figure out how to enable / disable beeps
 - make an icon (using the Amazfit Bip icon currently)
 - testing / feedback
 
