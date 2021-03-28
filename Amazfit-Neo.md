@@ -18,6 +18,7 @@ Works:
 - synchronizing time
 - weather
 - enabling/disabling beeps
+- inactivity notification
 
 Feedback needed:
 - workout screen
