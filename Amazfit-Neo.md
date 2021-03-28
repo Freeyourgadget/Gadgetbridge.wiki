@@ -20,7 +20,6 @@ Works:
 - enabling/disabling beeps
 
 Feedback needed:
-- inactivity notification
 - workout screen
 - "PAI"
 
