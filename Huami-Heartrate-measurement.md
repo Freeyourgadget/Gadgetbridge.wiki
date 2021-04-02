@@ -18,7 +18,7 @@ And the band will take measurements at least once in this interval. If an activi
 
 The Use heartrate sensor to improve sleep detection enables HR measurement when sleep was detected by the watch. Whole day measurement (as per above) must be enabled for this feature to work.
 
-### Bluetooth Heart rate sensor
+### Bluetooth Heart rate sensor sharing to another apps
 
 Some devices (probably all or most Huami bands like [[Mi Band 2]], [[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Bip]] and more) support acting as a BLE HR sensor. You can enable this feature in the Device specific settings: _3rd party realtime HR access_. Do note, that some devices seem to have this actually ON all the time and it cannot be disabled (Amazfit Bip, Amazfit Cor2, AmazfitBipLite, MiBand2). 
 
