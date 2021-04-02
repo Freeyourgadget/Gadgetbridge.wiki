@@ -6,7 +6,7 @@ Gadgetbridge allows export of Sports Activities (workouts) recorded with the Ama
 
 Gadgetbridge does not provide GPS data for activity tracking. If you think it does provide GPS because Location permission is required, it is not correct. Location permission is required for Bluetooth scanning, because on Android this is considered as a possible way to reveal information about the user's locationm please see the explanation [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
 
-So if the band/watch does not have it's own GPS, the recorded Activity will not have GPS in the form of GPX file. So MB3/4/5... do not have GPS recorded with their "Workout" or "Sports" recorded activities. Some watches that [do have GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for example the [[Amazfit Bip]] and they do contain GPS track in the recorded Sports activities.
+So if the band/watch does not have it's own GPS, the recorded Activity will not have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS recorded with their "Workout" or "Sports" recorded activities. Some watches that [do have GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for example the [[Amazfit Bip]] and they do contain GPS track in the recorded Sports activities.
 
 ## Sports Activities
 
@@ -84,4 +84,4 @@ You can view the GPX file with for example these FLOSS applications:
 
 
 ## Not supported features
-Please be aware that not every detail of the workout is currently being stored in Gadgetbridge. Also, interpretting the data is a challenge, if you spot an issue, try to figure out what the correct representation might be and please report.
+Please be aware that not every detail of the workout is currently being stored in Gadgetbridge. Also, interpreting the data is a challenge, if you spot an issue, try to figure out what the correct representation might be and please report.
