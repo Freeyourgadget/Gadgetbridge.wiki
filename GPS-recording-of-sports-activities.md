@@ -14,9 +14,7 @@ Here are examples of two nice apps that do sports tracking:
 
 ### Heart rate
 
-You can use the [Bluetooth Heart rate sensor sharing to another apps]Huami-Heartrate-measurement#bluetooth-heart-rate-sensor-sharing-to-another-apps). 
-
-You can enable this feature in the Device specific settings: _3rd party realtime HR access_. 
+You can use the [Bluetooth Heart rate sensor sharing to another apps](Huami-Heartrate-measurement#bluetooth-heart-rate-sensor-sharing-to-another-apps).  You can enable this feature in the Device specific settings: _3rd party realtime HR access_. 
 
 There is another settings, to actually make the device visible: _Visible while connected_, make sure this is also enabled, so that the mentioned apps can actually find the sensor over bluetooth. The band must be paired to the pnone on which the sports tracking app is running.
 
