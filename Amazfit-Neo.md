@@ -45,6 +45,8 @@ The watch allows you to cycle through the "display items" or pages using the "up
 
 ### To Do
 - make an icon (using the Amazfit Bip icon currently)
+- settings for automatic heart reate detection
+- unlikely: custom firmware + full-text notifications
 - testing / feedback
 
 ### Feedback
