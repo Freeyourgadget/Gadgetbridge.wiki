@@ -23,5 +23,4 @@ If you get the error "Element cannot be installed" or "The file format is not su
 fw ver   | tested | res ver | fw-md5 | res-md5 | Notes
 ---------|--------|---------|--------|---------------
 0.1.0.49 | yes    | ?       |      ? |       ? | Came preinstalled
-
-
+1.0.1.36 | yes    | 36      | `778352bca006f705971023421ebec651` | `5ac1bca43346857cc7e557d3f6f9a4a3`     
