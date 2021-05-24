@@ -1,0 +1,27 @@
+## CAUTION
+This feature **has the potential to brick your Mi Band 6. You are doing this at your own risk**. That being said, it did not happen to us yet.
+
+## Getting the firmware
+Since we may not distribute the firmware, you have to find it elsewhere :(
+Mi Band 6 firmware updates were never part of Mi Fit, but are only made available via OTA updates.
+
+## Choosing the right firmware version for your Model
+
+Device Name                      | HW Revisions                          |
+---------------------------------|---------------------------------------|
+Mi Smart Band 6                  | V0.82.18.3                            |
+
+
+## Installing the firmware
+Copy the desired Mi Band 6 .fw and .res files to your Android device and open the .fw file from any file manager on that device. The Gadgetbridge firmware update activity should then be started and guide you through the installation process. Repeat with the .res file (you don't have to do this if the previous version you
+flashed had exactly the same .res version).   
+If you get the error "Element cannot be installed" or "The file format is not supported" try a different file manager. [Amaze](https://f-droid.org/en/packages/com.amaze.filemanager/) should work.
+
+
+## Known Firmware Versions (Mi Band 6)
+
+fw ver   | tested | res ver | fw-md5 | res-md5 | Notes
+---------|--------|---------|--------|---------------
+0.1.0.49 | yes    | ?       |      ? |       ? | Came preinstalled
+
+
