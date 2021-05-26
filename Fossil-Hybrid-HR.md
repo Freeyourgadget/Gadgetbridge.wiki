@@ -69,6 +69,11 @@ There is a patched original app which will reveal the keys, the code Gadgetbridg
 
 https://www.reddit.com/r/FossilHybrids/comments/g5ba38/hybrid_hr_enhanced_android_app_v4301_with_dnd/
 
+### Method 3: Using FossilHRAuthenticator
+
+Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. I, for instance, use the authenticator to authenticate my Fossil HR against the Fossil servers.
+
+https://github.com/dakhnod/FossilHRAuthenticator
 
 
 ## Using Gadgetbridge
