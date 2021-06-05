@@ -1,12 +1,27 @@
-# Gadgetbridge support for Fossil Hybrid HR is WIP, there is no sleep tracking yet
+# Fossil Hybrid HR
 
 ## About the device
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery. 
 
-### Known firmware versions:
+### Feature support matrix
+| Feature                 | Supported | Notes |
+| ----------------------- | --------- | ----- |
+| Time synchronization    | Yes       | |
+| Hands calibration       | Yes       | |
+| Steps                   | Yes       | |
+| Heart rate              | Yes       | |
+| Sleep tracking          | No        | Not tracked by watch but calculated by algorithm in official app |
+| GPS workouts            | No        | |
+| Phone notifications     | Yes       | |
+| Call accept/decline     | Yes       | |
+| Weather info            | Yes       | |
+| Physical buttons        | Yes       | |
+| Music info and control  | Yes       | |
+| Watchface configuration | WIP       | Currently only working with firmware DN1.0.2.19r and lower |
+| Tasker actions          | Yes       | See below for configuration examples |
 
-
+### Known firmware versions
 
 | Version            | From Fossil app | md5sum                           | Comments  |
 | ------------------ | ----------------- | -------------------------------- | --------- |
