@@ -15,6 +15,7 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | GPS workouts            | No        | |
 | Phone notifications     | Yes       | |
 | Call accept/decline     | Yes       | |
+| Dismiss call with SMS   | Yes       | |
 | Weather info            | Yes       | |
 | Physical buttons        | Yes       | |
 | Music info and control  | Yes       | |
