@@ -19,6 +19,7 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | Weather info            | Yes       | |
 | Physical buttons        | Yes       | |
 | Music info and control  | Yes       | |
+| Alarms                  | Yes       | |
 | Watchface configuration | WIP       | Currently only working with firmware DN1.0.2.19r and lower |
 | Tasker actions          | Yes       | See below for configuration examples |
 
@@ -34,9 +35,9 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.18r.v9     | |                                  | works, but see notes
 | DN1.0.2.19r.v5     | |                                  | works, but see notes
 | DN1.0.2.19r.v7     | 4.5.0 |                                  | works, but see notes
-| DN1.0.2.20r.v5     | 4.6.0 |                                  | partially working (see [#1751](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-178228))
-| DN1.0.2.21r.v1     | 4.6.0 |                                  | upgrading with Gadgetbridge will invalidate your key, partially working (see [#1751](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-178228))
-| DN1.0.2.22r.v4     | 4.7.0 |                                  | partially working (see [#1751](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-178228))
+| DN1.0.2.20r.v5     | 4.6.0 |                                  | watchface configuration not working |
+| DN1.0.2.21r.v1     | 4.6.0 |                                  | upgrading will invalidate your key, watchface configuration not working |
+| DN1.0.2.22r.v4     | 4.7.0 |                                  | watchface configuration not working |
 
 Notes:
 
