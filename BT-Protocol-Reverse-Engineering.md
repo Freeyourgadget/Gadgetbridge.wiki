@@ -32,7 +32,8 @@ The logging process (on Android 10) requires the following steps:
 4. Toggle Bluetooth for logging to take effect
 5. Use original vendor app to connect to you your device, fire some commands
 6. Dump BT log by `adb shell dumpsys bluetooth_manager`
-7. Copy bugreport including BT log to PC `adb bugreport` or by `adb pull data/misc/bluetooth/logs/btsnoop_hci.log` **Paths can vary depending on device / android version**
+7. Copy bugreport including BT log to PC `adb bugreport` or by `adb pull data/misc/bluetooth/logs/btsnoop_hci.log`  
+**Paths can vary depending on device / android version. adb needs to run as root (`adb root`) to access /data**
 8. Find the log in the .zip package if you choose the bugreport way 
 
 ## Part 3: Analyze Logs, generic approach
