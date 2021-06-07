@@ -26,7 +26,7 @@ There are multiple ways to get Gadgetbridge:
 * Unpair the band/watch from the phone's Bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
 * Make sure to give Location service permissions to Gadgetbridge.
-* Run Gadgedbridge and add new device to Gadgetbridge by pressing the Plus button.
+* Run Gadgetbridge and add new device to Gadgetbridge by pressing the Plus button.
 * After the device has been discovered, follow the instructions. 
    * **Pebble** Bluetooth Low Energy support needs to be enabled in the settings before discovery, if you wish to use it
    * CompanionDevice API support increases the service's reliability, but it needs to be enabled in the settings before discovery, if you wish to use it
