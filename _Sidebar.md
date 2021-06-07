@@ -46,7 +46,6 @@
      - [GBX-100](Casio-GBX-100)
  - [[Fossil Hybrid HR]]
  - [[iTag]]
- - [[Support for a new Device]]
 
 **Development**
  - [[How to Release]]
