@@ -6,7 +6,7 @@
 
 ### Server based pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use the original MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 5**, **Mi Band 4**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
+New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use the original MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Mi Band 5**, **Mi Band 6**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
 
 ### Requirements
 
@@ -24,7 +24,7 @@ On **rooted** phone you may grab the key from MiFit/Amazfit database which means
  
 Then, execute the following command in a root shell terminal:
 
-##### for Mi Band 4/5, Amazfit Bip Lite and Amazfit GTR
+##### for Mi Band 4/5/6, Amazfit Bip Lite and Amazfit GTR
 ```
 sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
