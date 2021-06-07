@@ -16,6 +16,7 @@ There are multiple ways to get Gadgetbridge:
 * It is typically NOT necessary to install the MiFit app at all. Unfortunately, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices:
    * **Mi Band 4**
    * **Mi Band 5**
+   * **Mi Band 6**
    * **Amazfit Bip Lite** 
    * **Amazfit GTR**
    *  **Amazfit GTS**  
