@@ -9,7 +9,7 @@ Mi Band 6 firmware updates were never part of Mi Fit, but are only made availabl
 
 Device Name                      | HW Revisions                          |
 ---------------------------------|---------------------------------------|
-Mi Smart Band 6                  | V0.82.18.3                            |
+Mi Smart Band 6                  | V0.82.18.3, V0.82.129.3               |
 
 
 ## Installing the firmware
