@@ -1,9 +1,11 @@
 ## CAUTION
 This feature **has the potential to brick your Amazfit Band 5. You are doing this at your own risk**. That being said, it did not happen to us yet.
 
+
 ## Getting the firmware
 Since we may not distribute the firmware, you have to find it elsewhere :(
 Amazfit Band 5 firmware updates were never part of Mi Fit/Zepp, but are only made available via OTA updates.
+
 
 ## Choosing the right firmware version for your Model
 
@@ -12,6 +14,7 @@ Device Name                      | HW Revisions                          | Coden
 Amazfit Band 5                  | V0.57.18.18                            | YORK | English          |
 
 *It seems that the firmware for L and non L variant are unified*
+
 
 ## Installing the firmware
 Copy the desired Amazfit Band 5 .fw and .res files to your Android device and open the .fw file from any file manager on that device. The Gadgetbridge firmware update activity should then be started and guide you through the installation process. Repeat with the .res file (you don't have to do this if the previous version you
@@ -23,9 +26,7 @@ If you get the error "Element cannot be installed" or "The file format is not su
 
 fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
 ---------|--------|-------------------|---------|--------|---------
-0.0.0.0 | yes/no    | ? | ? | `xxx` | `xxx`
-
-
+1.0.1.54 | yes    | ? | ? | (preinstalled) | (preinstalled)
 
 
 ## Custom Font (Emoji and Accented Characters)
