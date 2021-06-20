@@ -20,7 +20,7 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | Physical buttons        | Yes       | |
 | Music info and control  | Yes       | |
 | Alarms                  | Yes       | |
-| Watchface configuration | WIP       | Currently only working with firmware DN1.0.2.19r and lower |
+| Watchface configuration | [WIP](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2324)       | Currently only working with firmware DN1.0.2.19r and lower |
 | Tasker actions          | Yes       | See below for configuration examples |
 
 ### Known firmware versions
