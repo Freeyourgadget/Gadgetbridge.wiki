@@ -26,13 +26,13 @@ You should **NOT** pair a BTLE device via Android's Bluetooth settings. If you a
 * set/keep the client only option enabled
 * forget the Pebble (on the android device) and the android device (on the pebble)
 * toggle bluetooth on both pebble and android
-* add the pebble again (pressing the + button in Gadgetbridge)
+* add the pebble again (pressing the **+** button in Gadgetbridge)
 
 
 ### Pairing a Pebble OG
 
 * disable Companion Pairing (experienced on Android 8)
-* pair via Gadgetbridge + button
+* pair via Gadgetbridge's `Add device + button`
 * do not select the LE Pebble but the "normal" Pebble in the list of found devices
 
 
