@@ -1,7 +1,7 @@
 ### UserLand
 In this section you find pages relevant to end-users:
 
-- [[Pebble-Pairing]]: Pebble and Pebble2 pairing tips
+- [[Pebble Pairing]]: Pebble and Pebble2 pairing tips
 - [[Pebble Getting Started]]: first steps with your Pebble and Gadgetbridge
 - [[Pebble Firmware updates]]: firmware downloads for Pebble devices
 - [[Pebble Language Packs]]: language pack download and installation
