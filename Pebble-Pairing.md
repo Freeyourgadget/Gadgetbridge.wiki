@@ -3,9 +3,9 @@ Pebble pairing can be very frustrating and there are many issues in our issue tr
 
 ### Pairing a Pebble2
 
-Instructions copied from: https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2118#issuecomment-237690 but reduced to the necessary steps.
+Instructions copied from [#2118](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2118#issuecomment-237690) but reduced to the necessary steps.
 
-Make sure Pebble related setting in Gadgetbridge are set as defaults, if you are not sure, backup your data and delete all data from Gadgetbridge to ensure clean settings. Make sure to have "ignore bonded devices" disabled.
+Make sure Pebble related setting in Gadgetbridge are set as defaults, if you are not sure, backup your data and delete all data from Gadgetbridge to ensure clean settings. Make sure to have "ignore bonded devices" disabled. [CDM](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Companion-Device-pairing) can be enabled for additional functions.
 
 * Connect Pebble through Android Settings
 * Turn bluetooth on the pebble off -> remove the phone from the pebble -> turn bluetooth on again
