@@ -3,18 +3,15 @@ Pebble pairing can be very frustrating and there are many issues in our issue tr
 
 ### Pairing a Pebble2
 
-Instructions quoted from: https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2118#issuecomment-237690
+Instructions copied from: https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2118#issuecomment-237690 but reduced to the necessary steps.
 
-Pre steps: remove phone from Pebble, remove Pebble from phone, turn bluetooth off and on, open GB, grant permissions, disable 'ignore already bonded devices'). Make sure Pebble related setting in Gadgetbridge are set as defaults, if you are not sure, backup your data and delete all data from Gadgetbridge to ensure clean settings.
+Make sure Pebble related setting in Gadgetbridge are set as defaults, if you are not sure, backup your data and delete all data from Gadgetbridge to ensure clean settings. Make sure to have "ignore bonded devices" disabled.
 
 * Connect Pebble through Android Settings
-* Open GB
-* Add device
-* click on device (marked as already connected) but nothing happens
-* Turn bluetooth on the watch off -> remove the phone from the watch -> turn BT on again
-* Add device -> toast on GB -> toast on Pebble -> bonded! :)
-
-Doesn't matter if CDM is enabled or disabled, works either way.
+* Turn bluetooth on the pebble off -> remove the phone from the pebble -> turn bluetooth on again
+* Open Gadgetbridge and press the + button to add a device
+* Click on the pebble (marked as already connected)
+* There should be a toast on the phone to confirm, followed by the pair screen on the pebble and after confirming the pebble should be visible in Gadgetbridge
 
 
 ### Pairing a Pebble BTLE
