@@ -79,6 +79,6 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
 ### Device specific settings
 Over time, we try to make more and more settings to be in this settings, which applies to each device individually.
 
-    * **Transliteration:** forces replacing special characters with Latin / ASCII only. Currently supports Arabic, French, Spanish, Bengali Farsi, Persian, Scandinavian, Lithuanian, Bengali, Arabic, Farsi, Ukrainian cyrillic characters, Greek, German, Hebrew. Also known to work: Czech.
+* **Transliteration:** forces replacing special characters with Latin / ASCII only. Currently supports Arabic, French, Spanish, Bengali Farsi, Persian, Scandinavian, Lithuanian, Bengali, Arabic, Farsi, Ukrainian cyrillic characters, Greek, German, Hebrew. Also known to work: Czech.
 
-    * **Charts tabs**  allows to enable/disable/reorder tabs in the charts in Gadgetbridge. Only available if device supports Activity Tracking.
+* **Charts tabs**  allows to enable/disable/reorder tabs in the charts in Gadgetbridge. Only available if device supports Activity Tracking.
