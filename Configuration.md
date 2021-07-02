@@ -2,6 +2,7 @@
 * [General settings](#general-settings)
 * [Pebble specific settings](#pebble-specific-settings)
 * [Mi Band / Amazfit specific settings](#mi-band-amazfit-specific-settings)
+* [Device specific settings](#device-specific-settings)
 
 ### General settings
 As we want to configure Gadgetbridge:
@@ -20,7 +21,6 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
   * **Language and region settings:**
     * **Language:** Gadgetbridge uses the system language by default. Here you can override this if you want.
     * **Units:** Metric (eg. KM, Kg, cm.) or Imperial (eg. Miles, Lbs., in.)
-    * **Transliteration:** forces replacing special characters with Latin / ASCII only. Currently supports Arabic, French, Spanish, Bengali Farsi, Persian, Scandinavian, Lithuanian, Bengali, Arabic, Farsi, Ukrainian cyrillic characters, Greek, German, Hebrew.
     * **Right to Left Support:** for devices that don't support right-to-left languages, enabling Contextual Arabic and setting the max. line length
 
 * **Date and time**
@@ -75,3 +75,10 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
   * Each setting here allows you to set a different vibration pattern for each type of notification.
 * **Developer options**
   * Special settings reserved for developers, leave as is unless you know what you are doing.
+
+### Device specific settings
+Over time, we try to make more and more settings to be in this settings, which applies to each device individually.
+
+    * **Transliteration:** forces replacing special characters with Latin / ASCII only. Currently supports Arabic, French, Spanish, Bengali Farsi, Persian, Scandinavian, Lithuanian, Bengali, Arabic, Farsi, Ukrainian cyrillic characters, Greek, German, Hebrew. Also known to work: Czech.
+
+    * **Charts tabs**  allows to enable/disable/reorder tabs in the charts in Gadgetbridge. Only available if device supports Activity Tracking.
