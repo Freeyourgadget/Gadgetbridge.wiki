@@ -13,6 +13,17 @@ On Ubuntu, you can use following commands (java 9 seems broken, please use java 
 sudo apt-get install openjdk-8-jdk git adb
 ```
 
+## Docker
+There are also [docker images available](https://github.com/docker-android-sdk) with all required tools inside.
+
+To start a container with USB connection to a phone, execute e.g.
+```
+host $ docker run -it --rm --device=/dev/bus --net=host -v ${PWD}:/src androidsdk/android-30:latest bash
+container # cd /src
+```
+
+This mounts the current directory into the container under `/src` and then allows to build and install the results (see below).
+
 ## Getting the code
 ```
 git clone https://codeberg.org/Freeyourgadget/Gadgetbridge.git
