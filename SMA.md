@@ -5,7 +5,7 @@ GB support for SMA devices is highly WIP currently.
 ## Supported devices
 
 ### SMA-Q2
-This device is supported with the custom firmware [SMA-Q2-OSS](https://github.com/Emeryth/sma-q2-oss) (see also [this project](https://hackaday.io/project/85463-color-open-source-smartwatch). 
+This device is supported with the custom firmware [SMA-Q2-OSS](https://github.com/Emeryth/sma-q2-oss) (see also [this project](https://hackaday.io/project/85463-color-open-source-smartwatch)). 
 
 #### Supported Features
 * Discovery and pairing
