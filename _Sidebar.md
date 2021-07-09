@@ -46,6 +46,7 @@
      - [GBX-100](Casio-GBX-100)
  - [[Fossil Hybrid HR]]
  - [[iTag]]
+ - [[SMA]]
 
 **Development**
  - [[How to Release]]
