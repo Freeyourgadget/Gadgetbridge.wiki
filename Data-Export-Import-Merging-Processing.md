@@ -33,7 +33,7 @@ So the backup/restore procedure is:
 * [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
 * [Import data from MiFit](#import-data-from-mifit)
 * [View data in external applications](#view-data-in-external-applications)
-* [Integrate with self-hostable fitness tracking service](integrate-with-self-hostable-fitness-tracking-service)
+* [Integrate with self-hostable fitness tracking service](#integrate-with-self-hostable-fitness-tracking-service)
 
 ### Data export
 
