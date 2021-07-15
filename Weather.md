@@ -1,3 +1,12 @@
+Contents
+
+* [Weather providers](#weather-providers)
+* [Install and configure "Tiny Weather Forecast Germany"](#install-and-configure-tiny-weather-forecast-germany)
+* [Install and configure "Weather notification"](#install-and-configure-weather-notification)
+* [Install and configure OpenWeatherProvider](#install-and-configure-openweatherprovider)
+* [Celsius/Fahrenheit settings]
+
+
 Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
 
 ## Weather providers
@@ -55,4 +64,8 @@ and also set location either from GPS, or as custom location under:  *Apps->Cloc
 
 Then, finally also set a location (does need to be the same as above) in the Gadgetbridge weather settings. The location set in cLock and Gadgetbridge are independent, we cannot query the location from cLock.
 
+
+## Celsius/Fahrenheit settings
+
+The Settings → Language and region settings → Units → Metric/Imperial is used for weather on some bands (Humai, Pebble and some others).
 
