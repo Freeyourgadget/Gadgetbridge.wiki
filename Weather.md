@@ -4,7 +4,7 @@ Contents
 * [Install and configure "Tiny Weather Forecast Germany"](#install-and-configure-tiny-weather-forecast-germany)
 * [Install and configure "Weather notification"](#install-and-configure-weather-notification)
 * [Install and configure OpenWeatherProvider](#install-and-configure-openweatherprovider)
-* [Celsius/Fahrenheit settings]
+* [Celsius/Fahrenheit settings](#celsius-fahrenheit-settings)
 
 
 Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
