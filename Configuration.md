@@ -20,7 +20,7 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
   * **Theme:** this is for the Gadgetbridge app itself, and lets you chose between a dark and a bright skin.
   * **Language and region settings:**
     * **Language:** Gadgetbridge uses the system language by default. Here you can override this if you want.
-    * **Units:** Metric (eg. KM, Kg, cm.) or Imperial (eg. Miles, Lbs., in.)
+    * **Units:** Metric (eg. KM, Kg, cm, °C) or Imperial (eg. Miles, Lbs, in, °F)
     * **Right to Left Support:** for devices that don't support right-to-left languages, enabling Contextual Arabic and setting the max. line length
 
 * **Date and time**
