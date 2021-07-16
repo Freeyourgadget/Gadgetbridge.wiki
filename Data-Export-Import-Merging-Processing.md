@@ -5,13 +5,11 @@
 * [Data import](#data-import)
 * [Export/Import folder](#exportimport-folder)
 * [Accessing the Export/Import folder](#accessing-the-exportimport-folder)
-* [Data AutoExport](#data-autoexport)
-* [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
-* [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
-* [Merge data from old Gadgetbridge export](#merge-data-from-old-gadgetbridge-export)
-* [Calculate daily steps average, in SQL](#calculate-daily-steps-average-in-sql)
-* [Draw charts for year/month/week/day in Python](#draw-charts-for-yearmonthweekday-in-python)
-* [Import data from MiFit](#import-data-from-mifit)
+* [Database AutoExport](#database-autoexport)
+* Data processing
+    * [SQL snippets](#sql-snippets)
+    * [Python snippets](#python-snippets)
+    * [Import data from MiFit](#import-data-from-mifit)
 * [View data in external applications](#view-data-in-external-applications)
 * [Integrate with self-hostable fitness tracking service](#integrate-with-self-hostable-fitness-tracking-service)
 
@@ -62,7 +60,7 @@ that and you must download the 1.60 beta from
 ### Data export
 
 You can use the [Data export](#data-export) or [Data Auto
-export](#data-autoexport) to get copy of your data.
+export](#database-autoexport) to get copy of your data.
 
 The Data Export function exports database with your activity, sports activities
 and other data, like preference settings. Activity data is exported as an
@@ -86,7 +84,7 @@ Make sure to always keep backups of your data. There are many simple ways to
   backup** will cause **loosing** your data
 
 You can use the [Data export](#data-export) or [Data Auto
-export](#data-autoexport) to get copy of your data.
+export](#database-autoexport) to get copy of your data.
 
 So the backup/restore procedure is:
 
@@ -116,11 +114,11 @@ File previously exported via [export function](#data-export) can be re-imported
 into the [export/import folder](#exportimport-folder), for example
 `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgetbridge`.
 
-### Data AutoExport
+### Database AutoExport
 
-Gadgetbridge data can be automatically exported periodically for external
-backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto
-export` → `Auto export enabled` → `Yes`.
+Gadgetbridge activities database can be automatically exported periodically for
+external backups, sync, processing etc. To set Autoexport, go to `Settings` →
+`Auto export` → `Auto export enabled` → `Yes`.
 
 Selected export directory and name of the exported file via `Export location`
 
@@ -131,14 +129,17 @@ Set interval period (in hours) via `Export interval`.
 One can test the AutoExport via menu `Database management` → `AutoExport` →
 `Run AutoExport now`.
 
-### Extracting CSV Data from the SQLite Database
+
+### SQL snippets
+
+#### Extracting CSV Data from the SQLite Database
 
 This shows how to access the previously exported database on Debian GNU/Linux
 9, the `sqlite3` and `android-tools-adb` packages are required.
 
 To list all tables in the database:
 
-```sql
+```bash
 $ adb shell
 OnePlus3:/ $ su
 OnePlus3:/ # cd /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files
@@ -173,8 +174,7 @@ sqlite> select * from BASE_ACTIVITY_SUMMARY;
 
 Reference: [SO](http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script).
 
-
-### Calculate time between Heart Rate samples, in SQL
+#### Calculate time between Heart Rate samples
 
 ```sql
 SELECT "TIMESTAMP",datetime("TIMESTAMP",'unixepoch','localtime') as DATETIME, STEPS, HEART_RATE, ("TIMESTAMP"- LAG("TIMESTAMP") OVER())/60 as TIME_DIFF
@@ -183,14 +183,61 @@ WHERE "TIMESTAMP" BETWEEN (strftime('%s','2019-08-02 16:15:00','utc')) and (strf
 and HEART_RATE<>255
 ```
 
-### Calculate daily steps average, in SQL
+#### Calculate daily steps average
 
 ```sql
 select avg(a) from (select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')) as d,sum(STEPS)as a from MI_BAND_ACTIVITY_SAMPLE group by d)
 ```
 
+#### Steps per day
 
-### Merge data from old Gadgetbridge export
+```sql
+select date(TIMESTAMP, 'unixepoch') as "Date", sum(STEPS) as "Steps"
+from PEBBLE_HEALTH_ACTIVITY_SAMPLE
+group by date(TIMESTAMP, 'unixepoch')
+```
+
+#### Sleep per day
+
+```sql
+select
+  round(sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600.0,1) as "Duration",
+  sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600 as "Hours",
+  sum(TIMESTAMP_TO-TIMESTAMP_FROM)%3600/60 as "Minutes",
+  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
+  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
+from PEBBLE_HEALTH_ACTIVITY_OVERLAY
+where RAW_KIND = 1
+group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
+```
+
+#### Sleep, deep sleep, nap and deep nap per day
+
+```sql
+select
+  round(sum(case when RAW_KIND = 1 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Sleep Duration",
+  round(sum(case when RAW_KIND = 2 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Sleep Duration",
+  round(sum(case when RAW_KIND = 3 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Nap Duration",
+  round(sum(case when RAW_KIND = 4 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Nap Duration",
+  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
+  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
+from PEBBLE_HEALTH_ACTIVITY_OVERLAY
+where RAW_KIND in (1, 2, 3, 4)
+group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
+```
+
+
+#### Sleep per hour
+
+```sql
+select 
+    count(timestamp), strftime('%Y-%m-%d %H:%M', datetime(max(timestamp),
+    'unixepoch', 'localtime')) from MI_BAND_ACTIVITY_SAMPLE where RAW_KIND=112
+    group by strftime('%Y%m%d%H',datetime(timestamp, 'unixepoch'));
+```
+
+
+#### Merge data from old Gadgetbridge export into another **device**
 
 You can merge data from previous export (for example another Xiaomi device)
 into new one by opening your current export and inserting all data from an
@@ -212,8 +259,9 @@ Close sqlite3, make sure to put this fresh Gadgetbridge file back into
 /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/
 and perform [Data import](#data-import).
 
+### Python snippets
 
-### Draw charts for year/month/week/day in Python
+#### Draw charts for year/month/week/day in Python
 
 ```python
 import sqlite3
@@ -261,55 +309,6 @@ for ax in fig.axes:
     plt.xticks(rotation=65)
 plt.show()
 c.close()
-```
-
-### Make data calculations via SQL commands
-
-#### Steps per day
-
-```sql
-select date(TIMESTAMP, 'unixepoch') as "Date", sum(STEPS) as "Steps"
-from PEBBLE_HEALTH_ACTIVITY_SAMPLE
-group by date(TIMESTAMP, 'unixepoch')
-```
-
-#### Sleep per day
-
-```sql
-select
-  round(sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600.0,1) as "Duration",
-  sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600 as "Hours",
-  sum(TIMESTAMP_TO-TIMESTAMP_FROM)%3600/60 as "Minutes",
-  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
-  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
-from PEBBLE_HEALTH_ACTIVITY_OVERLAY
-where RAW_KIND = 1
-group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
-```
-
-#### Sleep, deep sleep, nap and deep nap per day
-
-```sql
-select
-  round(sum(case when RAW_KIND = 1 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Sleep Duration",
-  round(sum(case when RAW_KIND = 2 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Sleep Duration",
-  round(sum(case when RAW_KIND = 3 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Nap Duration",
-  round(sum(case when RAW_KIND = 4 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Nap Duration",
-  datetime(min(TIMESTAMP_FROM), 'unixepoch') as "Start",
-  datetime(max(TIMESTAMP_TO), 'unixepoch') as "End"
-from PEBBLE_HEALTH_ACTIVITY_OVERLAY
-where RAW_KIND in (1, 2, 3, 4)
-group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
-```
-
-
-#### Sleep per hour
-
-```sql
-select 
-    count(timestamp), strftime('%Y-%m-%d %H:%M', datetime(max(timestamp),
-    'unixepoch', 'localtime')) from MI_BAND_ACTIVITY_SAMPLE where RAW_KIND=112
-    group by strftime('%Y%m%d%H',datetime(timestamp, 'unixepoch'));
 ```
 
 
