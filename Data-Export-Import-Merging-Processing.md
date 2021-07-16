@@ -1,31 +1,11 @@
-### Backup your data
-
-Make sure to always keep backups of your data. There are many simple ways to **loose** your data:
-- commands below could be destructive
-- uninstalling Gadgetbridge** without export and backup** will cause **loosing** your data
-- reinstalling (uninstalling and installing again, for example if you want to replace F-Droid version with own compiled apk version) **without export and backup** will cause **loosing** your data
-
-You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data, here is how: 
-
-The Data Export function exports database with your activity, sports activities and other data, like prefrence settings. Activity data is exported as sqlite database. Sports activities (if captured as GPX) are exported as GPX files. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in internal storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`. So this is a system folder. From here, you **must copy** the data into some permanent storage, because **this folder is erased if you uninstall Gadgetbridge. So make sure to copy/move/backup your files after export!**
-
-
-So the backup/restore procedure is:
-
-- export data (Gadgetbridge → menu → Database management, Export DB)
-- backup this data from `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/` into some other location
-- perform your dangerous action here, for example uninstall and install again...
-- restore data from other location to `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
-- import data (Gadgetbridge → menu → Database management, Import DB)
-
-
-
 #### Contents
 
 * [Data Backup](#backup-your-data)
 * [Data export](#data-export)
 * [Data import](#data-import)
-* [Data Auto export](#data-auto-export)
+* [Export/Import folder](#exportimport-folder)
+* [Accessing the Export/Import folder](#accessing-the-exportimport-folder)
+* [Data AutoExport](#data-autoexport)
 * [Extracting CSV Data from the SQLite Database](#extracting-csv-data-from-the-sqlite-database)
 * [Calculate time between Heart Rate samples, in SQL](#calculate-time-between-heart-rate-samples-in-sql)
 * [Merge data from old Gadgetbridge export](#merge-data-from-old-gadgetbridge-export)
@@ -35,56 +15,130 @@ So the backup/restore procedure is:
 * [View data in external applications](#view-data-in-external-applications)
 * [Integrate with self-hostable fitness tracking service](#integrate-with-self-hostable-fitness-tracking-service)
 
-### Data export
+### Data Management
 
-You can use the [Data export](#data-export) or [Data Auto export](#data-auto-export) to get copy of your data.
-
-The Data Export function exports database with your activity, sports activities and other data, like prefrence settings. Activity data is exported as sqlite database. Sports activities (if captured as GPX) are exported as GPX files. Preference data are also exported in the form of XML files. All these files are exported into a folder called `files` in internal storage area available to Gadgetbridge, for example  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`. So this is a system folder. From here, you **must copy** the data into some permanent storage, because **this folder is erased if you uninstall Gadgetbridge. So make sure to copy/move/backup your files after export!**
-
-#### Exported files:
-
-
-* `Export_preference` - your global preferences, XML file
-* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences, XML files
-* `Gadgetbridge` - activity, sleep, activity data, sqlite database
-* `gadgetbridge-track-2020-04-14T17_14_29+02_00.gpx` - GPX file (might contain GPS, Heartrate...)
+The Data Management screen (available from the main menu) provides overall user
+data import, export, delete, view functions, allowing complete ownership of all
+data Gadgetbridge created or collected. 
 
 #### Database
 
-The Gadgetbridge activity database is be exported to SQLite format and can be used for further analysis or visualization.
+The Gadgetbridge activity database is exported as an [SQLite](https://sqlite.org/index.html) file called `Gadgetbridge` and can be
+used for further analysis or visualization.
 
-#### Database management
+### Export/Import folder
 
-Under the main menu, go to `Database management`. Exported data will be in the `Gadgdetbridge` file under a directory shown on the screen.
+When exporting/importing data from/to Gadgetbridge, a dedicated folder is used.
 
-For this example we'll assume the file to be `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
+The exact location of this folder might depend on the phone and Android version
+and therefore the Export/Import location is listed in the Data Management
+screen.
 
-Some Android versions might not have yet created the `/storage/emulated/0`, resulting in GB error saying, 'Cannot find export path'. This was probably because there was no /storage/sdcard0/ directory. After inserting external storage and tried exporting, Android probably created the `/storage/sdcard0/` directory. `/storage/sdcard0/` is still in local storage.
+Very often, the folder path is
+`/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
 
+Some Android versions might not have yet created the `/storage/emulated/0`,
+resulting in GB error saying, 'Cannot find export path'. This was probably
+because there was no /storage/sdcard0/ directory. After inserting external
+storage and tried exporting, Android probably created the `/storage/sdcard0/`
+directory. `/storage/sdcard0/` is still in local storage.
+
+### Accessing the Export/Import folder
+
+The [Export/Import folder](#exportimport-folder) can be normally accessed via
+some file manager. Under Android 11 and newer versions, the Export/Import
+folder can only be accessed via file manager that is using the new [Scoped
+Storage](https://source.android.com/devices/storage/scoped) system of Android.
+
+One popular FLOSS file manager is a [Ghost
+Commander](https://sourceforge.net/projects/ghostcommander/). At the time of
+writing (July 2021), the official version [available via
+F-Droid](https://source.android.com/devices/storage/scoped) does not support
+that and you must download the 1.60 beta from
+[here](https://sourceforge.net/projects/ghostcommander/files/Betas/).
+
+<img src="images/GhostCommanderAccess.jpg" alt="Ghost Commander screenshot" width="300">
+
+### Data export
+
+You can use the [Data export](#data-export) or [Data Auto
+export](#data-autoexport) to get copy of your data.
+
+The Data Export function exports database with your activity, sports activities
+and other data, like preference settings. Activity data is exported as an
+sqlite database. Sports activities (if captured as GPX) are exported as GPX
+files. Preference data are also exported in the form of XML files. All these
+files are exported into the Export/Import folder.
+
+From here, you **must copy** the data into some permanent storage, because
+**this folder is erased if you uninstall Gadgetbridge. So make sure to
+copy/move/backup your files after export!**
+
+### Backup your data
+
+Make sure to always keep backups of your data. There are many simple ways to
+**loose** your data:
+- commands below could be destructive
+- uninstalling Gadgetbridge **without export and backup** will cause
+  **loosing** your data
+- reinstalling (uninstalling and installing again, for example if you want to
+  replace F-Droid version with own compiled apk version) **without export and
+  backup** will cause **loosing** your data
+
+You can use the [Data export](#data-export) or [Data Auto
+export](#data-autoexport) to get copy of your data.
+
+So the backup/restore procedure is:
+
+- [export data](#data-export) (Gadgetbridge → menu → Data management, Export
+  DB)
+- backup this data from the [export/import folder](#exportimport-folder), for
+  example `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
+  into some other location
+- perform your dangerous action..., for example uninstall and install again...
+- restore data from other location to
+  `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
+- [import data](#data-import) Gadgetbridge → menu → Data management, Import DB
+
+#### Exported files:
+
+* `Export_preference` - your global preferences, XML file
+* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences, XML
+  files
+* `Gadgetbridge` - activity, sleep, activity data, sqlite database
+* `gadgetbridge-track-2020-04-14T17_14_29+02_00.gpx` - GPX file (might contain
+  GPS, Heartrate...)
 
 ### Data import
 
-File previously exported via [export function](#data-export) can be re-imported back (current data will be overwritten!) by placing the database file into `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgdetbridge`.
+File previously exported via [export function](#data-export) can be re-imported
+(current data will be overwritten!) by placing the previously exported files
+into the [export/import folder](#exportimport-folder), for example
+`/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgetbridge`.
 
-### Data Auto Export
+### Data AutoExport
 
-Gadgetbridge data cab be automatically exported periodically for external backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto export` → `Auto export enabled` → `Yes`.
+Gadgetbridge data can be automatically exported periodically for external
+backups, sync, processing etc. To set Autoexport, go to `Settings` → `Auto
+export` → `Auto export enabled` → `Yes`.
 
 Selected export directory and name of the exported file via `Export location`
 
 Set interval period (in hours) via `Export interval`.
 
-#### Trigger Auto Export manually
+#### Trigger AutoExport manually
 
-One can test the Auto Export via menu `Database management` → `AutoExport` → `Run AutoExport now`.
+One can test the AutoExport via menu `Database management` → `AutoExport` →
+`Run AutoExport now`.
 
 ### Extracting CSV Data from the SQLite Database
 
-This shows how to access the previously exported database on Debian GNU/Linux 9, the `sqlite3` and `android-tools-adb` packages are required.
+This shows how to access the previously exported database on Debian GNU/Linux
+9, the `sqlite3` and `android-tools-adb` packages are required.
 
 To list all tables in the database:
 
-```
+```sql
 $ adb shell
 OnePlus3:/ $ su
 OnePlus3:/ # cd /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files
@@ -109,7 +163,7 @@ NO1_F1_ACTIVITY_SAMPLE          android_metadata
 
 To export to CSV:
 
-```
+```sql
 sqlite> .headers on
 sqlite> .mode csv
 sqlite> .output out.csv
@@ -138,7 +192,9 @@ select avg(a) from (select strftime('%Y.%m.%d', datetime(timestamp, 'unixepoch')
 
 ### Merge data from old Gadgetbridge export
 
-You can merge data from previous export (for example another Xiaomi device) into new one by opening your current export and inserting all data from an older file:
+You can merge data from previous export (for example another Xiaomi device)
+into new one by opening your current export and inserting all data from an
+older file:
 
 Make fresh new export as per [Data export](#data-export) and open it in sqlite3:
 
@@ -152,7 +208,9 @@ Insert old data into fresh backup:
 
 `insert into MI_BAND_ACTIVITY_SAMPLE SELECT * from old.MI_BAND_ACTIVITY_SAMPLE;`
 
-Close sqlite3, make sure to put this fresh Gadgetbridge file back into /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/ and perform [Data import](#data-import).
+Close sqlite3, make sure to put this fresh Gadgetbridge file back into
+/storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/
+and perform [Data import](#data-import).
 
 
 ### Draw charts for year/month/week/day in Python
@@ -205,11 +263,11 @@ plt.show()
 c.close()
 ```
 
-### Make data calculattions via SQL commands
+### Make data calculations via SQL commands
 
 #### Steps per day
 
-```
+```sql
 select date(TIMESTAMP, 'unixepoch') as "Date", sum(STEPS) as "Steps"
 from PEBBLE_HEALTH_ACTIVITY_SAMPLE
 group by date(TIMESTAMP, 'unixepoch')
@@ -217,7 +275,7 @@ group by date(TIMESTAMP, 'unixepoch')
 
 #### Sleep per day
 
-```
+```sql
 select
   round(sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600.0,1) as "Duration",
   sum(TIMESTAMP_TO-TIMESTAMP_FROM)/3600 as "Hours",
@@ -231,7 +289,7 @@ group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
 
 #### Sleep, deep sleep, nap and deep nap per day
 
-```
+```sql
 select
   round(sum(case when RAW_KIND = 1 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Sleep Duration",
   round(sum(case when RAW_KIND = 2 then TIMESTAMP_TO-TIMESTAMP_FROM else 0 end)/3600.0,1) as "Deep Sleep Duration",
@@ -242,6 +300,16 @@ select
 from PEBBLE_HEALTH_ACTIVITY_OVERLAY
 where RAW_KIND in (1, 2, 3, 4)
 group by date(TIMESTAMP_FROM, 'unixepoch', '+4 hours', 'start of day');
+```
+
+
+#### Sleep per hour
+
+```sql
+select 
+    count(timestamp), strftime('%Y-%m-%d %H:%M', datetime(max(timestamp),
+    'unixepoch', 'localtime')) from MI_BAND_ACTIVITY_SAMPLE where RAW_KIND=112
+    group by strftime('%Y%m%d%H',datetime(timestamp, 'unixepoch'));
 ```
 
 
@@ -457,7 +525,9 @@ conn.close()
 
 ### Integrate with self-hostable fitness tracking service
 
-See the discussion here https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/49 for list of interesting fitness tracking services.
+See the discussion here
+https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/49 for list of
+interesting fitness tracking services.
 
 
 ### Similar projects
