@@ -26,7 +26,7 @@ used for further analysis or visualization.
 
 ### Export/Import folder
 
-When exporting/importing data from/to Gadgetbridge, a dedicated folder is used.
+When exporting/importing data from/to Gadgetbridge, a dedicated folder called `files` is used.
 
 The exact location of this folder might depend on the phone and Android version
 and therefore the Export/Import location is listed in the Data Management
