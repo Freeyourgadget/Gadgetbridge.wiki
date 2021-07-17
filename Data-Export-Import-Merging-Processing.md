@@ -3,7 +3,7 @@
 * [Data Backup](#backup-your-data)
 * [Data export](#data-export)
 * [Data import](#data-import)
-* [Export/Import folder](#exportimport-folder)
+* [Export/Import folder](#export-import-folder)
 * [Accessing the Export/Import folder](#accessing-the-exportimport-folder)
 * [Database AutoExport](#database-autoexport)
 * Data processing
