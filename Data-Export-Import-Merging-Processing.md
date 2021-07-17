@@ -43,7 +43,7 @@ directory. `/storage/sdcard0/` is still in local storage.
 
 ### Accessing the Export/Import folder
 
-The [Export/Import folder](#exportimport-folder) can be normally accessed via
+The [Export/Import folder](#export-import-folder) can be normally accessed via
 some file manager. Under Android 11 and newer versions, the Export/Import
 folder can only be accessed via file manager that is using the new [Scoped
 Storage](https://source.android.com/devices/storage/scoped) system of Android.
@@ -90,7 +90,7 @@ So the backup/restore procedure is:
 
 - [export data](#data-export) (Gadgetbridge → menu → Data management, Export
   DB)
-- backup this data from the [export/import folder](#exportimport-folder), for
+- backup this data from the [export/import folder](#export-import-folder), for
   example `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
   into some other location
 - perform your dangerous action..., for example uninstall and install again...
