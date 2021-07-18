@@ -44,10 +44,10 @@ All these setting only need to be done once.
 
 #### Connect your watch/band to OpenTracks.
 
-<img src=images/integrating_sports/07menu.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/08settings.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/08bluetooth_annotated.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/09.jpg width=500 alt="settings screenshot">
+<img src=images/integrating_sports/07menu.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/08settings.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/08bluetooth_annotated.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/09.jpg width=220 alt="settings screenshot">
 
 #### Set autoexport.
 
@@ -55,8 +55,8 @@ Set OpenTracks to automatically export recordings. This only need to be done onc
 
 _At them moment, on Android 11 and newer, OpenTracks cannot export directly into Gadgetbridge [files folder](Data-Export-Import-Merging-Processing#user-content-export-import-folder) due to the Scoped Storage permissions, but you can always manually copy the file there, see for example [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Data-Export-Import-Merging-Processing#accessing-the-export-import-folder) or you can send it via the Gadgetbridge's GPX Receiver, see below._
 
-<img src=images/integrating_sports/08settings.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/11annotated.jpg width=500 alt="settings screenshot">
+<img src=images/integrating_sports/08settings.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/11annotated.jpg width=220 alt="settings screenshot">
 
 ### Recording activity
 
@@ -64,13 +64,13 @@ _At them moment, on Android 11 and newer, OpenTracks cannot export directly into
 
 ##### start recording an Activity on the band/watch
 
-<img src=images/integrating_sports/treadmill.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/recording.jpg width=500 alt="settings screenshot">
+<img src=images/integrating_sports/treadmill.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/recording.jpg width=220 alt="settings screenshot">
 
 ##### start recording in the OpenTracks
 
-<img src=images/integrating_sports/07start.jpg width=500 alt="settings screenshot">
-<img src=images/integrating_sports/10hr.jpg width=500 alt="settings screenshot">
+<img src=images/integrating_sports/07start.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/10hr.jpg width=220 alt="settings screenshot">
 
 #### Stop recording
 
