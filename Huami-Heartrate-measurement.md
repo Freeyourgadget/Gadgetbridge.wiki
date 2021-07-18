@@ -59,6 +59,7 @@ Some example known apps to work with these data:
   ([on Play
   Store](https://play.google.com/store/apps/details?id=no.nordicsemi.android.nrftoolbox&hl=en&gl=US))
 
+**See full manual of [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps) on how to set this up.**
 
 ### Here is how you can see your HR in BLE Explorer
 
