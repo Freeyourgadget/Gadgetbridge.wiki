@@ -25,7 +25,7 @@ Here are examples of two nice apps that do sports tracking:
 - [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
 - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) 
 
-**See [full manual]() on how to set this up.**
+**See [full manual](#Integrating-with-Sports-Tracking-apps) on how to set this up.**
 
 ### Heart rate
 

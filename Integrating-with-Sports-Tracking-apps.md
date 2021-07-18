@@ -4,8 +4,8 @@ Contents:
 
 - Recording with [OpenTracks](#opentracks)
 - Recording [FitoTrack](#fitotrack)
-- Additional niceties - notifications
-- [[View details of the recorded GPX track]]
+- [View details of the recorded GPX track](#view-details-of-the-recorded-gpx-track)
+- [Notifications](#notifications)
 
 
 
@@ -206,3 +206,24 @@ Another Activity Tracker or others.
 <img src=images/integrating_sports/21.jpg height=200 alt="OpenTracks">
 <img src=images/integrating_sports/22.jpg height=200 alt="OpenTracks">
 
+
+### Notifications
+
+#### Audio Announcements
+
+Both FitoTrack and OpenTracks allow you to enable audio notifications of the
+current progress into your headphones. 
+
+#### Ongoing Notifications
+
+OpenTracks and  FitoTrack also provide an "ongoing notification" in the Android
+notifications bar. We have enabled ongoing notifications specifically for these
+two apps and this allows you to observe notifications of an ongoing activity
+tracked by these apps right on your wrist. 
+
+Normally, we block ongoing notifications because these could be emitted many
+times per second and thus cause fast battery drain and also other possible
+issues. It is therefore recommended to set the `Settings` → `Minimum time
+between notifications` to a few seconds.  You can of course always block
+notifications of these apps completely via the regular `Notification
+blacklist`. Both of these settings are in Gadgetbridge Settings.
