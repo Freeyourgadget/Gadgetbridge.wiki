@@ -4,7 +4,7 @@
 * [Data export](#data-export)
 * [Data import](#data-import)
 * [Export/Import folder](#export-import-folder)
-* [Accessing the Export/Import folder](#accessing-the-exportimport-folder)
+* [Accessing the Export/Import folder](#accessing-the-export-import-folder)
 * [Database AutoExport](#database-autoexport)
 * Data processing
     * [SQL snippets](#sql-snippets)
