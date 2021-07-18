@@ -44,10 +44,10 @@ All these setting only need to be done once.
 
 #### Connect your watch/band to OpenTracks.
 
-<img src=images/integrating_sports/07menu.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/08settings.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/08bluetooth_annotated.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/09.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/07menu.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/08settings.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/08bluetooth_annotated.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/09.jpg width=180 alt="settings screenshot">
 
 #### Set autoexport.
 
@@ -119,10 +119,10 @@ All these setting only need to be done once.
 
 This is done only once, but tracking recording must be running.
 
-<img src=images/integrating_sports/03b_running.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/25menu.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/23connect.jpg width=200 alt="settings screenshot">
-<img src=images/integrating_sports/24.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/03b_running.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/25menu.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/23connect.jpg width=180 alt="settings screenshot">
+<img src=images/integrating_sports/24.jpg width=180 alt="settings screenshot">
 
 Stop the recording.
 
