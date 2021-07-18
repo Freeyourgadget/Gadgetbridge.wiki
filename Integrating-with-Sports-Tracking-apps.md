@@ -44,10 +44,10 @@ All these setting only need to be done once.
 
 #### Connect your watch/band to OpenTracks.
 
-<img src=images/integrating_sports/07menu.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/08settings.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/08bluetooth_annotated.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/09.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/07menu.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/08settings.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/08bluetooth_annotated.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/09.jpg width=200 alt="settings screenshot">
 
 #### Set autoexport.
 
@@ -84,6 +84,7 @@ When you are finished, stop recording on the watch and in OpenTracks.
 ### Link recorded GPX with the Gadgetbridge Sports Activity
 
 In Gadgetbridge, open recorded Sports Activity
+
 <img src=images/integrating_sports/01workouts.jpg width=220 alt="settings screenshot">
 
 Edit GPX track
@@ -118,10 +119,10 @@ All these setting only need to be done once.
 
 This is done only once, but tracking recording must be running.
 
-<img src=images/integrating_sports/03b_running.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/25menu.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/23connect.jpg width=220 alt="settings screenshot">
-<img src=images/integrating_sports/24.jpg width=220 alt="settings screenshot">
+<img src=images/integrating_sports/03b_running.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/25menu.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/23connect.jpg width=200 alt="settings screenshot">
+<img src=images/integrating_sports/24.jpg width=200 alt="settings screenshot">
 
 Stop the recording.
 
@@ -168,6 +169,7 @@ Existing files overwriting is also indicated:
 ### Link recorded GPX with the Gadgetbridge Sports Activity
 
 In Gadgetbridge, open recorded Sports Activity
+
 <img src=images/integrating_sports/01workouts.jpg width=220 alt="settings screenshot">
 
 Edit GPX track
@@ -183,6 +185,7 @@ Confirm
 <img src=images/integrating_sports/16ok.jpg width=220 alt="settings screenshot">
 
 GPS track is now added
+
 <img src=images/integrating_sports/17.jpg width=220 alt="settings screenshot">
 
 ### View details of the recorded GPX track
@@ -201,6 +204,7 @@ Another Activity Tracker or others.
 <img src=images/integrating_sports/27showgps.jpg width=220 alt="settings screenshot">
 <img src=images/integrating_sports/18.jpg width=220 alt="settings screenshot">
 <img src=images/integrating_sports/19.jpg width=220 alt="AAT">
+
 <img src=images/integrating_sports/20.jpg width=220 alt="OsmAnd~">
 <img src=images/integrating_sports/21.jpg width=220 alt="OpenTracks">
 <img src=images/integrating_sports/22.jpg width=220 alt="OpenTracks">
