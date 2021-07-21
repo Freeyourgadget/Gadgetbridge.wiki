@@ -32,6 +32,11 @@ While the above explanations are correct, getting the bt_snoop easily is a criti
 - enable root adb with `adb root` on the computer
 - get the log with `adb pull /data/misc/bluetooth/logs/btsnoop_hci.log btsnoop.log`
 
+To reset the log, simple erase it on the phone
+
+- `adb shell rm /data/misc/bluetooth/logs/btsnoop_hci.log`
+- disable/enable bluetooth and then pull a new log
+
 
 
 
