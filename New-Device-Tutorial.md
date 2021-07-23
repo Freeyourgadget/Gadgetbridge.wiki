@@ -125,7 +125,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
         }
     ```
 
-So, that was the first part. With these changes, Gadgetbridge should be able to find and display your device in the Discovery view. If that is not the case, add breakpoints in your device coordinator's `getSupportedType()` method to find out why. Also check the `ScanFilter`s, if any. Only once your device is found and displayed during discovery, does it make sense to continue with the next steps. To make the device being displayed by Gadgetbridge, Initialization must be done, as per below.
+So, that was the first part. With these changes, Gadgetbridge should be able to find and display your device in the Discovery view. If that is not the case, add breakpoints in your device coordinator's `getSupportedType()` method to find out why. Also check the `ScanFilter`s, if any. Only once your device is found and displayed during discovery, does it make sense to continue with the next steps. To make the device being displayed by Gadgetbridge, [Initialization](#part-3-initialization) must be done, as per below.
 
 ## Part 2: Communication
 The next part deals with the communication between Gadgetbridge and your device. This part is very specific to the device and the communication protocol being used.
