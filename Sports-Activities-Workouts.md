@@ -1,35 +1,68 @@
-Gadgetbridge allows export of Sports Activities (workouts) recorded with the Amazfit Bip (and maybe few other bands - MB3 has also been tested and works). Many workout types are supported and for outside activities (like Walking, Running, Cycling, ...) that contain GPS data ([if the band/watch supports that](#gps-data)), a GPX file can be exported to your phone or shared with another Android application. The GPX file also contains Heart Rate data, if it was recorded.
+Gadgetbridge allows export of Sports Activities (workouts) recorded with the
+Amazfit Bip (and maybe few other bands - MB3 has also been tested and works).
+Many workout types are supported and for outside activities (like Walking,
+Running, Cycling, ...) that contain GPS data ([if the band/watch supports
+that](#gps-data)), a GPX file can be exported to your phone or shared with
+another Android application. The GPX file also contains Heart Rate data, if it
+was recorded.
 
-**If you have activities synced before August 2020 showing only date information + GPX and if these activities are still on the device, you can re-fetch them to get more information, thanks to new parsing implemented in August 2020. See details [here](#sports-activity-data-synchronization).**
+**If you have activities synced before August 2020 showing only date
+information + GPX and if these activities are still on the device, you can
+re-fetch them to get more information, thanks to new parsing implemented in
+August 2020. See details [here](#sports-activity-data-synchronization).**
 
 ## GPS data
 
-Gadgetbridge does not provide GPS data for activity tracking. If you think it does provide GPS because Location permission is required, it is not correct. Location permission is required for Bluetooth scanning, because on Android this is considered as a possible way to reveal information about the user's location, please see the explanation [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
+Gadgetbridge does not provide GPS data for activity tracking. If you think it
+does provide GPS because Location permission is required, it is not correct.
+Location permission is required for Bluetooth scanning, because on Android this
+is considered as a possible way to reveal information about the user's
+location, please see the explanation
+[here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
 
-So if the band/watch does not have it's own GPS, the recorded Activity will not have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS recorded with their "Workout" or "Sports" recorded activities, but you can use external sports tracking app and some [dedicated features](GPS-recording-of-sports-activities) of Gadgerbridge.
+So if the band/watch does not have it's own GPS, the recorded Activity will not
+have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
+recorded with their "Workout" or "Sports" recorded activities, but you can use
+external sports tracking app and some [dedicated
+features](GPS-recording-of-sports-activities) of Gadgerbridge.
 
 
-Some watches that [do have GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for example the [[Amazfit Bip]] and they do contain GPS track in the recorded Sports activities.
+Some watches that [do have
+GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for
+example the [[Amazfit Bip]] and they do contain GPS track in the recorded
+Sports activities.
 
 ## Sports Activities
 
-Use the running man icon <img src="images/workouts/icon_running.png" alt="running man icon" width="20"> in the device card to open the Sports Activities page:
+Use the running man icon <img src="images/workouts/icon_running.png"
+alt="running man icon" width="20"> in the device card to open the Sports
+Activities page:
 
 <img src="images/workouts/device_menu.jpg" alt="device menu" width="200">
 
-## Sports Activities page
-Here you can synchronize activities from the device, view them and also delete.
+## Sports Activities page Here you can synchronize activities from the device,
+view them and also delete.
 
 <img src="images/workouts/syncing.jpg" alt="activities list" width="200">
 
 
 ## Sports Activity data synchronization 
 
-Syncing is always manual and it is not part of the automatic syncing. This allows you to sync tour activities when you need (rather then when the app decides), because it can take quite some time due to their size and the band is not really usable during the sync.
+Syncing is always manual and it is not part of the automatic syncing. This
+allows you to sync tour activities when you need (rather then when the app
+decides), because it can take quite some time due to their size and the band is
+not really usable during the sync.
 
-Press the sync floating action button <img src="images/workouts/fab.png" alt="sync button" width="20"> or swipe down. Please note that only one workout will be fetched at a time, **you have to sync again to get the next activity and so on**.
+Press the sync floating action button <img src="images/workouts/fab.png"
+alt="sync button" width="20"> or swipe down. Please note that only one workout
+will be fetched at a time, **you have to sync again to get the next activity
+and so on**.
 
-Gadgetbridge remembers the time of last synced item so if the workout data is still in the band/watch (some devices erase it after transfer), you can re-fetch the data anytime later by using the three dots menu ⋮ → `Reset fetch time`, setting the time back (to date before this activity happened) and re-syncing.
+Gadgetbridge remembers the time of last synced item so if the workout data is
+still in the band/watch (some devices erase it after transfer), you can
+re-fetch the data anytime later by using the three dots menu ⋮ → `Reset fetch
+time`, setting the time back (to date before this activity happened) and
+re-syncing.
 
 <img src="images/workouts/menu_reset.jpg" alt="menu reset" width="200">
 
@@ -37,37 +70,50 @@ Gadgetbridge remembers the time of last synced item so if the workout data is st
 
 ## Selecting, management and viewing
 
-Tapping on an Activity opens up a detail, long tap allows multiselection and further Delete or Share the GPX file, if the activity contains it. You can also share the GPX later from the Sports Activity Detail page.
+Tapping on an Activity opens up a detail, long tap allows multiselection and
+further Delete or Share the GPX file, if the activity contains it. You can also
+share the GPX later from the Sports Activity Detail page.
 
 <img src="images/workouts/selecting.jpg" alt="selecting" width="200">
 
 ## Filtering
 
-You can use the Filter icon <img src="images/workouts/ic_filter.png" alt="icon filter" width="20"> to only show listing of activities you like to see.
+You can use the Filter icon <img src="images/workouts/ic_filter.png" alt="icon
+filter" width="20"> to only show listing of activities you like to see.
 
 <img src="images/workouts/filter.jpg" alt="filter window" width="200">
 
 ## Summary statistics
 
-You can see statistics calculation for the listed activities as a first item of the list. You can also use the Filter icon <img src="images/workouts/filter.png" alt="icon filter" width="20"> and get statistics for the filtered activities only.
+You can see statistics calculation for the listed activities as a first item of
+the list. You can also use the Filter icon <img
+src="images/workouts/filter.png" alt="icon filter" width="20"> and get
+statistics for the filtered activities only.
 
 <img src="images/workouts/statistics.jpg" alt="statistics drawer" width="200">
 
 ## Sports Activity Detail
 
-This shows details about the activity. If GPX is part of the activity, it can be shared. There is a hidden function here: if you long tap on the activity icon, the values will switch from recalculated (for example min/km) to raw, as provided by the band (for example sec/m). This is useful for troubleshooting.
+This shows details about the activity. If GPX is part of the activity, it can
+be shared. There is a hidden function here: if you long tap on the activity
+icon, the values will switch from recalculated (for example min/km) to raw, as
+provided by the band (for example sec/m). This is useful for troubleshooting.
 
-<img src="images/workouts/activity_detail.png" alt="activity detail" width="200">
-<img src="images/workouts/open_with.jpg" alt="open with" width="200">
+<img src="images/workouts/activity_detail.png" alt="activity detail"
+width="200"> <img src="images/workouts/open_with.jpg" alt="open with"
+width="200">
 
-You can edit Name of the activity by tapping the pencil icon <img src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
+You can edit Name of the activity by tapping the pencil icon <img
+src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
 
 <img src="images/workouts/label.jpg" alt="edit name" width="200">
 
 ## GPX files
 
-GPX files can be found in `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files. The prefix is "gadgetbridge-track-" followed by the date/time.
+GPX files can be found in
+`android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files.
+The prefix is "gadgetbridge-track-" followed by the date/time.
 
 ## View GPX data
 
@@ -75,16 +121,24 @@ You can view the GPX file with for example these FLOSS applications:
 
 - on mobile:
     - [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
-    - [OSM Dashboard for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
-    - [OSM Dashboard Offline for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
-    - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) (not via sharing icon, but by using import function in FitoTrack)
-    - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
+    - [OSM Dashboard for
+      OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
+    - [OSM Dashboard Offline for
+      OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
+    - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) (not via
+      sharing icon, but by using import function in FitoTrack)
+    - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/)
+      (seems like more precise representation of time and distance, calculates
+      calories)
     - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
     - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
 
 - on desktop:
-   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
+   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in
+     the file)
 
 
-## Not supported features
-Please be aware that not every detail of the workout is currently being stored in Gadgetbridge. Also, interpreting the data is a challenge, if you spot an issue, try to figure out what the correct representation might be and please report.
+## Not supported features Please be aware that not every detail of the workout
+is currently being stored in Gadgetbridge. Also, interpreting the data is a
+challenge, if you spot an issue, try to figure out what the correct
+representation might be and please report.
