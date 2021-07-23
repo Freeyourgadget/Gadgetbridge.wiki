@@ -234,7 +234,6 @@ And define the `handleDeviceInfo` method, which will take care to process the re
 ```java
     private void handleDeviceInfo(nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.deviceinfo.DeviceInfo info) {
         LOG.debug("Device info: " + info);
-        versionCmd.hwVersion = "M6";
         versionCmd.fwVersion = info.getFirmwareRevision();
         
         handleGBDeviceEvent(versionCmd);
