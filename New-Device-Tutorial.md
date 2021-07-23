@@ -153,7 +153,7 @@ See the subclasses of `nodomain.freeyourgadget.gadgetbridge.service.btle.profile
 
 After pairing, your device will have to be marked as "initialized" to be displayed by Gadgetbridge. `SuperBand4000DeviceSupport` is responsible for this implementation.
 
-```
+```java
 @Override
 protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
     // mark the device as initializing
@@ -317,7 +317,7 @@ Most Fitness devices provide per-minute data which contain things like intensity
 
 Gadgetbridge uses greenDAO. That means we do not use sql directly, but generated classes which are defined here:
 
-```
+```java
 ./GBDaoGenerator/src/nodomain/freeyourgadget/gadgetbridge/daogen/GBDaoGenerator.java
 ```
 
@@ -339,7 +339,7 @@ Also the intensity has often different ranges, 0-255 or 0-15 for example. We wan
 
 The method that defines the database table would look like:
 
-```
+```java
 private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user, Entity device) {
         Entity activitySample = addEntity(schema, "SuperBand4000ActivitySample");
         addCommonActivitySampleProperties("AbstractActivitySample", activitySample, user, device);
@@ -353,13 +353,13 @@ private static Entity addSuperBand4000ActivitySample(Schema schema, Entity user,
 
 add that that in
 
-```
+```java
 public static void main()
 ```
 
 Do not forget to bump the schema version, if it was at 24, bump it to 25
 
-```
+```java
 Schema schema = new Schema(24, MAIN_PACKAGE + ".entities");
 ```
 
@@ -371,20 +371,20 @@ There might be cases when devices do not give you an "intensity", but you have s
 
 1) In GBDaoGenerator change
 
-```
+```java
 addCommonActivitySampleProperties("AbstractActivitySample", activitySample, user, device);
 ```
 
 to
 
-```
+```java
 addCommonActivitySampleProperties("AbstractSuperBand4000ActivitySample", activitySample, user, device);
 ```
 
 2) Actually create the AbstractSuperBand4000ActivitySample class in the nodomain.freeyourgadget.gadgetbridge.entities package
 
 
-```
+```java
 package nodomain.freeyourgadget.gadgetbridge.entities;
 
 public abstract class AbstractSuperBand4000ActivitySample extends AbstractActivitySample {
@@ -416,7 +416,7 @@ In our example the SuperBand4000 has different sleep types we do not handle yet,
 
 In normalizeIntensity() you we assume the band stores intensity in a range from 0-255, we normalize that to 0.0f-1.0f so that the charts work properly.
 
-```
+```java
 package nodomain.freeyourgadget.gadgetbridge.devices.superband4000;
 
 import androidx.annotation.NonNull;
@@ -504,7 +504,7 @@ public class SuperBand4000SampleProvider extends AbstractSampleProvider<SuperBan
 
 Now you have to register that sample provider in your SuperBand4000Coordinator
 
-```
+```java
 @Override
 public SampleProvider<? extends ActivitySample> getSampleProvider(GBDevice device, DaoSession session) {
     return new SuperBand4000SampleProvider(device, session);
@@ -517,7 +517,7 @@ Now the Gadgetbridge charts activity is able to access your data, let's see how 
 
 Imagine your device sends you aggregated per-minute data in batches of 16 samples with a simple header containing the number of samples and an initial timestamp. The code would look something like that:
 
-```
+```java
 
 private void processSamples(byte[] data) {
     ByteBuffer buf = ByteBuffer.wrap(data);
@@ -545,13 +545,13 @@ private void processSamples(byte[] data) {
     }
 ```
 
-Thats it!
+That's it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
 
 ## Part 5: Per-Device settings
 
-Historcally Gadgetbridge had device type specific settings, which were
+Historically Gadgetbridge had device type specific settings, which were
 submenus in the global Settings activity. While there are still some
 submenus like "Pebble" or "Mi Band/Amazfit" those are considered deprecated
 and new devices should implement settings by relying on the "per-device"
@@ -586,7 +586,7 @@ You can find those that are already present here in
 
 To specify which ones are supported for you device add a list in your SuperBand4000Coordinator
 
-```
+```java
     @Override
     public int[] getSupportedDeviceSpecificSettings(GBDevice device) {
         return new int[]{
@@ -612,7 +612,7 @@ devicesettings_superband4000.xml file where you collect those setting.
 
 To access a SharedPreferences object which is specific to the device in use there is a helper function in `GBApplicaction` called `getDeviceSpecificSharedPrefs()`. 
 
-```
+```java
 SharedPreferences prefs = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress());
 ````
 No you can access the settings by the same key that was defined in the corresponding devicesettings_*xml file.
@@ -623,7 +623,7 @@ Most alredy defined preferences have a handler that will cause `onSendConfigurat
 
 For the example of the date format it can look like this:
 
-```
+```java
 public void onSendConfiguration(String config) {
     TransactionBuilder builder;
     switch (config) {
@@ -637,7 +637,7 @@ public void onSendConfiguration(String config) {
 
 If you created a new xml file with a new setting you can add a new change handler for the key you specified in the devicesetting_*xml file by adding one line to `DeviceSpecificSettingsFragment.java`
 
-```
+```java
     addPreferenceHandlerFor(PREF_MYNEWPREF);
 ```
 
