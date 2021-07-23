@@ -168,10 +168,153 @@ protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
 ```
 
 
+## Part 4. Device Info and Battery via standard GATT services
+
+Durring the initialization and connection, service discovery is performed and list of services can be seen in the logs:
+
+`discovered unsupported service: Unknown Service: 00010203-0405-0607-0809-0a0b0c0d1912`
+
+Many GATT services are already defined in the GattService (`GattService.UUID_SERVICE_GENERIC_ACCESS`) or in other places so search for the UUID in the codebase, most likely it is already defined. 
+
+To register services to be able to process them, use the `addSupportedService()` in the `SuperBand4000DeviceSupport` constructor.
+
+### Device info
+
+If the device supports `GattService.UUID_SERVICE_DEVICE_INFORMATION`, you can try to receive Device Information through the DeviceInfoProfile provided by Gadgetbridge:
+
+Define class variable `deviceInfoProfile` in the `SuperBand4000DeviceSupport` class:
+
+
+```java
+
+public class SuperBand4000DeviceSupport extends AbstractBTLEDeviceSupport {
+    private final DeviceInfoProfile<SuperBand4000DeviceSupport> deviceInfoProfile;
+
+```
+
+Add the supported service, Gadgetbridge's DeviceInfoProfile initialization and an Intent listener to the constructor:
+
+
+```java
+
+    public SuperBand4000DeviceSupport() {
+        super(LOG);
+
+        addSupportedService(GattService.UUID_SERVICE_DEVICE_INFORMATION);
+        
+        IntentListener mListener = new IntentListener() {
+        @Override
+        public void notify(Intent intent) {
+            String action = intent.getAction();
+            if (DeviceInfoProfile.ACTION_DEVICE_INFO.equals(action)) {
+                handleDeviceInfo((nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.deviceinfo.DeviceInfo) intent.getParcelableExtra(DeviceInfoProfile.EXTRA_DEVICE_INFO));
+            }
+        }
+    };
+        
+        deviceInfoProfile = new DeviceInfoProfile<>(this);
+        deviceInfoProfile.addListener(mListener);
+        addSupportedProfile(deviceInfoProfile);
+```
+
+During initialization, request the device info:
+
+
+```java
+
+    @Override
+    protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
+        builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZING, getContext()));
+        deviceInfoProfile.requestDeviceInfo(builder);
+
+```
+
+And define the `handleDeviceInfo` method, which will take care to process the received data:
+
+```java
+    private void handleDeviceInfo(nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.deviceinfo.DeviceInfo info) {
+        LOG.debug("Device info: " + info);
+        versionCmd.hwVersion = "M6";
+        versionCmd.fwVersion = info.getFirmwareRevision();
+        
+        handleGBDeviceEvent(versionCmd);
+    }
+```
+
+### Battery info with a notification listener
+
+If the device supports `GattService.UUID_SERVICE_BATTERY_SERVICE`, you can try to receive Device Information through the BatteryInfoProfile provided by Gadgetbridge:
+
+
+Define class variable `batteryInfoProfile` in the `SuperBand4000DeviceSupport` class:
+
+
+```java
+
+public class SuperBand4000DeviceSupport extends AbstractBTLEDeviceSupport {
+   private final BatteryInfoProfile<SuperBand4000DeviceSupport> batteryInfoProfile;
+
+```
+
+Add the supported service, Gadgetbridge's DeviceInfoProfile initialization and an Intent listener to the constructor:
+
+
+```java
+
+    public SuperBand4000DeviceSupport() {
+        super(LOG);
+
+        addSupportedService(GattService.UUID_SERVICE_BATTERY_SERVICE);
+        
+        IntentListener mListener = new IntentListener() {
+        @Override
+        public void notify(Intent intent) {
+            String action = intent.getAction();
+            if (BatteryInfoProfile.ACTION_BATTERY_INFO.equals(action)) {
+                    handleBatteryInfo((nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.battery.BatteryInfo) intent.getParcelableExtra(BatteryInfoProfile.EXTRA_BATTERY_INFO));
+            }
+        }
+    };
+        
+        batteryInfoProfile = new BatteryInfoProfile<>(this);
+        batteryInfoProfile.addListener(mListener);
+        addSupportedProfile(batteryInfoProfile);
+```
+
+During initialization, request the device info and also enable notification, so battery is updated when the device announces it:
+
+
+```java
+
+    @Override
+    protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
+        builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZING, getContext()));
+        batteryInfoProfile.requestBatteryInfo(builder);
+        batteryInfoProfile.enableNotify(builder, true);
+
+
+```
+
+And define the `handleBatteryInfo` method, which will take care to process the received data:
+
+```java
+    private void handleBatteryInfo(nodomain.freeyourgadget.gadgetbridge.service.btle.profiles.battery.BatteryInfo info) {
+        LOG.debug("Battery info: " + info);
+        batteryCmd.level = (short) info.getPercentCharged();
+        handleGBDeviceEvent(batteryCmd);
+    }
+```
+
+After this, you have firmware information and battery information in Gadgetbridge.
+
+
+
 ## Part 4: Activity Databases
+
 Most Fitness devices provide per-minute data which contain things like intensity of movement, activity type (sleep, deep sleep, awake, ...) and heartrate. We store this data in database tables.
 
 ### Defining a Database
+
 Gadgetbridge uses greenDAO. That means we do not use sql directly, but generated classes which are defined here:
 
 ```
