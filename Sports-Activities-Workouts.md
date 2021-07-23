@@ -24,7 +24,7 @@ So if the band/watch does not have it's own GPS, the recorded Activity will not
 have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
 recorded with their "Workout" or "Sports" recorded activities, but you can use
 external sports tracking app and some [dedicated
-features](GPS-recording-of-sports-activities) of Gadgerbridge.
+features](GPS-recording-of-sports-activities) of Gadgetbridge and the link the GPX to your Sports Activity, see details below.
 
 
 Some watches that [do have
@@ -111,9 +111,70 @@ src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
 ## GPX files
 
-GPX files can be found in
+GPX files can be found in in the `files` [folder](Data-Export-Import-Merging-Processing#export-import-folder)
 `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files.
 The prefix is "gadgetbridge-track-" followed by the date/time.
+
+If you like to make a GPS record of your activity, you can also use another sports
+tracking app and utilize some dedicated Gadgetbridge features that make
+integration nicer. This allows to utilize the Activity tracking on the watch
+with some addition details and processing, like number of steps or strokes and
+so on.
+
+This now offers a new possibility to link a GPX file to a sports activity that
+did not even allow to have a GPS recording in the first place - like outdoor
+rowing while using the rowing machine recording or pool swimming (if you have
+a waterproof phone).
+
+Some activities that you can record without GPS (and make some sense to have
+GPS linked) include Workout, Outdoor running, Outdoor walking, Treadmill,
+Freestyle, Indoor cycling, Rowing machine, Pool swimming. These of course must
+exist in the band/watch, which depends on the watch version.
+
+To link a GPX to an activity, you must either manually copy the GPX file to the `files` folder or you can use the Share icon in the sports tracking app and use the Gadgetbridge GPX Receiver, which will copy the file to the `files` folder.
+
+Sharing a file:
+
+<img src=images/integrating_sports/06receiver.jpg width=220 alt="settings screenshot">
+
+This will open Gadgetbridge GPX Receiver, confirm OK.
+
+<img src=images/integrating_sports/14ok.jpg width=220 alt="settings screenshot">
+
+Existing files overwriting is also indicated:
+
+<img src=images/integrating_sports/15overwrite.jpg width=220 alt="settings screenshot">
+
+
+### Link recorded GPX with the Gadgetbridge Sports Activity
+
+In Gadgetbridge, open recorded Sports Activity
+
+<img src=images/integrating_sports/01workouts.jpg width=220 alt="settings screenshot">
+
+Edit GPX track
+
+<img src=images/integrating_sports/13editgps.jpg width=220 alt="settings screenshot">
+
+Select the track
+
+<img src=images/integrating_sports/13_select.jpg width=220 alt="settings screenshot">
+
+Confirm
+
+<img src=images/integrating_sports/16ok.jpg width=220 alt="settings screenshot">
+
+GPS track is now added
+
+<img src=images/integrating_sports/17.jpg width=220 alt="settings screenshot">
+
+See a [dedicated
+post](https://blog.freeyourgadget.org/add_gps_track_to_any_sports_activity.html)
+on our blog and see also a full manual of [Integrating Sports Tracking apps
+with Gadgetbridge Sports
+Activities/Workouts](Integrating-with-Sports-Tracking-apps) on how to set this
+up.
+
 
 ## View GPX data
 

@@ -7,8 +7,6 @@ Contents:
 - [View details of the recorded GPX track](#view-details-of-the-recorded-gpx-track)
 - [Notifications](#notifications)
 
-
-
 If you like to make a GPS record of your activity, you can use another sports
 tracking app and utilize some dedicated Gadgetbridge features that make
 integration nicer. This allows to utilize the Activity tracking on the watch
@@ -200,6 +198,7 @@ Another Activity Tracker or others.
 - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) (not via sharing icon, but by using import function in FitoTrack)
 - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/) (seems like more precise representation of time and distance, calculates calories)
 - [osmAnd+](https://f-droid.org/packages/net.osmand.plus/) 
+- [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
 
 <img src=images/integrating_sports/27showgps.jpg width=220 alt="settings screenshot">
 <img src=images/integrating_sports/18.jpg width=220 alt="settings screenshot">
