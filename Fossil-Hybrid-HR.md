@@ -20,8 +20,8 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | Physical buttons        | Yes       | |
 | Music info and control  | Yes       | |
 | Alarms                  | Yes       | |
-| Watchface configuration | [WIP](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2324)       | Currently only working with firmware DN1.0.2.19r and lower |
-| Tasker actions          | Yes       | See below for configuration examples |
+| Watchface configuration | Yes       | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
+| Tasker/Inten actions    | Yes       | See below for configuration examples |
 
 ### Known firmware versions
 
@@ -35,15 +35,16 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | DN1.0.2.18r.v9     | |                                  | works, but see notes
 | DN1.0.2.19r.v5     | |                                  | works, but see notes
 | DN1.0.2.19r.v7     | 4.5.0 |                                  | works, but see notes
-| DN1.0.2.20r.v5     | 4.6.0 |                                  | watchface configuration not working |
-| DN1.0.2.21r.v1     | 4.6.0 |                                  | upgrading will invalidate your key, watchface configuration not working |
-| DN1.0.2.22r.v4     | 4.7.0 |                                  | watchface configuration not working |
+| DN1.0.2.20r.v5     | 4.6.0 |                                  | works, but see notes |
+| DN1.0.2.21r.v1     | 4.6.0 |                                  | upgrading will invalidate your auth key, works, but see notes |
+| DN1.0.2.22r.v4     | 4.7.0 |                                  | works, but see notes |
 
 Notes:
 
 * Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful, and downgrade from DN1.0.2.20r.v5 to DN1.0.2.19r.v7 to DN1.0.2.17r.v5 as well
 * When upgrading through Gadgetbridge features seem to break, this does not seem to be the case when upgrading through the official app
     *  From 1.0.2.18 menu items vanish (music control, stop watch, etc), setting button functions break, so most features are inaccessible, this is because watchapps are now seperate and are only installed through the official app. There is a way to flash them with Gadgetbridge but we cannot re-distribute them.
+* To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge
 
 ## Obtaining the neccessary secret key
 
@@ -116,7 +117,7 @@ Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comme
 
 You may set EXTRA_FINISHED to false if the watch is to wait for more content from the phone, and then send another intent with more content.
 
-### Custom widgets
+### Custom widgets (firmware DN1.0.2.19r and lower)
 1. Configure a custom widget in Gadgetbridge
 2. Create a task in Tasker and add the action Send Intent with the following content:
    * Action: "nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT"
