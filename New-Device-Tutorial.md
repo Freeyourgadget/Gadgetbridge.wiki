@@ -170,13 +170,49 @@ protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
 
 ## Part 4. Device Info and Battery via standard GATT services
 
-Durring the initialization and connection, service discovery is performed and list of services can be seen in the logs:
+During the initialization and connection, service discovery is performed and list of services can be seen in the logs:
 
 `discovered unsupported service: Unknown Service: 00010203-0405-0607-0809-0a0b0c0d1912`
 
 Many GATT services are already defined in the GattService (`GattService.UUID_SERVICE_GENERIC_ACCESS`) or in other places so search for the UUID in the codebase, most likely it is already defined. 
 
-To register services to be able to process them, use the `addSupportedService()` in the `SuperBand4000DeviceSupport` constructor.
+### Receiving data
+
+To use services to be able to process their data, you must register them with the `addSupportedService()` in the `SuperBand4000DeviceSupport` constructor and then subscribe via `builder.notify()` in the `initializeDevice` , the `onCharacteristicChanged()` will then be the place where to process the data, for example like this:
+
+```java
+    public SuperBand4000DeviceSupport() {
+        super(LOG);
+
+        addSupportedService(SuperBand4000Constants.UUID_SERVICE_NORDIC_UART);
+        addSupportedService(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_TX);
+        addSupportedService(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_RX);
+
+```
+
+```java
+@Override
+    protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
+        builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZING, getContext()));
+        setInitialized(builder);
+        builder.notify(getCharacteristic(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_RX), true);
+```
+
+You can then observe this data and start processing:
+
+```java
+    public boolean onCharacteristicChanged(BluetoothGatt gatt,
+                                           BluetoothGattCharacteristic characteristic) {
+        super.onCharacteristicChanged(gatt, characteristic);
+
+        UUID characteristicUUID = characteristic.getUuid();
+        byte[] value = characteristic.getValue();
+
+        LOG.info("Characteristic changed UUID: " + characteristicUUID);
+        LOG.info("Characteristic changed value: " + characteristic.getValue());
+        return false;
+    }
+```
 
 ### Device info
 
@@ -409,9 +445,9 @@ This example is a bit unfortunate, because calories should handled in a generic 
 
 For our band the sample provider would look like the following.
 
-Pay special attention to normalizeType() and normalizeIntensity().
+Pay special attention to `normalizeType()` and `normalizeIntensity()`.
 
-In our example the SuperBand4000 has different sleep types we do not handle yet, they will be mapped to someting close that we support. Still no data is lost.
+In our example the SuperBand4000 has different sleep types we do not handle yet, they will be mapped to something close that we support. Still no data is lost.
 
 In normalizeIntensity() you we assume the band stores intensity in a range from 0-255, we normalize that to 0.0f-1.0f so that the charts work properly.
 
