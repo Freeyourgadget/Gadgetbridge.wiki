@@ -85,7 +85,7 @@ The procedure is generally speaking (there should be detailed tutorials on using
 
 There is a patched original app which will reveal the keys, the code Gadgetbridge developers did not test it, this is not a recommendation, but it might work for you:
 
-https://www.reddit.com/r/FossilHybrids/comments/g5ba38/hybrid_hr_enhanced_android_app_v4301_with_dnd/
+https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
 ### Method 3: Using FossilHRAuthenticator
 
