@@ -168,15 +168,13 @@ protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
 ```
 
 
-## Part 4. Device Info and Battery via standard GATT services
+## Part 4. Receiving data
 
 During the initialization and connection, service discovery is performed and list of services can be seen in the logs:
 
 `discovered unsupported service: Unknown Service: 00010203-0405-0607-0809-0a0b0c0d1912`
 
 Many GATT services are already defined in the GattService (`GattService.UUID_SERVICE_GENERIC_ACCESS`) or in other places so search for the UUID in the codebase, most likely it is already defined. 
-
-### Receiving data
 
 To use services to be able to process their data, you must register them with the `addSupportedService()` in the `SuperBand4000DeviceSupport` constructor and then subscribe via `builder.notify()` in the `initializeDevice` , the `onCharacteristicChanged()` will then be the place where to process the data, for example like this:
 
@@ -214,7 +212,9 @@ You can then observe this data and start processing:
     }
 ```
 
-### Device info
+### Device Info and Battery via standard GATT services
+
+#### Device info
 
 If the device supports `GattService.UUID_SERVICE_DEVICE_INFORMATION`, you can try to receive Device Information through the DeviceInfoProfile provided by Gadgetbridge:
 
@@ -276,7 +276,7 @@ And define the `handleDeviceInfo` method, which will take care to process the re
     }
 ```
 
-### Battery info with a notification listener
+#### Battery info with a notification listener
 
 If the device supports `GattService.UUID_SERVICE_BATTERY_SERVICE`, you can try to receive Device Information through the BatteryInfoProfile provided by Gadgetbridge:
 
