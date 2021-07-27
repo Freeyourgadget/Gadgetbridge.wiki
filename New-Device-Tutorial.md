@@ -182,9 +182,7 @@ To use services to be able to process their data, you must register them with th
     public SuperBand4000DeviceSupport() {
         super(LOG);
 
-        addSupportedService(SuperBand4000Constants.UUID_SERVICE_NORDIC_UART);
-        addSupportedService(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_TX);
-        addSupportedService(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_RX);
+        addSupportedService(SuperBand4000Constants.SOME_UUID);
 
 ```
 
@@ -193,7 +191,7 @@ To use services to be able to process their data, you must register them with th
     protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
         builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZING, getContext()));
         setInitialized(builder);
-        builder.notify(getCharacteristic(SuperBand4000Constants.UUID_CHARACTERISTIC_NORDIC_UART_RX), true);
+        builder.notify(getCharacteristic(SuperBand4000Constants.SOME_UUID), true);
 ```
 
 You can then observe this data and start processing:
