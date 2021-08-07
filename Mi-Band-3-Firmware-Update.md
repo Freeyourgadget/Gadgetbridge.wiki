@@ -138,3 +138,7 @@ fw ver   | MiFit ver | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 1.6.0.10 | 3.5.5     | no | ? | 46 | b8ac10f8a76bc3d396cfd09e7f3cd69d | 36639114613677305ccc935234d09ea8
 1.7.0.4  | 3.5.8     | no | ? | 46 | 2501bb07b7aa2940cdfd7161c60fee54 | 36639114613677305ccc935234d09ea8
 1.7.0.16 | 4.0.0     | no | ? | 47 | d64f151aaa7baa4963fee4143f57c5e9 | e752a9c2c1a038a91994ed2830a108e1
+?        | 4.0.5     | no | ? | 49 | d31e9f0a58816223b347431abdc9b6fd | 36a25c1a103c89fb6312993c019f2b22
+?        | 4.0.10    | no | ? | 49 | e5346266fba6c8a11b711d07e188ef73 | 36a25c1a103c89fb6312993c019f2b22
+?        | 4.2.0     | no | ? | 49 | 8d4ca34a091f16cf0fa419805b89f34e | 36a25c1a103c89fb6312993c019f2b22
+?        | 5.3.0     | no | ? | 49 | c737b63d301551cb72b5a6db23a927b6 | 36a25c1a103c89fb6312993c019f2b22
