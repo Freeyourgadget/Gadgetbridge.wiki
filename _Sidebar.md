@@ -50,6 +50,8 @@
  - [[iTag]]
  - [[SMA]]
 
+<small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
+
 **Development**
  - [[How to Release]]
  - [[Developer Documentation]]
