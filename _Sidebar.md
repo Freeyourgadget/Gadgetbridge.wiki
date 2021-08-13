@@ -35,6 +35,7 @@
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
     - [[Amazfit Bip S]]
+    - [[Amazfit Bip-U]]
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
     - [[Amazfit GTR]]
