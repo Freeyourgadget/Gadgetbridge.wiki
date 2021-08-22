@@ -76,7 +76,7 @@ If you already connected your band/watch with your phone, remove it from Android
 
 [![main menu](https://i.imgur.com/Q3sSXe7m.png)](https://i.imgur.com/Q3sSXe7.png)
 
-#### 2. Allow acces to location services (required since Android 6) and Bluetooth. Start discovery:
+#### 2. Allow access to location services (required since Android 6) and Bluetooth. Start discovery:
 
 You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
 
