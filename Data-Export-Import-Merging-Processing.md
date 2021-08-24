@@ -49,8 +49,8 @@ folder can only be accessed via file manager that is using the new [Scoped
 Storage](https://source.android.com/devices/storage/scoped) system of Android.
 
 One popular FLOSS file manager is a [Ghost 
-Commander](https://sourceforge.net/projects/ghostcommander/).
-[F-Droid](https://f-droid.org/en/packages/com.ghostsq.commander/)
+Commander](https://sourceforge.net/projects/ghostcommander/), 
+[F-Droid link](https://f-droid.org/en/packages/com.ghostsq.commander/).
 
 <img src="images/GhostCommanderAccess.jpg" alt="Ghost Commander screenshot" width="300">
 
