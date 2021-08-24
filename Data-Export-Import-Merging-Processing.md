@@ -48,12 +48,9 @@ some file manager. Under Android 11 and newer versions, the Export/Import
 folder can only be accessed via file manager that is using the new [Scoped
 Storage](https://source.android.com/devices/storage/scoped) system of Android.
 
-One popular FLOSS file manager is a [Ghost
-Commander](https://sourceforge.net/projects/ghostcommander/). At the time of
-writing (July 2021), the official version [available via
-F-Droid](https://source.android.com/devices/storage/scoped) does not support
-that and you must download the 1.60 beta from
-[here](https://sourceforge.net/projects/ghostcommander/files/Betas/).
+One popular FLOSS file manager is a [Ghost 
+Commander](https://sourceforge.net/projects/ghostcommander/).
+[F-Droid](https://f-droid.org/en/packages/com.ghostsq.commander/)
 
 <img src="images/GhostCommanderAccess.jpg" alt="Ghost Commander screenshot" width="300">
 
