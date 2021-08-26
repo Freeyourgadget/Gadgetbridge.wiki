@@ -50,9 +50,12 @@ Storage](https://source.android.com/devices/storage/scoped) system of Android.
 
 One popular FLOSS file manager is a [Ghost 
 Commander](https://sourceforge.net/projects/ghostcommander/), 
-[F-Droid link](https://f-droid.org/en/packages/com.ghostsq.commander/).
+[F-Droid link](https://f-droid.org/en/packages/com.ghostsq.commander/), this is what you should do to be able to access the files folder:
 
 <img src="images/GhostCommanderAccess.jpg" alt="Ghost Commander screenshot" width="300">
+
+If this doesn't work for you, i am sorry to say, use the non-free Total Commander from the Play Store, it works and allows you to access your data. Android 11 and up is really not making it easy for users to access their own data.
+
 
 ### Data export
 
