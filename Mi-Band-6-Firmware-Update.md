@@ -28,4 +28,4 @@ fw ver   | tested | res ver | fw-md5 | res-md5 | Notes
 1.0.1.32 | yes    | 36      | `406775c3e9d2942354f5c5d902f1db42` | `5ac1bca43346857cc7e557d3f6f9a4a3` |
 1.0.1.36 | yes    | 36      | `778352bca006f705971023421ebec651` | `5ac1bca43346857cc7e557d3f6f9a4a3` |
 1.0.3.22 | yes    | 44      | `4f466a7e6f887d37ad6306b21fab6756` | `af7c521b9e7bd585f73a819f810590fa` |
-1.0.4.38 | yes    | 52      | `e634d14ed3a945e447342cacd7facb24` | `92fb9a6400381695d9bc62c199bfaeb3` | Gadgetbridge older than 0.59.2 can't establish a connection.
+1.0.4.38 | yes    | 52      | `e634d14ed3a945e447342cacd7facb24` | `92fb9a6400381695d9bc62c199bfaeb3` | Gadgetbridge older than 0.59.2 can't establish a connection. Lot of things currently not working.
