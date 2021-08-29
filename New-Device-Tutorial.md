@@ -578,6 +578,22 @@ private void processSamples(byte[] data) {
     }
 ```
 
+### Handle deleting of the data on device removal
+
+When the user removes the device, make sure the remove the user data as well. That is handled in the `SuperBand4000Coordinator` by the `deleteDevice` method: 
+
+```java
+    @Override
+    protected void deleteDevice(@NonNull GBDevice gbDevice, @NonNull Device device, @NonNull DaoSession session) throws GBException {
+        Long deviceId = device.getId();
+        QueryBuilder<?> qb = session.getSuperBand4000ActivitySampleDao().queryBuilder();
+        qb.where(SuperBand4000ActivitySampleDao.Properties.DeviceId.eq(deviceId)).buildDelete().executeDeleteWithoutDetachingEntities();
+    }
+
+```
+
+
+
 That's it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
