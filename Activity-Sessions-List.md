@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 ## Activity (Sessions) List
 
 This tab in [charts](Activity-and-Sleep-Charts#activity-sessions) allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch.
