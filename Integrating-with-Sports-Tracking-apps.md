@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts
 
 Contents:
