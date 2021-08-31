@@ -578,6 +578,21 @@ private void processSamples(byte[] data) {
     }
 ```
 
+### Fetching of sports data
+
+Use the `onFetchRecordedData` method in the `SuperBand4000Coordinator`,  to define how to initialize the fetching operation of these step/sleep data. 
+
+```xml
+
+    @Override
+    public void onFetchRecordedData(int dataTypes) {
+        //define how to request data from the device
+    }
+```
+
+Use the `nodomain.freeyourgadget.gadgetbridge.service.devices.miband.operations.OperationStatus` to indicate the status of the operation, search the code for example usage in implementations of another bands.
+
+
 ### Handle deleting of the data on device removal
 
 When the user removes the device, make sure the remove the user data as well. That is handled in the `SuperBand4000Coordinator` by the `deleteDevice` method: 
