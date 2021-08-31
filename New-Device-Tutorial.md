@@ -580,7 +580,7 @@ private void processSamples(byte[] data) {
 
 ### Fetching of sports data
 
-Use the `onFetchRecordedData` method in the `SuperBand4000Coordinator`,  to define how to initialize the fetching operation of these step/sleep data. 
+Use the `onFetchRecordedData` method in the `SuperBand4000Coordinator` to define how to initialize the fetching operation of these step/sleep data. 
 
 ```xml
 
@@ -593,7 +593,7 @@ Use the `onFetchRecordedData` method in the `SuperBand4000Coordinator`,  to defi
 Use the `nodomain.freeyourgadget.gadgetbridge.service.devices.miband.operations.OperationStatus` to indicate the status of the operation, search the code for example usage in implementations of another bands.
 
 
-### Handle deleting of the data on device removal
+### Handle deleting of the data when the user removes the device from Gadgetbridge
 
 When the user removes the device, make sure the remove the user data as well. That is handled in the `SuperBand4000Coordinator` by the `deleteDevice` method: 
 
@@ -707,8 +707,10 @@ If you created a new xml file with a new setting you can add a new change handle
 
 ## Part 6: Data about the user
 
+You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains a global place for user data preferences. Class `ActivityUser` is holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accesing the class methods, like for example `activityUser.getHeightCm()`
 
-You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains class `ActivityUser`, holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accesing the class methods, like for example `activityUser.getHeightCm()`
+Some of these user data might also be dependent on their preference of units - metric or imperial. This is handled by a global settings `Gadgetbridge → Settings → Language and refion settings`, accesible via `GBApplication.getPrefs().getString(SettingsActivity.PREF_MEASUREMENT_SYSTEM, GBApplication.getContext().getString(R.string.p_unit_metric))`.
+
 
 
 
