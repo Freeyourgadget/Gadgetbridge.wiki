@@ -12,6 +12,7 @@
     * [Import data from MiFit](#import-data-from-mifit)
 * [View data in external applications](#view-data-in-external-applications)
 * [Integrate with self-hostable fitness tracking service](#integrate-with-self-hostable-fitness-tracking-service)
+* [Understanding of the activity data](#understanding-of-the-activity-data)
 
 ### Data Management
 
