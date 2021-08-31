@@ -515,6 +515,16 @@ conn.close()
 
 ```
 
+### Understanding of the activity data
+
+Most of the "understanding" of the activity data are actually assumptions. There are several related issues in the tracker with long discussions, see them typically under the [research label](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues?labels=1254).
+
+
+#### Original MiBand data analysis, linked here for reference:
+
+* https://rstudio-pubs-static.s3.amazonaws.com/178074_8a8f987bb4c047fdb13cbafc81cca58d.html
+* https://github.com/ckesc/miband_analytics
+
 
 ### View data in external applications
 
@@ -533,7 +543,3 @@ interesting fitness tracking services.
 
  * [Amazfish](https://github.com/piggz/harbour-amazfish)
 
-#### Original MiBand data analysis, only for reference here:
-
-* https://rstudio-pubs-static.s3.amazonaws.com/178074_8a8f987bb4c047fdb13cbafc81cca58d.html
-* https://github.com/ckesc/miband_analytics
