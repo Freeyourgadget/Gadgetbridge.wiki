@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 ## Heartrate measurement on MiBand/Amazfit
 
 ### Whole day HR measurement
