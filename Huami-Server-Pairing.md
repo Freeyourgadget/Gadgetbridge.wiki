@@ -28,7 +28,7 @@ Then, execute the following command in a root shell terminal:
 ```
 sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
-##### for Amazfit GTS
+##### for Amazfit GTS, Amazfit T-Rex and Amazfit T-Rex Pro
 ```
 sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
