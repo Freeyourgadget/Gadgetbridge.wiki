@@ -1,3 +1,8 @@
+---
+gitea: none
+include_toc: true
+---
+
 Gadgetbridge allows export of Sports Activities (workouts) recorded with the
 Amazfit Bip (and maybe few other bands - MB3 has also been tested and works).
 Many workout types are supported and for outside activities (like Walking,
