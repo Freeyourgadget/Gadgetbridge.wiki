@@ -1,3 +1,8 @@
+---
+gitea: none
+include_toc: true
+---
+
 # Development Environment
 The core team uses Debian GNU/Linux + [Android Studio](https://developer.android.com/studio/index.html), latest version. It is also available for Windows and Mac, but we never used that.
 You can use any Android device connected to USB to run your code straight from Android Studio on the device. Be aware that you cannot install your own built version and F-Droid's at the same time. You can export and import your database, though.
@@ -108,3 +113,7 @@ To add a column to a database, simply add a new field to a particular class in `
 
 All icons should be provided as vector drawables, do not use PNGs anymore. If you are drawing the original design in SVG, make sure to export as regular uncompressed SVG, because Android Studio handles these files better. Then, import it to Android Studio via right click in Project panel → New → Vector Asset → Local file. Then, use [Avocado](https://github.com/alexjlockwood/avocado) optimizer for Android VectorDrawable (VD) and AnimatedVectorDrawable (AVD) xml files. Avocado rewrites the VectorDrawable using the smallest number of <group>s and <path>s possible, reducing their file sizes and making them faster to parse and draw at runtime.
 
+
+### Complete rundown of steps of adding a feature
+
+The [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org/adding_battery_stats.html) blog post is a friendly documentation of the steps needed to add a new feature to Gadgetbridge and it touches on several important parts - adding a new database table, hooking up device bluetooth events, storing data, adding a chart screen and so on.
