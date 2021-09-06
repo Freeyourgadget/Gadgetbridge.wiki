@@ -595,7 +595,8 @@ Use the `onFetchRecordedData` method in the `SuperBand4000Coordinator` to define
     }
 ```
 
-Use the `nodomain.freeyourgadget.gadgetbridge.service.devices.miband.operations.OperationStatus` to indicate the status of the operation, search the code for example usage in implementations of another bands.
+Use the `nodomain.freeyourgadget.gadgetbridge.service.devices.miband.operations.OperationStatus` to indicate the status of the operation, search the code for example usage in implementations of another bands. Also see the `nodomain.freeyourgadget.gadgetbridge.impl.GBDevice.java` `setBusyTask` and `unsetBusyTask to mark the device as busy while performing a certain task. While busy, no other operations will be performed on the device.
+
 
 
 ### Handle deleting of the data when the user removes the device from Gadgetbridge
