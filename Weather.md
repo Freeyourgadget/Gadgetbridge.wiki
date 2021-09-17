@@ -55,6 +55,8 @@ If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and
 
 ## Install and configure OpenWeatherProvider
 
+The following is for LineageOS 16 or older. For 18.1, "Weather Notification" still works with a slight change in setup. Before adding your OpenWeatherMap api key, add your location manually. Then add the api key and the weather should update.
+
 To use the weather function in LineageOS/CyanogenMod, simply install the OpenWeatherProvider (already installed on CM/LOS 14 and older) from https://download.lineageos.org/extras and configure the cLock widget.
 
 To configure the cLock widget you must register and get the API key from https://openweathermap.org/. 
