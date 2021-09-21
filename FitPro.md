@@ -12,7 +12,7 @@ This is an OK device for notifications, weather and occasional music control (it
 - Messages, calls and app notifications with some icons. It seems to support UTF characters.
 - Find band, find phone. The `find band` vibration is very short, but if you first request heart rate measurement and immediatelly after you use the "Find lost device", the band will keep vibrating indefinitively. You can stop it with the "Found it".
 - Reset (resets settings and steps) and unbind (same as reset plus says "unbinding") band (via Gb Debug reboot and reset)
-- Alarms - 8 slots. Quick alarm settings from the [[Widget]] is supported and overwrites the #8 alarm slot.
+- Alarms - 8 slots. Quick alarm settings from the [[Widget]] is supported and overwrites the alarm slot number 8.
 - Weather with icons
 - Media button events, mapped to `previous`, `pause` and `next` music controls.
 - Camera buttons events are received but not handled further. In the future, these could be mapped to some custom actions, like take a photo, if we have support for it... This type of control seems to allow to prepare for a shot and then it fires with a wrist turn.
