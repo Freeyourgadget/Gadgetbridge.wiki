@@ -2,25 +2,25 @@
 
 The device used for the implementation was the M6 band (software version was 0.0.1 and no way to update) but very likely all bands as supported by the same protocol (likely by the FitPro app) will work. For this, their name will need to be added to Gadgetbridge. Currently, the M6 and M4 have been added.
 
-This is an OK device for notifications, weather and occasional music control (it only has one button and no touch screen so the menu control is based on short and long taps). Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurement are super... fun.
+This is an OK device for notifications, weather and occasional music control (it only has one button and no touch screen so the menu control is based on short and long taps). Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurements are super... fun.
 
 ## Implemented Features:
 
-- Discovery, pairing and initialization. During pairing, the user is asked whether to "pair" or not. This is Android pairing. This is typically better as it allows Gadgetbridge to re-connect in a better way, but during implementation, one of my devices did not work when it was paired.
+- Discovery, pairing and initialization. Pairing with the band does not use any key and does not requre user confirmation on the band. Besided this, there is no protection and no secret/random generated code that would be used for subsequent connections, meaning that anyone at anytime (when the band is not connected to a phone) can connect to the band and fetch data. During the "Connecting new device" in Gadgetbridge, the user is asked by Gadgetbridge whether to "pair" or not. This is Android pairing. It is ussually better to select the "Pair" as it allows Gadgetbridge to re-connect in a better way, but during implementation, one of my devices did not work when it was paired... so i have to let the user to choose, perhaps over time this can be confirmed and set to "Pair" without asking.
 - Set date time
-- Get device info and battery info. On the fly battery notification doesn't seem to be supported, as well as charging indication.
-- Messages, calls and app notifications with icons. It seems to accept UTF characters.
-- Find band, find phone
+- Get device info and battery info. On the fly battery notification doesn't seem to be supported. Also charging indication is not available from the band.
+- Messages, calls and app notifications with some icons. It seems to support UTF characters.
+- Find band, find phone. The `find band` vibration is very short, but if you first request heart rate measurement and immediatelly after you use the "Find lost device", the band will keep vibrating indefinitively. You can stop it with the "Found it".
 - Reset (resets settings and steps) and unbind (same as reset plus says "unbinding") band (via Gb Debug reboot and reset)
 - Alarms - 8 slots. Quick alarm settings from the [[Widget]] is supported and overwrites the #8 alarm slot.
 - Weather with icons
-- Media button events, mapped to `|< || >|`
-- Camera buttons events received but not handled further. (In the future, these could be mapped to some custom actions, like take a photo, if we have support for it... This type of control seems to allow to prepare for a shot and then it fires with a wrist turn.)
+- Media button events, mapped to `previous`, `pause` and `next` music controls.
+- Camera buttons events are received but not handled further. In the future, these could be mapped to some custom actions, like take a photo, if we have support for it... This type of control seems to allow to prepare for a shot and then it fires with a wrist turn.
 - Heart rate fetching - fetches heartrate, pressure and SpO2. These values are just a joke... but they do get stored to the database. Only HR can be seen in the charts.
-- Continuous heart rate - this setting doesn't seem to work on any of my versions but worked on a device with very similar protocol, so i kept this in.
-- Fetch day step/distance/calories statistics (this is not per minute data) - is implemented in the code but the data is not used anywhere.
-- Steps saving - the band provides steps in 5 minute chunks. This means that often after data fetching, few of the most recent data "seems missing" (the last few minutes). Steps, distance and calories are fetched, only steps are presented in the charts.
-- Sleep saving - the band provides sleep (light sleep, deep sleep, awake) in 15 minute chunks.
+- Continuous heart rate - this setting doesn't seem to work on any of my bands but worked on a device with very similar protocol, so i kept this in.
+- Fetch "day summary" step/distance/calories statistics (this is not per minute data) - is implemented in the code but the data is not used anywhere.
+- Steps counting - the band provides steps in 5 minute chunks. This means that often after data fetching, few of the most recent data "seems missing" (the last few, maximum up to five minutes) The original app shows the "day summary steps" to the user to get around that. Gadgetbridge calculates real steps from the real provided activity data. Steps, distance and calories are fetched, only steps are presented in the charts.
+- Sleep data - the band provides sleep (light sleep, deep sleep, awake) in 15 minute chunks.
 
 
 ## Implemented Settings:
