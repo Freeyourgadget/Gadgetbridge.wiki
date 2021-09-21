@@ -87,7 +87,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
 
     5. Implement `getBondingStyle()` depending on how your device needs to be paired on the Bluetooth level. Return `BONDING_STYLE_BOND` to perform BLE pairing, `BONDING_STYLE_ASK` to let the user decide that during discovery, or `BONDING_STYLE_NONE` to not perform BLE pairing at all.
 
-It is better to use some bonding style like `BONDING_STYLE_BOND` instead of `BONDING_STYLE_NONE`, because that allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device.
+    It is better to use some bonding style like `BONDING_STYLE_BOND` instead of `BONDING_STYLE_NONE`, because that allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device.
 
 
     ```java
