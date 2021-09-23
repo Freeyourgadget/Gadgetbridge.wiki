@@ -4,17 +4,19 @@ The device used for the implementation was the M6 band (software version was 0.0
 
 This is an OK device for notifications, weather and occasional music control (it only has one button and no touch screen so the menu control is based on short and long taps). Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurements are super... fun.
 
-## Implemented Features:
 
-### Pairing and reconnection
 
-Discovery, pairing and initialization is implemented, of course. When pairing and connecting, is seems better to press the button on the band to "wake it up" otherwise this can take a long time.
+## Pairing, connection, reconnecting and general device "security"
+
+When pairing and connecting, is seems better to press the button on the band to "wake it up" otherwise this can take a long time.
 
 Pairing with the band does not use any key and does not requre user confirmation on the band. Besided this, there is no protection and no secret/random generated code that would be used for subsequent connections, meaning that anyone at anytime (when the band is not connected to a phone) can connect to the band and fetch data. During the "Connecting new device" in Gadgetbridge, the user is asked by Gadgetbridge whether to "pair" or not. This is about Android pairing. It is ussually better to select the "Pair" as it allows Gadgetbridge to re-connect in a better way, but during implementation, one of my devices did not work when it was paired... so i have to let the user to choose, perhaps over time this can be confirmed and set to "Pair" without asking.
 
 The "reconnect" parameter in the device coordinator is set to true, to try to connect to the band in situations that for example notification has arrived and the band is not connected.
 
+## Implemented Features:
 
+- Discovery, pairing and initialization is implemented, of course
 - Set date time
 - Get device info and battery info. On the fly battery notification doesn't seem to be supported. Also charging indication is not available from the band.
 - Messages, calls and app notifications with some icons. It seems to support UTF characters.
