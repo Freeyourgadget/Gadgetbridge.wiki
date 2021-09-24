@@ -123,19 +123,19 @@ The [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org
 
 # Short introduction to git and the related workflow
 
-Git can be intimidating and using it takes some using to. There are numerous resources on the internet, like the [Dangit, Git!?!](https://dangitgit.com/en) or [Git documentation](https://git-scm.com/doc). Here is a short, opinionated, by no means comprehensive guide to the typical steps that are needed when working with Gadgetbridge code and repo. Use this as a simple guide but do make sure to read-up on git more in other places, in documentation and so on. If you spot an issue, please edit it too, to help other to be more confident and comfortable when using git.
+Git can be intimidating and being familiar with it takes some getting use to. There are numerous resources on the internet, like the [Dangit, Git!?!](https://dangitgit.com/en) or [Git documentation](https://git-scm.com/doc). Here is a short, opinionated, by no means comprehensive guide to the typical steps that are needed when working with Gadgetbridge code and repo. Use this as a simple guide but do make sure to read-up on git more in other places, in documentation and so on. If you spot an issue, please edit it too, to help other to be more confident and comfortable when using git.
 
 
 
 ## Forking the repository
 
-Initial step: fork the Gadgetbridge repo on Codeberg to have your own repo. You do this by using the `Fork` button on the [Gadgetbridge repo page](https://codeberg.org/Freeyourgadget/Gadgetbridge). This will create your copy of the repo in Codeberg, under your `username`. The username will be unique to you, so in this steps, `username` indicates a Codeberg and you must replace it with your username if you copy/paste these commands. As this copy is sitting on the remote Codeberg server, we will refer to it as a remote, in order to work with the code, you will need to make a local copy:
+Initial step: fork the Gadgetbridge repo on Codeberg to have your own repo. You do this by using the `Fork` button on the [Gadgetbridge repo page](https://codeberg.org/Freeyourgadget/Gadgetbridge). This will create your copy of the repo in Codeberg, under your `username`. The username will be unique to you, so in this steps, `username` indicates a Codeberg and you must replace it with your username if you copy/paste these commands. As this copy is sitting on the remote Codeberg server, we will refer to it as a `remote` or as `origin`. In order to work with the code, you will need to make a local copy via cloning:
 
 ## Cloning your forked copy
 
 To get the code to your computer, you must clone the repo. 
 
- `git clone https://codeberg.org/vanous/Gadgetbridge.git`
+ `git clone https://codeberg.org/username/Gadgetbridge.git`
 
 This will create `local` copy of the repository. The `remote` copy will be named `origin`, while the official Gadgetbridge repository is registered in your cloned repo as `upstream`. 
 
@@ -146,7 +146,7 @@ The main branch of the Gadgetbridge repo is called `master`.
 
 ## Creating a branch
 
-When adding a feature for later merge/pull request, you typically create a branch. You do a branch and do not do this in the master, because you will typically like to keep the master as is, in order to be able to have it to follow the `upstream` master in Gadgetbridge repo. You can either add a branch before you start:
+When adding a feature for later merge/pull request, you typically create a branch. You do a branch and do not do this in the master, because you will typically like to keep the master as is, in order to be able to have it to follow the `upstream`'s master in Gadgetbridge repo. You can either add a branch before you start:
 
 `git checkout -b new-branch`
 
@@ -154,7 +154,7 @@ Or you can first make some changes, and only then make the branch, for example l
 
 
 - do some edits
-- `git add ./path to the changed files`
+- `git add ./path_to_the_changed file(s)`
 - `git checkout -b new-branch`
 
 
@@ -165,7 +165,7 @@ Your changes are now being stored into your `my-new-branch` by committing:
 `git commit`
 
 
-## Pushing your local branch to your remote
+## Pushing your local branch to your remote on the server
 
 `git push origin new-branch`
 
@@ -186,7 +186,8 @@ You can also get the `master` version of a file you edited, to roll it back to t
 
 This is all cool, but while you work on your thing, the Gadgetbridge project is moving along and you must stay synced to it. You do this by switching to the master branch and pulling the remote changes:
 
-`git pull upstream master`
+- `git checkout master`    
+- `git pull upstream master`
 
 This updates your local master to be the same as upstream.
 
@@ -199,15 +200,15 @@ You must also ensure, that your branch is actually based on the master. You do t
 
 ## Resetting the master to the upstream
 
-Sometimes, you mess things up badly and want to make sure that your `local master` is really the same as the `upstream master`. This can be done by using the **destructive** `reset` command of git. This will cause local data loss, so be sure to know why you do this. You switch to your master:
-
-`git checkout master`
-
-and then reset it to upstream: `git reset --hard upstream/master --`
+Sometimes, you mess things up badly and want to make sure that your `local master` is really the same as the `upstream master`. This can be done by using the **destructive** `reset` command of git. This will cause local data loss, so be sure to know why you do this. 
+    
+- You switch to your master: `git checkout master`
+- Remove all unadded files: `git clean -f -d`
+- And then reset it to upstream: `git reset --hard upstream/master --`
 
 ## Squashing commits via git rebase
 
-The `git rebase` command is very power full and allows you to do many things, like remove, re-order or squash commits, edit the commit message and so on. Read-up about it in the documentation. One of the things it can do is to allow you to selectively merge commits. This can be done in an interactive way by using the `-i` option and choosing a commit where you want to start. As the action of using the `rebase` still makes a commit, so somewhat counter intuitively you must choose "one commit before the start" of your commits:
+The `git rebase` command is very power full and allows you to do many things, like remove, re-order or squash commits, edit the commit message and so on. Read-up about it in the documentation. One of the things it can do is to allow you to selectively squash commits. This can be done in an interactive way by using the `-i` option and choosing a commit where you want to start. As the action of using the `rebase` still makes a commit, so somewhat counter intuitively you must choose "one commit before the start" of your commits:
 
 `git rebase -i xxx-one-before-the-start-of-your-commits`
 
@@ -218,10 +219,6 @@ In the text editor that is opened for you, you leave the first line intact and e
 As the above-mentioned rebase actions overwrite git history, if you have previously pushed to your remote, you must force push now. You can only do this for your private work and should not do this if you share the repo with other people, because this breaks things for the (again, read-up about it). But for your work and/or while working alone in a dedicated branch, this is OK. You can also do this even if this branch is used as a pull/merge request.
 
 `git push -f origin new-branch`
-
-
-
-
 
 
 
