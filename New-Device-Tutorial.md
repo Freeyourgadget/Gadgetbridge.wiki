@@ -441,6 +441,8 @@ public abstract class AbstractSuperBand4000ActivitySample extends AbstractActivi
 
 ```
 
+**Important:** As this whole directory `app/src/main/java/nodomain/freeyourgadget/gadgetbridge/entities` is excluded from git via local `.gitignore` file, make sure to add the `AbstractSuperBand4000ActivitySample.java` to git manually.
+
 This is just a stupid example to show how to use both calories and steps.
 In any case you should know you minimum and maximum values so that you can adjust normalizeIntensity() in the sample provider accordingly. It could also be enough just to map calories to intensity.
 
