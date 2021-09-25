@@ -9,3 +9,7 @@
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Sleep Detection](Huami-Deep-Sleep-Detection)
 
+#### New auth protocol
+
+If you get a "Update the app to latest version" message on the band, make sure to check the "New Auth Protocol" in the device settings in Gadgetbridge:
+
