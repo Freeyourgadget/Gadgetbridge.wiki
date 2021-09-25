@@ -18,7 +18,7 @@ The "reconnect" parameter in the device coordinator is set to true, to try to co
 
 - Discovery, pairing and initialization is implemented, of course
 - Set date time
-- Get device info and battery info. On the fly battery notification doesn't seem to be supported. Also charging indication is not available from the band.
+- Get device info and battery info. On the fly battery notification doesn't seem to be supported by the band. Also charging indication is not available from the band.
 - Messages, calls and app notifications with some icons. It seems to support UTF characters.
 - Find band, find phone. The `find band` vibration is very short, but if you first request heart rate measurement and immediatelly after you use the "Find lost device", the band will keep vibrating indefinitively. You can stop it with the "Found it".
 - Reset (resets settings and steps) and unbind (same as reset plus says "unbinding") band (via Gb Debug reboot and reset)
