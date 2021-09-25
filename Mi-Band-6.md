@@ -13,3 +13,6 @@
 
 If you get a "Update the app to latest version" message on the band, make sure to check the "New Auth Protocol" in the device settings in Gadgetbridge:
 
+<img src=images/mb6_device_settings.jpg width=200>
+
+<img src=images/mb6_new_auth_protocol.jpg width=200>
