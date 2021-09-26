@@ -71,7 +71,7 @@ cd 00 2a 05 01 0c 00 0c 0000012d000000bb000018
 
 The protocol seems to be a variation on a frequently used style of communication as seen in different bands inside Gadgetbridge.
 
-- Wireshark dissector and a colorscheme for the FitPro communication protocol, available in the [Gadgetbridge-tools repo](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/fitpro).
+- Wireshark dissector and a colorscheme for the FitPro communication protocol, available in the [Gadgetbridge-tools repo](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/src/branch/main/fitpro).
 - Frida script to list classes and get console log (could also be retrieved simply via adb) of 
 the FitPro app, available in the [Gadgetbridge-tools repo](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/src/branch/main/fitpro).
  - I have also found [this project](https://github.com/vanous/MFitX/blob/AntiGoogle/app/src/main/java/anonymouls/dev/mgcex/app/backend/LM517CommandInterpreter.kt) which seem to already fetch some stuff and do other things.
