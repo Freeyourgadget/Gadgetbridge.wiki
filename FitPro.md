@@ -2,17 +2,16 @@
 
 The device used for the implementation was the M6 band (software version was 0.0.1 and no way to update) but very likely all bands as supported by the same protocol (likely by the FitPro app) will work. For this, their name will need to be added to Gadgetbridge. Currently, the M6 and M4 have been added.
 
-This is an OK device for notifications, weather and occasional music control (it only has one button and no touch screen so the menu control is based on short and long taps). Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurements are super... fun.
-
+This is an OK device for notifications, weather and occasional music control. The display is not "full screen" as claimed and it only has one button and no touch screen so the menu control is based on short and long taps. Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurements are super... fun. Battery seems to last for about three days.
 
 
 ## Pairing, connection, reconnecting and general device "security"
 
-When pairing and connecting, is seems better to press the button on the band to "wake it up" otherwise this can take a long time.
+When pairing and connecting, is always seems important to press the button on the band to "wake it up" otherwise this can take a long time.
 
-Pairing with the band does not use any key and does not requre user confirmation on the band. Besided this, there is no protection and no secret/random generated code that would be used for subsequent connections, meaning that anyone at anytime (when the band is not connected to a phone) can connect to the band and fetch data. During the "Connecting new device" in Gadgetbridge, the user is asked by Gadgetbridge whether to "pair" or not. This is about Android pairing. It is ussually better to select the "Pair" as it allows Gadgetbridge to re-connect in a better way, but during implementation, one of my devices did not work when it was paired... so i have to let the user to choose, perhaps over time this can be confirmed and set to "Pair" without asking.
+Pairing with the band does not use any key and does not requre user confirmation on the band. Besided this, there is no protection and no secret/random generated code that would be used for subsequent connections, meaning that anyone at anytime (when the band is not connected to a phone) can connect to the band and fetch data. During the "Connecting new device" in Gadgetbridge, the user is asked by Gadgetbridge whether to "pair" or not. This question is related Android pairing. It is ussually better to select the "Pair" as it allows Gadgetbridge to re-connect in a better way, but during them implementation to Gadgetbridge, one of my devices did not work when it was paired... so i have decided to let the user to choose for now, perhaps over time this can be confirmed and set to "Pair" without asking.
 
-The "reconnect" parameter in the device coordinator is set to true, to try to connect to the band in situations that for example notification has arrived and the band is not connected.
+The "reconnect" parameter in the device coordinator is set to true, to try to connect to the band in situations that for example notification has arrived and the band is not connected. Overall, the bluetooth range of the band is quite small so disconnections are frequent.
 
 ## Implemented Features:
 
