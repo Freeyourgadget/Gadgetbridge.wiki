@@ -13,7 +13,7 @@ TODO
 TODO
 
 
-## Known Firmware Versions (Bip S without NFC)
+## Known Firmware Versions (Bip U)
 
 fw ver   | tested | notes                   | res ver |fw-md5 | res-md5 | 
 ---------|--------|-------------------------|---------|-------|---------|
