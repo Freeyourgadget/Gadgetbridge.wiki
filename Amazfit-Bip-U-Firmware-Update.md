@@ -1,4 +1,4 @@
-Welcome to the Wiki.## CAUTION
+## CAUTION
 This feature **has the potential to brick your Amazfit Bip U. You are doing this at your own risk**. That being said, it did not happen to us yet.
 
 ## Getting the firmware
