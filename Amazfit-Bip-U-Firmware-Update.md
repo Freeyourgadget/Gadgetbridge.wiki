@@ -4,13 +4,13 @@ This feature **has the potential to brick your Amazfit Bip U. You are doing this
 ## Getting the firmware
 Since we may not distribute the firmware, you have to find it elsewhere
 
-## Choosing the right firmware version for your Model
-
-TODO
-
 ## Installing the firmware
 
-TODO
+Flashing the firmware is supported since Gadgetbridge 0.61.0
+
+First install the .fw, then .res, and finally .ft.
+
+Please note that the Bip U will tell you after the update of the .fw and the reboot that the update failed. This is not true, it just needs the correct .res and .ft flashed afterwards. The message will disappear then.
 
 
 ## Known Firmware Versions (Bip U)
