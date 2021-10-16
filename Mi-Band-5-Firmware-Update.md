@@ -27,8 +27,9 @@ fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5
 1.0.1.16 | yes    | ? | 57 | `791ba427b4e56daf1fa6f4e27f36c07a` | `c1bf77b16ea34e34799d33c72cf001b6`
 1.0.1.32 | yes    | ? | 63 | `ce39df2453a5e13c3db53628a9129a15` | `31338e2fe2402baa35400ebdf7575cc9`
 1.0.2.08 | yes    | ? | 87 | `71e28c52b3c8397ef95564a633be6582` | `313fd036d34d610d173231f6bb90c8c0`
+1.0.2.66 | yes    | ? | ? | ? | ?
 
-
+(Mifit updated my band to 1.0.2.66 while extracting the unique key. Therefore I have not md5sums.)
 
 
 ## Custom Font (Emoji and Accented Characters)
