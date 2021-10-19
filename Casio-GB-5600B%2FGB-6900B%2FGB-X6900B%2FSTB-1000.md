@@ -1,4 +1,4 @@
-The Casio GB-5600B/GB-6900B/GB-X6900B watches are one of the first Casio models with Bluetooth and are the first Casio models supported by Gadgetbridge. Unfortunately, the BLE implementation on the watch is buggy so your mileage may vary.
+The Casio GB-5600B/GB-6900B/GB-X6900B/STB-1000 watches are one of the first Casio models with Bluetooth and are the first Casio models supported by Gadgetbridge. Unfortunately, the BLE implementation on the watch is buggy so your mileage may vary.
 
 # Connecting
 
@@ -23,6 +23,12 @@ If you experience delays with receiving notifications, try to disable battery op
 # Missing features
 
 Currently, the only adjustments to the watch are setting alarms and time synchronization. No further configuration is possible.
+
+# Model-specific details
+
+## STB-1000
+
+Control mode is active directly after connection has been established. In order to leave this mode, long-press the MODE button on the watch.
 
 # Implementation specific details
 
