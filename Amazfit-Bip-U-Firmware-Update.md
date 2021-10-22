@@ -20,5 +20,11 @@ fw ver   | tested | notes                   | res ver |fw-md5 | res-md5 |
 1.0.1.76 | yes    | pre-installed firmware  | ?       |   ?   | ?       |
 1.0.2.95 | yes    |                         | 36      | cf7766dab4b473d5336685545aebbfb9 | db30e9a4d06044b52b3b583967d2dd59 |
 
+## Known Firmware Versions (Bip U Pro)
+
+fw ver   | tested | notes                   | res ver |fw-md5 | res-md5 | 
+---------|--------|-------------------------|---------|-------|---------|
+1.0.2.28 | yes    | pre-installed firmware  | ?       |   ?   | ?       |
+1.0.2.92 | yes    |                         | 36      | ce65b04f710f53d7435e61cfbc1b10af | 0e6a700cd42885615b9b2fc18c398139 |
 
 
