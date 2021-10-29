@@ -2,15 +2,18 @@ NOTE: support for this device is not yet merged in.
 
 Support for the original Galaxy Buds (2019).
 
+<img src="images/galaxy_buds01.jpg" alt="galaxy buds" width="200">
+
 Supported:
 
-- Battery readout and plotting (buds, this version does not report case battery values) 
+- Battery readout and plotting for each of the buds. This version of earbuds does not report case battery values.
 - Find buds function
-- Ambient mode
-- Equelizer
+- Ambient mode + tuning
+- Equalizer + tuning
 - Lock touch
-- Game mode (no idea if this works)
+- Game mode (no idea if this works, it does not seem to do anything)
 
+<img src="images/galaxy_buds_settings.jpg" alt="galaxy buds settings" width="200">
 
 The protocol is partially described in [this document here](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsRFCommProtocol.md) in the [GalaxyBudsClient](https://github.com/ThePBone/GalaxyBudsClient) project.
 
@@ -19,3 +22,7 @@ The battery values are retreived based on this [python script](https://github.co
 RFComm message [format](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsClient/Message/SPPMessage.cs).
 
 [Command IDs](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsClient/Message/SPPMessagePrivate.cs).
+
+It is especially good to have support for this gadget, as not only the original app is not free but it event prevents you from using it if you free your phone:
+
+<img src="images/wear.png" alt="wear not allowint you to run it due to root or unsupported phone" width="200">
