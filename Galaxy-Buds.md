@@ -6,14 +6,15 @@ Support for the original Galaxy Buds (2019).
 
 Supported:
 
+- Factory reset (in Debug options in Gadgetbridge)
 - Battery readout and plotting for each of the buds. This version of earbuds does not report case battery values.
 - Find buds function
 - Ambient mode + tuning
 - Equalizer + tuning
-- Lock touch
+- Touch lock
+- Touch events - long press: Quick ambient and Ambient sound supported. Voice and Volume not added as this would need to be handled in Gadgetbridge
 - Game mode (no idea if this works, it does not seem to do anything)
 
-<img src="images/galaxy_buds_settings.jpg" alt="galaxy buds settings" width="200">
 
 The protocol is partially described in [this document here](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsRFCommProtocol.md) in the [GalaxyBudsClient](https://github.com/ThePBone/GalaxyBudsClient) project.
 
