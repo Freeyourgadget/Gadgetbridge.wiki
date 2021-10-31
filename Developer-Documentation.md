@@ -111,8 +111,20 @@ To add a column to a database, simply add a new field to a particular class in `
 
 ### Icons
 
-All icons should be provided as vector drawables, do not use PNGs anymore. If you are drawing the original design in SVG, make sure to export as regular uncompressed SVG, because Android Studio handles these files better. Then, import it to Android Studio via right click in Project panel → New → Vector Asset → Local file. Then, use [Avocado](https://github.com/alexjlockwood/avocado) optimizer for Android VectorDrawable (VD) and AnimatedVectorDrawable (AVD) xml files. Avocado rewrites the VectorDrawable using the smallest number of <group>s and <path>s possible, reducing their file sizes and making them faster to parse and draw at runtime.
+All icons should be provided as vector drawables, do not use PNGs anymore. If you are drawing the original design in SVG, make sure to export as regular uncompressed SVG, because Android Studio handles these files better. Then, import it to Android Studio via right click in Project panel → New → Vector Asset → Local file. Then, use [Avocado](https://github.com/alexjlockwood/avocado) optimizer for Android VectorDrawable (VD) and AnimatedVectorDrawable (AVD) xml files. Avocado rewrites the VectorDrawable using the smallest number of <group>s and <path>s possible, reducing their file sizes and making them faster to parse and draw at runtime. 
+    
+#### Device icons
+    
+For device icons (ic_device_xxx, ic_device_xxx_disabled), start from an existing icon's SVG source - you can use the Galaxy Buds icon, here is the source for the [normal](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/assets/ic_device_galaxy_buds.svg) state and here for the [disabled](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/assets/ic_device_galaxy_buds_disabled.svg) state. Modify this SVG (remove the buds and draw the device you need), save, then import into Android Studio as described above, then optimize with avocado. Then, in Android Studio, change the dimensions inside the XML file to this:
+    
+```xml
+android:width="45sp"
+android:height="45sp"
+android:viewportWidth="30"
+android:viewportHeight="30"
+```
 
+and if you want to optimize it even further, change the `strokeWidth` to remove unnecessary precision, for example from `strokeWidth="0.498675"` to `strokeWidth=0.5"`. Look at the other device icons for examples.
 
 ### Complete rundown of steps of adding a feature
 
