@@ -1,6 +1,6 @@
-NOTE: support for this device is not yet merged in.
-
 Support for the original Galaxy Buds (2019).
+
+NOTE: support for this device is merged in but not yet released.
 
 <img src="images/galaxy_buds01.jpg" alt="galaxy buds" width="200">
 
@@ -14,6 +14,8 @@ Supported:
 - Touch lock
 - Touch events - long press: Quick ambient and Ambient sound supported. Voice and Volume not added as this would need to be handled in Gadgetbridge
 - Game mode (no idea if this works, it does not seem to do anything)
+
+To add to Gadgetbridge, remove the buds from Android pairing and use Gadgetbridge to scan and then add it in. Allow it to pair. If you have issues pairing, make sure Wear app is either disabled or not installed.
 
 
 The protocol is partially described in [this document here](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsRFCommProtocol.md) in the [GalaxyBudsClient](https://github.com/ThePBone/GalaxyBudsClient) project.
