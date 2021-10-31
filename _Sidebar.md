@@ -21,7 +21,7 @@
 - [[GPS recording of sports activities]]
 - [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps)
 
-**Device Related**
+**Smart Device Related**
  - [[Pebble]]
  - [[PineTime]]
  - [Huami devices](Mi-Band)
@@ -50,6 +50,11 @@
  - [[FitPro]]
  - [[iTag]]
  - [[SMA]]
+
+**Wireless Earbuds**
+ - [[Galaxy Buds]]
+ - [[Nothing Ear(1)]]
+
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
 
