@@ -53,7 +53,7 @@
 
 **Wireless Earbuds**
  - [[Galaxy Buds]]
- - [[Nothing Ear(1)]]
+ - [[Nothing Ear (1)]]
 
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
