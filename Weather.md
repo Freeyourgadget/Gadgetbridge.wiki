@@ -1,11 +1,7 @@
-Contents
-
-* [Weather providers](#weather-providers)
-* [Install and configure "Tiny Weather Forecast Germany"](#install-and-configure-tiny-weather-forecast-germany)
-* [Install and configure "Weather notification"](#install-and-configure-weather-notification)
-* [Install and configure OpenWeatherProvider](#install-and-configure-openweatherprovider)
-* [Celsius/Fahrenheit settings](#celsius-fahrenheit-settings)
-
+---
+gitea: none
+include_toc: true
+---
 
 Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
 
@@ -35,7 +31,7 @@ If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and
 
 <img src="images/weather_location_permission.png" width="300" alt="weather location permission"/>
 
-## Summary
+### Summary
 
 * Keep Weather Location settings (CM/LOS) in Gadgetbridge empty
 * Install Weather Notification app
@@ -70,4 +66,8 @@ Then, finally also set a location (does need to be the same as above) in the Gad
 ## Celsius/Fahrenheit settings
 
 The Settings → Language and region settings → Units → Metric/Imperial is used for weather on some bands (Humai, Pebble and some others).
+
+## Sunrise/Sunset
+
+Some devices provide sunrise/sunset information, you can set your Latitude/Longitude (this is  (wrongly, for historical reasons) in Gadgetbridge, in the Settings → Pebble settings → Location.
 
