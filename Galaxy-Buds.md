@@ -12,7 +12,7 @@ Supported:
 - Ambient mode + tuning
 - Equalizer + tuning
 - Touch lock
-- Touch events - long press: Quick ambient and Ambient sound supported. Voice and Volume not added as this would need to be handled in Gadgetbridge
+- Touch events - long press: Voice Assistant, Volume, Quick ambient and Ambient sound.
 - Game mode (no idea if this works, it does not seem to do anything)
 
 To add to Gadgetbridge, remove the buds from Android pairing and use Gadgetbridge to scan and then add it in. Allow it to pair. If you have issues pairing, make sure Wear app is either disabled or not installed.
