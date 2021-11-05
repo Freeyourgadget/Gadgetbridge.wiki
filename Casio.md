@@ -2,9 +2,9 @@
 
 Initial support for Casio watches was done on a GB-X6900B here: [PR 1377](https://github.com/Freeyourgadget/Gadgetbridge/pull/1377). In the meantime, explicit support for the following watches was enabled:
 
-* [Casio GB-X6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B)
-* [Casio GB-6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B)
-* [Casio GB-5600B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B)
+* [Casio GB-X6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+* [Casio GB-6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+* [Casio GB-5600B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
 * [Casio GBX-100](Casio-GBX-100)
 
 Please keep in mind that the different models are supported to varying degree.
