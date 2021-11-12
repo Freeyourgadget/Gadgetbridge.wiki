@@ -34,7 +34,7 @@ Note: not released yet
 - Active Noise Canceling
 - Equalizer
 - Touch lock
-- Touch events - long press: Voice Assistant, Volume, Active Noise Canceling, Spotify
+- Touch events - long press: Voice Assistant, Volume, Active Noise Canceling
 - Game mode (no idea if this works, it does not seem to do anything)
 - Pressure relief with Ambient Sound
 
