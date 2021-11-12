@@ -1,10 +1,15 @@
-Support for the original Galaxy Buds (2019).
+---
+gitea: none
+include_toc: true
+---
 
-NOTE: support for this device is merged in but not yet released.
+## Galaxy Buds
+
+Support for the original Galaxy Buds (2019).
 
 <img src="images/galaxy_buds01.jpg" alt="galaxy buds" width="200">
 
-Supported:
+### Supported features
 
 - Factory reset (in Debug options in Gadgetbridge)
 - Battery readout and plotting for each of the buds. This version of earbuds does not report case battery values.
@@ -15,8 +20,31 @@ Supported:
 - Touch events - long press: Voice Assistant, Volume, Quick ambient and Ambient sound.
 - Game mode (no idea if this works, it does not seem to do anything)
 
+## Galaxy Buds Live
+
+Note: not released yet
+
+<img src="images/galaxy_buds_live.jpg" alt="galaxy buds live" width="200">
+
+### Supported features
+
+- Factory reset (in Debug options in Gadgetbridge)
+- Battery readout and plotting for each of the buds and for the case.
+- Find buds function
+- Active Noise Canceling
+- Equalizer
+- Touch lock
+- Touch events - long press: Voice Assistant, Volume, Active Noise Canceling, Spotify
+
+- Game mode (no idea if this works, it does not seem to do anything)
+- Pressure relief with Ambient Sound
+
+
+## Pairing
+
 To add to Gadgetbridge, remove the buds from Android pairing and use Gadgetbridge to scan and then add it in. Allow it to pair. If you have issues pairing, make sure Wear app is either disabled or not installed.
 
+## Protocol
 
 The protocol is partially described in [this document here](https://github.com/ThePBone/GalaxyBudsClient/blob/master/GalaxyBudsRFCommProtocol.md) in the [GalaxyBudsClient](https://github.com/ThePBone/GalaxyBudsClient) project.
 
