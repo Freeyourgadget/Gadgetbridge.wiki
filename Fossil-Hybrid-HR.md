@@ -108,15 +108,15 @@ Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comme
 ### Commute app
 1. Configure one or more Actions in Gadgetbridge. These will be your Commute destinations. Example: "Test"
 2. Create a profile in Tasker with the event "Intent Received" with the following content:
-   * Action: nodomain.freeyourgadget.gadgetbridge.Q_COMMUTE_MENU
+   * Action: `nodomain.freeyourgadget.gadgetbridge.Q_COMMUTE_MENU`
 3. Create a task in Tasker with the following content:
-   * If: %extra_action EQ Test
+   * If: `%extra_action` EQ `Test`
    * Send Intent
-       * Action: nodomain.freeyourgadget.gadgetbridge.Q_SET_MENU_MESSAGE
-       * Extra: EXTRA_MESSAGE:Test action received!
-       * Extra: EXTRA_FINISHED:true
+       * Action: `nodomain.freeyourgadget.gadgetbridge.Q_SET_MENU_MESSAGE`
+       * Extra: `EXTRA_MESSAGE:Test action received!`
+       * Extra: `EXTRA_FINISHED:true`
 
-You may set EXTRA_FINISHED to false if the watch is to wait for more content from the phone, and then send another intent with more content.
+You may set `EXTRA_FINISHED` to false if the watch is to wait for more content from the phone, and then send another intent with more content.
 
 ### Custom widgets (firmware DN1.0.2.20r and newer)
 1. Configure one or more custom widgets in Gadgetbridge 0.63.0 or higher
