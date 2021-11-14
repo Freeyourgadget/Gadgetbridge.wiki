@@ -124,7 +124,7 @@ You may set `EXTRA_FINISHED` to false if the watch is to wait for more content f
 3. Create a task with name `Send custom widget 0 config` in Tasker and add the action Send Intent with the following content:
    * Action: `nodomain.freeyourgadget.gadgetbridge.Q_PUSH_CONFIG`
    * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"widgetCustom0._.config.upper_text":"%par1","widgetCustom0._.config.lower_text":"%par2"}}}`
-4. Create more tasks like te above for every custom widget number. This greatly reduces complexity in using it later on
+4. Create more tasks like the above for every custom widget number. This greatly reduces complexity in using it later on
 5. To send data to the custom widgets, create another task which will retrieve/generate the text and add the action `Perform Task` with for example the following content:
    * Name: `Send custom widget 0 config`
    * Parameter 1: `Home`
