@@ -21,7 +21,7 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 | Music info and control  | Yes       | |
 | Alarms                  | Yes       | |
 | Watchface configuration | Yes       | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
-| Tasker/Inten actions    | Yes       | See below for configuration examples |
+| Tasker/Intent actions   | Yes       | See below for configuration examples |
 
 ### Known firmware versions
 
@@ -102,7 +102,7 @@ https://github.com/dakhnod/FossilHRAuthenticator
 * Should connect
 
 
-## Using Tasker
+## Using Tasker, Easer or another automation app
 Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comments/en03r9/q_hr_hacks_and_custom_widgets/fva90vk/), [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-50206) and [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-58637).
 
 ### Commute app
@@ -118,8 +118,18 @@ Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comme
 
 You may set EXTRA_FINISHED to false if the watch is to wait for more content from the phone, and then send another intent with more content.
 
-### Custom widgets (firmware DN1.0.2.19r and lower)
+### Custom widgets (firmware DN1.0.2.20r and newer)
+1. Configure one or more custom widgets in Gadgetbridge 0.63.0 or higher
+2. Note down the widget numbers as shown on the watch
+3. Create a task with name `Send custom widget 0 config` in Tasker and add the action Send Intent with the following content:
+   * Action: `nodomain.freeyourgadget.gadgetbridge.Q_PUSH_CONFIG`
+   * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"widgetCustom0._.config.upper_text":"%par1","widgetCustom0._.config.lower_text":"%par2"}}}`
+4. Create another task which will retrieve/generate the text and add the action `Perform Task` with for example the following content:
+   * Parameter 1: `Home`
+   * Parameter 2: `21°C`
+
+### Custom widgets (firmware DN1.0.2.19r and older)
 1. Configure a custom widget in Gadgetbridge
-2. Create a task in Tasker and add the action Send Intent with the following content:
-   * Action: "nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT"
-   * Extra: "EXTRA_WIDGET_ID_temp:78°F"
+2. Create a task in Tasker and add the action `Send Intent` with the following content:
+   * Action: `nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT`
+   * Extra: `EXTRA_WIDGET_ID_temp:21°C`
