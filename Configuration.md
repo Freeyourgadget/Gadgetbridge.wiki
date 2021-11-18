@@ -13,8 +13,8 @@ As we want to configure Gadgetbridge:
 Most of the items here are pretty much self explaining. Nevertheless, I'll mention each of them with at least a short description:
 
 * **General Settings**
-  * **Start automatically:** start GadgetBridge when the phone starts
-  * **Connect to GadgetBridge device when when Bluetooth is turned on:** if checked, Gadgetbridge will try to automatically connect your Gadget as soon as Bluetooth gets toggled on.
+  * **Start automatically:** start Gadgetbridge when the phone starts
+  * **Connect to Gadgetbridge device when when Bluetooth is turned on:** if checked, Gadgetbridge will try to automatically connect your Gadget as soon as Bluetooth gets toggled on.
   * **Reconnect automatically:** check this if you want Gadgetbridge to automatically try reconnecting your Gadget in case the connection was lost.
   * **Preferred Audioplayer:** tapping this will open a popup listing audio players Gadgetbridge has found on your Android device, and lets you pick one. You can leave this on „Default“ or explicitly select your favorite player if you encounter issues with your Gadgets remote-controlling.
   * **Theme:** this is for the Gadgetbridge app itself, and lets you chose between a dark and a bright skin.

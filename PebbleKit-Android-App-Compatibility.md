@@ -20,7 +20,7 @@ Does not Work. Complains about `No Pebble Connected or Pebble app not installed`
 
 Works, but needs to be set up with official Pebble app first:
 
-1. Set up Pebble with GadgetBridge normally
+1. Set up Pebble with Gadgetbridge normally
 2. [Install Sleep as Android to Pebble](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Pebble-Watchfaces#where-can-i-find-watchfaces)
 2. Install official Pebble app to your phone (only install, no need to open the app or set it up)
 3. Open Sleep as Android on your phone
