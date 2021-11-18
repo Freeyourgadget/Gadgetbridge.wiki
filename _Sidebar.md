@@ -10,6 +10,7 @@
 - [[Weather]]
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Pairing]]
+ - [[Find phone]]
  - [[Permissions Explained]]
 
 
