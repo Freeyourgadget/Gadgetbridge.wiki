@@ -135,3 +135,8 @@ You may set `EXTRA_FINISHED` to false if the watch is to wait for more content f
 2. Create a task in Tasker and add the action `Send Intent` with the following content:
    * Action: `nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT`
    * Extra: `EXTRA_WIDGET_ID_temp:21°C`
+
+
+## Do Not Disturb functionality
+In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
+To achieve this, Gadgetbridge's global Do Not Disturb option in Notification Settings must be disabled. If this setting is enabled, all notifications that are suppressed by the phone's Do Not Disturb setting will be ignored completely.
