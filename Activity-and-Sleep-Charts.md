@@ -2,6 +2,20 @@
 gitea: none
 include_toc: true
 ---
+
+To synchronize/fetch steps and sleep data from the watch/band to Gadgetbridge, you can press the Sync icon on the Device card in the Control panel. (Some devices push this data to Gadgetbridge automatically (like Pebble) so the Sync icon is not present).
+
+<img src="images/sync_activity.png" alt="sync activity" width="200">
+<br/>
+
+To access the Activity charts, use the Charts icon:
+
+<img src="images/activity_charts.png" alt="Activity charts" width="200">
+<br/>
+
+<img src="images/sync_activity.png" alt="Sync activity" width="200">
+<br/>
+
 The Charts section in Gadgetbridge provides comprehensive overview of sleep time, activity time, number of steps and so on. Visibility and position of each tab can be adjusted on per device basis in <img src="images/ic_device_preferences.jpg" alt="device preferences icon" width="20"> Device specific preference settings:
 
 <img src="images/device.jpg" alt="device" width="200">
@@ -13,7 +27,7 @@ The Charts section in Gadgetbridge provides comprehensive overview of sleep time
 
 ### Activity and sleep
 
-This displays activity intensity (movementi) on Y axis (green during the dy, blue during night), heart rate on Y axis (orange), time on X axis:
+This displays activity intensity (movement) on Y axis (green during the dy, blue during night), heart rate on Y axis (orange), time on X axis:
 
 <img src="images/charts/ActivityAndSleep.png" alt="charts image sleep" width="200">
 
