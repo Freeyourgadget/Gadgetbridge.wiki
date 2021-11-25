@@ -49,8 +49,8 @@
      - [Casio GB-6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
      - [Casio GB-5600B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
      - [Casio STB-1000](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
-     - [Casio GBX-100](Casio-GBX-100)
-     - [GBX-100](Casio-GBX-100)
+     - [Casio GBX-100](Casio-GBX-100%2FGBD-200)
+     - [Casio GBD-200](Casio-GBX-100%2FGBD-200)
  - [[Fossil Hybrid HR]]
  - [[FitPro]]
  - [[iTag]]
