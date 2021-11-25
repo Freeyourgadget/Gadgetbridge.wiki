@@ -1,4 +1,4 @@
-The Casio GBX-100 is the second Casio watch supported by Gadgetbridge. Please keep in mind that, due to its recent addition, not all features are available.
+The Casio GBX-100 and GBD-200 are the second Casio watch generation supported by Gadgetbridge. Please keep in mind that, due to its recent addition, not all features are available.
 
 ## Pairing
 
@@ -27,7 +27,7 @@ So far, Gadgetbridge supports the following subset of the watch's features:
 
 #### No Priority:
 
-  * Tide Data
+  * Tide Data (GBX-100 only)
   * Sunset/Sunrise Data
   * World Time
 
