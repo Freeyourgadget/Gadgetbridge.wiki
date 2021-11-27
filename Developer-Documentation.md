@@ -127,7 +127,7 @@ android:viewportHeight="30"
 and if you want to optimize it even further, change the `strokeWidth` to remove unnecessary precision, for example from `strokeWidth="0.498675"` to `strokeWidth=0.5"`. Look at the other device icons for examples.
 
     
-#### Preferences
+### Preferences
     
 Preferences that are not specific to the user's device but are for the whole application are in `Prefs prefs = GBApplication.getPrefs();`. 
     
