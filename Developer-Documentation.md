@@ -90,7 +90,7 @@ LOG.error("Error accessing database", e);`
 ```
 
 ### Information Display
-Use one of the `nodomain.freeyourgadget.gadgetbridge.util.GB#toast()` methods to display information to the user. They
+Use one of the `nodomain.freeyourgadget.gadgetbridge.util.GB#toast()` methods to display information to the user.
 
 - the toast when given an exception also logs warnings and errors, so with the toast you not have to use LOG afterwards.
 - can safely be called from a background thread
@@ -126,6 +126,16 @@ android:viewportHeight="30"
 
 and if you want to optimize it even further, change the `strokeWidth` to remove unnecessary precision, for example from `strokeWidth="0.498675"` to `strokeWidth=0.5"`. Look at the other device icons for examples.
 
+    
+#### Preferences
+    
+Preferences that are not specific to the user's device but are for the whole application are in `Prefs prefs = GBApplication.getPrefs();`. 
+    
+User\s device specific preferences - that is, each devices own preferences - go into `SharedPreferences prefs = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress());`
+
+One should try to re-use existing prefereces. When adding new preferences, these should be made generic so they can be re-used, rather then being vendor or device spedific, if it is not required. So for example `RGB color` settings can change color on a watch, led, fm transmitter or a wireless ear buds.   
+    
+    
 ### Complete rundown of steps of adding a feature
 
 The [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org/adding_battery_stats.html) blog post is a friendly documentation of the steps needed to add a new feature to Gadgetbridge and it touches on several important parts - adding a new database table, hooking up device bluetooth events, storing data, adding a chart screen and so on.
