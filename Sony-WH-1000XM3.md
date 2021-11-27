@@ -3,7 +3,7 @@ gitea: none
 include_toc: true
 ---
 
-## Sony WH-100XM3
+## Sony WH-1000XM3
 
 Support for the WH-1000XM3 ANC headphones from Sony.
 
