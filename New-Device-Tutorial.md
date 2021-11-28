@@ -624,23 +624,23 @@ That's it!
 
 If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
 
-## Part 5: Per-Device settings
+## Part 5: Per-user-device settings
 
-Historically Gadgetbridge had device type specific settings, which were
+Historically Gadgetbridge had `device type` specific settings, which were
 submenus in the global Settings activity. While there are still some
 submenus like "Pebble" or "Mi Band/Amazfit" those are considered deprecated
-and new devices should implement settings by relying on the "per-device"
+and new devices should implement settings by relying on the `per-user-device`
 settings "framework" which Gadgetbridge provides. Using the framework will
 make a "settings" icon visible inside the device card in the Gadgetbridge
-main screen.
+main screen. Consider [these recommendations](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Developer-Documentation#preferences) when adding new settings.
 
-There are multiple reasons why we are switching to per-device settings:
+There are multiple reasons why we are switching to per-user-device settings:
 
 1) A growing list of devices that are supported let the menu grow and it was
 already  cluttered while most of the devices listed are completely
 uninteresting to users who only uses one single devie
 
-2) Per-device settings allows to configure devices of the same type in a
+2) Per-user-device settings allows to configure devices of the same type in a
 different way, this is even necessary for paring keys that some newer
 devices require to be obtained before using Gadgetbridge.
 
