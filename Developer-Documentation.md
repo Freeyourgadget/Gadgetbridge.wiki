@@ -131,9 +131,9 @@ and if you want to optimize it even further, change the `strokeWidth` to remove 
     
 Preferences that are not specific to the user's device but are for the whole application are in `Prefs prefs = GBApplication.getPrefs();`. 
     
-User\s device specific preferences - that is, each devices own preferences - go into `SharedPreferences prefs = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress());`
+User's device specific preferences - that is, each devices own preferences - go into `SharedPreferences prefs = GBApplication.getDeviceSpecificSharedPrefs(gbDevice.getAddress());`
 
-One should try to re-use existing prefereces. When adding new preferences, these should be made generic so they can be re-used, rather then being vendor or device spedific, if it is not required. So for example `RGB color` settings can change color on a watch, led, fm transmitter or a wireless ear buds.   
+One should try to re-use existing preferences. When adding new preferences, these should be made generic so they can be re-used, rather then being vendor or device specific, if it is not required. So for example `RGB color` settings can change color on a watch, led, fm transmitter or a wireless ear buds.   
     
     
 ### Complete rundown of steps of adding a feature
