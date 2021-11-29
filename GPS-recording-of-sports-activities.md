@@ -27,6 +27,8 @@ Here are examples of two nice apps that do sports tracking:
 
 **See full manual of [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps) on how to set this up.**
 
+Some notes on [viewing GPS data](Sports-Activities-Workouts#view-gpx-data)
+
 ### Heart rate
 
 You can use the [Bluetooth Heart rate sensor sharing to another
