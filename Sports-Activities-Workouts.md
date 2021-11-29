@@ -6,7 +6,7 @@ include_toc: true
 ## Sports Activities
 
 Some devices (MiBands, Amazfit...) can record "workouts" ("activities", "trainings"...).
-You must start the recording on the watch/band via the Training/Activity menu. These can then be synchronized with Gadgetbridge. If you do not synchronize these activities for a long time, the device migh stop being able to record more data and will thos "Your data is full" message (or a similar one).
+To create these recorded activities, you must start the recording on the watch/band via the Training/Activity menu. These can then be synchronized with Gadgetbridge. If you do not synchronize these activities for a long time, the device migh stop being able to record more data and will thos "Your data is full" message (or a similar one).
 
 Use the running man icon <img src="images/workouts/icon_running.png"
 alt="running man icon" width="20"> in the device card to open the Sports
@@ -203,3 +203,9 @@ You can view the GPX file with for example these FLOSS applications:
 is currently being stored in Gadgetbridge. Also, interpreting the data is a
 challenge, if you spot an issue, try to figure out what the correct
 representation might be and please report.
+
+## Other related articles
+
+- [[GPS recording of sports activities]]
+- [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps)
+
