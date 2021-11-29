@@ -13,9 +13,9 @@ Pairing establishing a connection between two Bluetooth devices. It can be a com
 
 ### Extra pairing settings
 
-In the Settings, there are few options that are related to pairing. If your scan never finishes, seems to cause Gadgetbridge to freeze and become non responsive, check the `Disable new BLE scanning`.
+In the Settings, there are few options that are related to pairing. If your scan never finishes and seems to cause Gadgetbridge to freeze and become non responsive, check the `Disable new BLE scanning`.
 
-On Android 10 and up, to make sure that Gadgetbridge has the possibility to use "Find phone" and so one, you should check the `Companion Device Pairing`, see more details about [Companion Device pairing](#companion-device-pairing).
+On Android 8.0 (API level 26) and higher, to make sure that Gadgetbridge has the possibility to use "Find phone" and so on you should check the `Companion Device Pairing`, see more details about [Companion Device pairing](#companion-device-pairing).
 
 
 ## [[Pairing types and Auth Key]]
