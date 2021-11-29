@@ -1,6 +1,22 @@
 ## Pairing
 
+Read this whole info to the end. These instructions are known to work but not following the steps exactly will cause issues.
+
 Pairing establishing a connection between two Bluetooth devices. It can be a complex process and the type of pairing can determine what possibilities are given to the connected device during day-to-day operation.
+
+
+### Preparations and simple steps
+
+- unpair the band/watch from your phone's bluetooth
+- if you are pairing MiBand/Amazfit device, read the [below](#huami-server-pairing)
+- add the device to Gadgetbridge by using the `Add new device` Plus button.
+
+### Extra pairing settings
+
+In the Settings, there are few options that are related to pairing. If your scan never finishes, seems to cause Gadgetbridge to freeze and become non responsive, check the `Disable new BLE scanning`.
+
+On Android 10 and up, to make sure that Gadgetbridge has the possibility to use "Find phone" and so one, you should check the `Companion Device Pairing`, see more details [here](#companion-device-pairing).
+
 
 ## [[Pairing types and Auth Key]]
 
@@ -8,7 +24,7 @@ This describes types of pairing and how Gadgetbridge uses an auth key as a secre
 
 ## [[Huami Server Pairing]]
 
-Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certain version of their firmware require server based pairing. For example Mi Band 3 does not require this. Mi Band 4 and Mi Band 5 do require this. This means that for devices that require server base pairing you absolutely must use the original MiFit, Amzfit, Zepp or other official app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Read more [here](Huami-Server-Pairing).
+Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certain version of their firmware require server based pairing. For example Mi Band 3 does not require this. Mi Band 4 and Mi Band 5 do require this. This means that for devices that require server base pairing you absolutely must use the original MiFit, Amzfit, Zepp or other official app to make the very first, initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Read more [here](Huami-Server-Pairing).
 
 ## [[Companion Device pairing]]
 
