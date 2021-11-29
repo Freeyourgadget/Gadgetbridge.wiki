@@ -3,41 +3,10 @@ gitea: none
 include_toc: true
 ---
 
-Gadgetbridge allows export of Sports Activities (workouts) recorded with the
-Amazfit Bip (and maybe few other bands - MB3 has also been tested and works).
-Many workout types are supported and for outside activities (like Walking,
-Running, Cycling, ...) that contain GPS data ([if the band/watch supports
-that](#gps-data)), a GPX file can be exported to your phone or shared with
-another Android application. The GPX file also contains Heart Rate data, if it
-was recorded.
-
-**If you have activities synced before August 2020 showing only date
-information + GPX and if these activities are still on the device, you can
-re-fetch them to get more information, thanks to new parsing implemented in
-August 2020. See details [here](#sports-activity-data-synchronization).**
-
-## GPS data
-
-Gadgetbridge does not provide GPS data for activity tracking. If you think it
-does provide GPS because Location permission is required, it is not correct.
-Location permission is required for Bluetooth scanning, because on Android this
-is considered as a possible way to reveal information about the user's
-location, please see the explanation
-[here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
-
-So if the band/watch does not have it's own GPS, the recorded Activity will not
-have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
-recorded with their "Workout" or "Sports" recorded activities, but you can use
-external sports tracking app and some [dedicated
-features](GPS-recording-of-sports-activities) of Gadgetbridge and the link the GPX to your Sports Activity, see details below.
-
-
-Some watches that [do have
-GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for
-example the [[Amazfit Bip]] and they do contain GPS track in the recorded
-Sports activities.
-
 ## Sports Activities
+
+Some devices (MiBands, Amazfit...) can record "workouts" ("activities", "trainings"...).
+You must start the recording on the watch/band via the Training/Activity menu. These can then be synchronized with Gadgetbridge. If you do not synchronize these activities for a long time, the device migh stop being able to record more data and will thos "Your data is full" message (or a similar one).
 
 Use the running man icon <img src="images/workouts/icon_running.png"
 alt="running man icon" width="20"> in the device card to open the Sports
@@ -45,8 +14,9 @@ Activities page:
 
 <img src="images/workouts/device_menu.jpg" alt="device menu" width="200">
 
-## Sports Activities page Here you can synchronize activities from the device,
-view them and also delete.
+## Sports Activities page 
+
+Here you can synchronize activities from the device, view them and also delete.
 
 <img src="images/workouts/syncing.jpg" alt="activities list" width="200">
 
@@ -114,7 +84,32 @@ src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
 <img src="images/workouts/label.jpg" alt="edit name" width="200">
 
+
+## GPS data
+
+Gadgetbridge does not provide GPS data for activity tracking. If you think it
+does provide GPS because Location permission is required, it is not correct.
+Location permission is required for Bluetooth scanning, because on Android this
+is considered as a possible way to reveal information about the user's
+location, please see the explanation
+[here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
+
+So if the band/watch does not have it's own GPS, the recorded Activity will not
+have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
+recorded with their "Workout" or "Sports" recorded activities, but you can use
+external sports tracking app and some [dedicated
+features](GPS-recording-of-sports-activities) of Gadgetbridge and the link the GPX to your Sports Activity, see details below.
+
+
+Some watches that [do have
+GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for
+example the [[Amazfit Bip]] and they do contain GPS track in the recorded
+Sports activities.
+
+
 ## GPX files
+
+Activity which contain GPS track can export this GPS data in the form of [GPX file](https://www.topografix.com/gpx.asp).
 
 GPX files can be found in in the `files` [folder](Data-Export-Import-Merging-Processing#export-import-folder)
 `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files.
