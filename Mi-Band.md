@@ -11,6 +11,7 @@ Gadgetbridge has support for the following watches from the Huami/Mi Band family
 - [[Mi Band 5]]
 - [[Amazfit-Bip]]
 - [[Amazfit Bip Lite]]
+- [[Amazfit Bip S]]
 - [[Amazfit-Cor]]
 - [[Amazfit-Cor-2]]
 - [[Amazfit-GTR]]
