@@ -2,7 +2,7 @@
 
 Contents
 * [[Notifications]]
-* [[[Pairing]]
+* [[Pairing]]
 * [aGPS data for GPS chip](HUAMI-GPS)
 * [Alarms](Huami-Alarms)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
