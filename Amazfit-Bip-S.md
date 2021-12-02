@@ -13,7 +13,6 @@ Contents
 * [Custom watchface](Watchfaces)
 * [Heartrate measurement](Huami-Heartrate-measurement)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
-* [Button Actions](Huami-Button-Actions)
 * [Device Actions](Huami-Device-Actions)
 * [Sleep Detection](Huami-Deep-Sleep-Detection)
 
@@ -25,6 +24,7 @@ The Amazfit Bip S is an improved Version of the original Amazfit Bip. It has a f
 - Many more activities supported
     - including swimming
 - 5ATM water resistance
+- Bluetooth 5.0
 - (probably more)
 
 There are a few protocol changes in comparison to the original Bip, and support in Gadgetbridge is not yet on par with the original Amazfit Bip. Make sure to always use the latest Gadgetbridge release. Bip S is working mostly in the same way regular [Amazfit Bip](Amazfit-Bip) does, so please also refer to it's wiki page.
