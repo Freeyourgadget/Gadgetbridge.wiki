@@ -1,4 +1,4 @@
-# Fossil Hybrid HR
+# Fossil / Skagen Hybrid HR
 
 ## About the device
 
