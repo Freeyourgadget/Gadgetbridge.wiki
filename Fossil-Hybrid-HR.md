@@ -2,7 +2,8 @@
 
 ## About the device
 
-The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery. 
+The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
+The same device is also sold with slightly different cases under the Skagen brand.
 
 ### Feature support matrix
 | Feature                 | Supported | Notes |
