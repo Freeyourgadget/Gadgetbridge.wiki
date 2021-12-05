@@ -81,7 +81,7 @@
  - [Data Export, Import and Processing](Data-Export-Import-Merging-Processing)
  - [[Multiple devices]]
  - [When will a new release appear on f-droid](When-will-a-new-release-appear-on-f-droid)
- - [[SMS notifications are lost somewhere]]
- - [[Incoming call notification on Lineage OS]]
+ - [SMS notifications are lost somewhere](Notifications#sms-notifications-are-lost-somewhere)
+ - [Incoming call notification on Lineage OS](Notifications#incoming-call-notification-on-lineage-os)
  - [[Failed to start background service]]
  
