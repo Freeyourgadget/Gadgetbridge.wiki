@@ -22,8 +22,6 @@ Support for the original Galaxy Buds (2019).
 
 ## Galaxy Buds Live
 
-Note: not released yet
-
 <img src="images/galaxy_buds_live.jpg" alt="galaxy buds live" width="200">
 
 ### Supported features
