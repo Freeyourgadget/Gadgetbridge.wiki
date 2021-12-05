@@ -1,3 +1,8 @@
+---
+gitea: none
+include_toc: true
+---
+
 Gadgetbridge offers wide notifications possibilities and settings. Some are global, some might be device specific.
 
 ### Persistent notification in Notifications drawer
@@ -13,6 +18,38 @@ For the most time, this is actually required, to ensure that Gadgetbridge keeps 
 The Settings menu has several items allow to tweak the notifications as required, for example choose whether incoming calls should be signalled to your Gadget, choose when incoming SMS should cause notifications on your Gadget: always, only when your Android device’s screen is off, never... You can also set Minimum time between notifications etc.
 
 <img src=images/notifications/settings_menu.jpg width=200>
+
+### SMS notifications are lost somewhere
+
+#### Problem
+
+You are using alternative SMS app (like Silence or Signal). Stock one is present and not disabled, but the alternative one is set up to be default.
+All notifications but SMS are shown. Log says that *Gadgetbridge* is `Ignoring notification, is a system event`
+
+#### Solution
+
+You have to disable SMS support in Gadgetbridge settings to fix your problem (change it to *Never*).
+
+The reason is that we blacklist alternative SMS Apps in the generic notification receiver since it would otherwise result in double notifications (one picked up from the Android SMS receiver, and one picked up from the actual notification)
+
+In case the SMS is encrypted, it would not make sense to use the SMS receiver, but only the notification receiver which already contains the decrypted content.
+
+### Incoming call notification on Lineage OS
+
+#### Problem
+
+Using Gadgetbridge under Lineage OS could prevent the notification of incoming
+calls on your Amazfit Bip due to settings in the "privacy guard" of Lineage OS.
+
+#### Solution
+
+Go to "Option" -> "Security" -> "Trust".
+Touch the "More Options Icon" and than "Advanced".
+Search for Gadgetbridge and click on it.
+Set the reading of call log history to "Allowed"
+
+see https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1477
+
 
 ### Device specific notification settings
 
