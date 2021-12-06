@@ -16,3 +16,8 @@ If you get a "Update the app to latest version" message on the band, make sure t
 <img src=images/mb6_device_settings.jpg width=200>
 
 <img src=images/mb6_new_auth_protocol.jpg width=200>
+
+If you are pairing the device for the first time, you can get to the Setting screen by long press on the device in the Discovery screen:
+
+<img src="images/pairing/pairing-huami.jpg" alt="pairing huami" width="350"/>
+

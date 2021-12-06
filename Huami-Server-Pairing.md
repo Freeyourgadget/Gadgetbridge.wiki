@@ -8,6 +8,17 @@
 
 New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use the original MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Mi Band 5**, **Mi Band 6**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
 
+### tldr; Entering the pairing key
+
+1. obtain the key
+2. after scanning, long press the device in the Discovery screen
+3. enter the key to the `Auth Key`
+
+<img src="images/pairing/pairing-huami.jpg" alt="pairing huami" width="350"/>
+
+<img src="images/pairing/auth-key.jpg" alt="auth key" width="350"/>
+
+
 ### Requirements
 
 To set up your band/watch with Gadgetbridge you need Gadgetbridge > 0.35.0 and a unique key for your band. There are several ways to obtain the key.
