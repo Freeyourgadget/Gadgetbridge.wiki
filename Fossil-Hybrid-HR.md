@@ -47,6 +47,8 @@ Notes:
 * When upgrading through Gadgetbridge features seem to break, this does not seem to be the case when upgrading through the official app
     *  From 1.0.2.18 menu items vanish (music control, stop watch, etc), setting button functions break, so most features are inaccessible, this is because watchapps are now seperate and are only installed through the official app. There is a way to flash them with Gadgetbridge but we cannot re-distribute them.
 * To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge
+    * Note that it's not yet possible to configure automatic workout detection using Gadgetbridge. So you may want to adjust those settings to your liking in the original app before making the switch.
+* It's possible to switch back and forth between the original app and Gadgetbridge if required for some reason. However the watches' secret key may change if you re-pair it with the official app, so you may need to repeat the key extraction process described below after switching back and forth.
 
 ## Obtaining the neccessary secret key
 
