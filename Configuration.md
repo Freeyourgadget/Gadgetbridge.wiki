@@ -71,6 +71,7 @@ Most of the items here are pretty much self explaining. Nevertheless, I'll menti
   * **Alarms to reserve for upcoming events:** Mi Band/Amazfit have a limit of three alarms that can be configured. They will alert you even when the band is not connected to your mobile, e.g. in order to wake you up. Press the Mi Band/Amazfit items in the main screen to configure alarms. This setting tells Gadgetbridge how many alarms shall be reserved for reminders of calendar events. These will not be user configurable then.
   * **Use Heartrate Sensor to improve sleep:** Only for Mi Band 1S at the moment. When this is selected Gadgetbridge will make use of the Heartrate sensor to better detect when you are sleeping. 
   * **Device time offset in hours (for detecting sleep of shift workers):** The Mi Band device currently records sleep only if it happens after 10pm and before 7am. The offset is used to trick the device to record sleep in non-standard hours. If you usually sleep, say, from 6am to 2pm, set the shift to -8, so at 6am the device thinks it's still 10pm of the day before.
+  * **Display items:** Configures the watch menu list. Please notice that there is a maximum of 16 items per menu. So if you want to configure all apps these have to be distributed between the main and "More" menu.
 * **Vibration settings**
   * Each setting here allows you to set a different vibration pattern for each type of notification.
 * **Developer options**
