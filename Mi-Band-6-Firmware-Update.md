@@ -30,3 +30,4 @@ fw ver   | tested | res ver | fw-md5 | res-md5 | Notes
 1.0.3.22 | yes    | 44      | `4f466a7e6f887d37ad6306b21fab6756` | `af7c521b9e7bd585f73a819f810590fa` |
 1.0.4.38 | yes    | 52      | `e634d14ed3a945e447342cacd7facb24` | `92fb9a6400381695d9bc62c199bfaeb3` | Use Gadgetbridge 0.60.0 or newer.
 1.0.5.24 | yes    | 56      | `8dca34fbefb393bb162958891f42cf78` | `de45a4c45e8e3590b6fb3fcb990bc27a` |
+1.0.6.10 | yes    | 59      | `110dcd20af531f7bdbedb36eab73e03a` | `22d80a32ac8472e3768027a9ceb35e59` |
