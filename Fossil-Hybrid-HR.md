@@ -95,7 +95,7 @@ https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_andro
 
 Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. I, for instance, use the authenticator to authenticate my Fossil HR against the Fossil servers.
 
-https://github.com/dakhnod/FossilHRAuthenticator
+https://github.com/dakhnod/WatchAuthenticator
 
 
 ## Using Gadgetbridge
