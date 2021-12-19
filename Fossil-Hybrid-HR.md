@@ -1,5 +1,7 @@
 # Fossil / Skagen Hybrid HR
 
+The work on Fossil Hybrid HR support in Gadgetbridge is ongoing and while the device is quite usable, it is useful if you are a developer who is able to help and contribute.
+
 ## About the device
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
