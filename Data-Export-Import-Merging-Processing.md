@@ -227,23 +227,48 @@ select
 ```
 
 
-#### Merge data from old Gadgetbridge export into another **device**
+#### Merge activity data from old Gadgetbridge export into another **device**
 
-You can merge data from previous export (for example another Xiaomi device)
-into new one by opening your current export and inserting all data from an
-older file:
+You can merge activity data from previous export (for example another Xiaomi device, 
+after device reset, which often changes device's MAC address...) 
+into a new device by opening your current export and inserting all data from an
+older file.
 
-Make fresh new export as per [Data export](#data-export) and open it in sqlite3:
+**Import old data:**
+
+Make fresh new export as per [Data export](#data-export) and open it in sqlite3, presuming that the file name is Gadgetbridge:
 
 `sqlite3 Gadgetbridge`
 
-Open older file with previous data in this sqlite3 instance:
+Open older file with previous data in this sqlite3 instance, presuming that the previous data file name is Gadgetbridge_old:
 
 `ATTACH 'Gadgetbridge_old' as old;`
 
-Insert old data into fresh backup:
+Insert old activity data (steps, sleep) into fresh backup:
 
 `insert into MI_BAND_ACTIVITY_SAMPLE SELECT * from old.MI_BAND_ACTIVITY_SAMPLE;`
+
+You can do the same with recorded workouts data:
+
+`insert into BASE_ACTIVITY_SUMMARY SELECT * from old.BASE_ACTIVITY_SUMMARY;`
+
+**Merging the data:**
+
+Do note, that devices inside Gadgetbridge database have a unique device id so
+if you want to "merge" the data into the same device, you need to change the device id for
+all the data to the ID of the "new" device.
+
+**List all devices (and their ids):**
+
+`select * from  device;`
+
+Check which device is the new one (by looking at their HW address or by the alias). IDs are just numbers, like `1`, `2`, `3`... Note the "new" device id. 
+
+Now change the device id, for example if the device id is a number `2`:
+
+`update MI_BAND_ACTIVITY_SAMPLE set device_id=2;`
+
+`update BASE_ACTIVITY_SUMMARY set device_id=2;`
 
 Close sqlite3, make sure to put this fresh Gadgetbridge file back into
 /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/
