@@ -252,6 +252,19 @@ You can do the same with recorded workouts data:
 
 `insert into BASE_ACTIVITY_SUMMARY SELECT * from old.BASE_ACTIVITY_SUMMARY;`
 
+If you get duplicate `_id` column errors during this step, use something like this (see https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2519):
+
+
+```
+select max(_id) from old.BASE_ACTIVITY_SUMMARY;
+```
+
+```
+update BASE_ACTIVITY_SUMMARY set _id = _id + <PREVIOUS NUMBER>
+```
+
+
+
 **Merging the data:**
 
 Do note, that devices inside Gadgetbridge database have a unique device id so
