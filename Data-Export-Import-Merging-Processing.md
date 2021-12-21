@@ -1,18 +1,7 @@
-#### Contents
-
-* [Data Backup](#backup-your-data)
-* [Data export](#data-export)
-* [Data import](#data-import)
-* [Export/Import folder](#export-import-folder)
-* [Accessing the Export/Import folder](#accessing-the-export-import-folder)
-* [Database AutoExport](#database-autoexport)
-* Data processing
-    * [SQL snippets](#sql-snippets)
-    * [Python snippets](#python-snippets)
-    * [Import data from MiFit](#import-data-from-mifit)
-* [View data in external applications](#view-data-in-external-applications)
-* [Integrate with self-hostable fitness tracking service](#integrate-with-self-hostable-fitness-tracking-service)
-* [Understanding of the activity data](#understanding-of-the-activity-data)
+---
+gitea: none
+include_toc: true
+---
 
 ### Data Management
 
