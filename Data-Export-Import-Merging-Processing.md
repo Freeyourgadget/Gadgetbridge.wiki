@@ -234,6 +234,11 @@ after device reset, which often changes device's MAC address...)
 into a new device by opening your current export and inserting all data from an
 older file.
 
+NOTE: these descriptions presume that you have one device and are perhaps migrating to a new
+one or something. If you have multiple devices, you will probably want to limit some of the 
+`update` sql command with `where device_is = xxx` (where the xxx is the desired device_id).
+
+
 **Import old data:**
 
 Make fresh new export as per [Data export](#data-export) and open it in sqlite3, presuming that the file name is Gadgetbridge:
@@ -252,24 +257,16 @@ You can do the same with recorded workouts data:
 
 `insert into BASE_ACTIVITY_SUMMARY SELECT * from old.BASE_ACTIVITY_SUMMARY;`
 
-If you get duplicate `_id` column errors during this step, use something like this (see https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2519):
 
+**Caviats**
 
-```
-select max(_id) from old.BASE_ACTIVITY_SUMMARY;
-```
+Device id:
 
-```
-update BASE_ACTIVITY_SUMMARY set _id = _id + <PREVIOUS NUMBER>
-```
-
-
-
-**Merging the data:**
-
-Do note, that devices inside Gadgetbridge database have a unique device id so
-if you want to "merge" the data into the same device, you need to change the device id for
+Devices inside Gadgetbridge database have a unique device id so if you want to "merge" the 
+data into the same new device, you need to change the device id for
 all the data to the ID of the "new" device.
+
+This can be done after you inserted old data into new database as indicated above.
 
 **List all devices (and their ids):**
 
@@ -277,11 +274,39 @@ all the data to the ID of the "new" device.
 
 Check which device is the new one (by looking at their HW address or by the alias). IDs are just numbers, like `1`, `2`, `3`... Note the "new" device id. 
 
-Now change the device id, for example if the device id is a number `2`:
+Now change the device id for all the rows in the database, for example if the new device id is a number `2`:
 
 `update MI_BAND_ACTIVITY_SAMPLE set device_id=2;`
 
 `update BASE_ACTIVITY_SUMMARY set device_id=2;`
+
+If you have multiple devices, you will probably only want to update record of the old device... you can therefore
+limit the update in this way: `update BASE_ACTIVITY_SUMMARY set device_id=2 where device_id =1 ;` (where 1 was the old device).
+
+Base activity id:
+
+Base activities (workouts) have a sequential id in the Gadgetbridge database so if you are to merge
+some old data and new data, you need to make sure that you correctly increment the id as well, otherwhise you will get a duplicate id error.
+
+This you need to do on the new data before you can insert old data into new database:
+
+```
+select max(_id) from old.BASE_ACTIVITY_SUMMARY;
+```
+
+This gives you the id of the last activity, lets call it `xxx`,
+
+Now you add (as in addition) this value to all the current ids in the base activity summary:
+
+
+```
+update BASE_ACTIVITY_SUMMARY set _id = _id + xxx;
+```
+
+Now you can insert the old records into the new database, without errors:
+
+`insert into BASE_ACTIVITY_SUMMARY SELECT * from old.BASE_ACTIVITY_SUMMARY;`
+
 
 Close sqlite3, make sure to put this fresh Gadgetbridge file back into
 /storage/emulated/0/Android/data/nodomain.freeyourgadget.gadgetbridge/files/
