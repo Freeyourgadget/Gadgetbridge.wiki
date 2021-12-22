@@ -1,3 +1,8 @@
+---
+gitea: none
+include_toc: true
+---
+
 # Log File Contents
 
 Please keep in mind Gadgetbridge log files may contain **lots of personal information**, including but not limited to health data, unique identifiers (such as a device MAC address), music preferences, etc. Consider editing the file and removing this information before sending the file to a public issue report.
@@ -27,7 +32,7 @@ See [here](https://stackoverflow.com/questions/28445552/bluetooth-hci-snoop-log-
 While the above explanations are correct, getting the bt_snoop easily is a critical skill and should be as fast as possible. Pulling data with `adb bugreport`, extracting the bt_snoop or even generating it with `pybtsnooz.py` takes a very long time and can often result in files which actually do not contain required data. Getting the bt_snoop is super easy on a rooted phone or an open ROM, like LOS, which actually provides rooted adb access directly (no installation of super su needed) in the Developer options in settings:
 
 - enable Developer options
-- enable Android debugging
+- enable Bluetooth HCI snoop log
 - enable Rooted debugging
 - enable root adb with `adb root` on the computer
 - get the log with `adb pull /data/misc/bluetooth/logs/btsnoop_hci.log btsnoop.log`
@@ -38,6 +43,18 @@ To reset the log, simple erase it on the phone
 - disable/enable bluetooth and then pull a new log
 
 
+# Getting live bt_snoop data with Wireshark
+
+Wireshark has support for live bt_snoop capture. This seems to work even on phones without root or adb root. Make first sure that bt_snoop logging is enabled:
+
+- enable Developer options
+- enable Bluetooth HCI snoop log
+- Connect the phone with your computer over USB cable
+- start Wireshark and in the menu → Capture, select Refresh interfaces
+- select the newly visible Android Bluetooth Btsnoop
+- profit :)
+
+Image of the Capture Btsnoop interface:
 
 
 
