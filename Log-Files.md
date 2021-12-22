@@ -56,5 +56,4 @@ Wireshark has support for live bt_snoop capture. This seems to work even on phon
 
 Image of the Capture Btsnoop interface:
 
-
-
+<a href="images/bt_snooping/btsnoop_wireshark.png"><img src="images/bt_snooping/btsnoop_wireshark.png" width="200"></a>
