@@ -29,6 +29,20 @@ container # cd /src
 
 This mounts the current directory into the container under `/src` and then allows to build and install the results (see below).
 
+## Codium (Visual Studio Code)
+
+This has limitations but can be a way to develop too. You need to install Codium (i do not think you would go for the VSCode with telemetry...).
+
+Required plugins that must be installed:
+
+- Android by adelphes ( https://open-vsx.org/extension/adelphes/android-dev-ext ), this provides the build/debug/logcat functions.
+- Language Support for Java(TM) by Red Hat ( https://open-vsx.org/vscode/item?itemName=redhat.java ), provides the code navigation with F12.
+
+Follow this article to create a Launch config: https://www.linkedin.com/pulse/building-android-apps-using-microsofts-vs-code-instead-saamer-mansoor/ , make sure when Opening a folder to open the actuall root of the project, not the ./app as suggested in the article.
+
+- for debugging, open the Logcat console by Ctrl+Shift+P → Android: View Logcat.
+
+
 ## Getting the code
 ```
 git clone https://codeberg.org/Freeyourgadget/Gadgetbridge.git
