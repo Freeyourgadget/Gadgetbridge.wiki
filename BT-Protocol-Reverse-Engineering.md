@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 # Reverse Engineering Bluetooth Communication
 This should give some ideas and hints how to decode the bluetooth protocol used by a gadget.
 
