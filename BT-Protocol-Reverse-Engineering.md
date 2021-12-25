@@ -77,6 +77,11 @@ Image of the Capture Btsnoop interface:
 
 <a href="raw/images/bt_snooping/btsnoop_wireshark.png"><img src="images/bt_snooping/btsnoop_wireshark.png" height="200"></a>
 
+
+## Wireshard dissectors
+
+Wireshark offers the possibility to define dissectors which can highlight some data, filter them, calculate them, for further analysis. See some [examples of dissectors here](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools).
+
 # Working with the data
 
 ## Collecting Basic Information
@@ -84,7 +89,7 @@ By using a BLE scanner (listed above), basic information like BT MAC address, su
 
 ## Analyze Logs, generic approach
 
-Now that we have the log we can feed wireshark.
+Now that we have the log we can use wireshark to read and analyze the data.
 
 1. Open the btsnoop_hci.log you just pulled with wireshark
 2. It is a good idea to see timestamp of the packets, you can do this by right clicking on the columns and enabling Time. Then, in the menu → Edit → Preferences → Appearance → Columns → Time → double click on the Type and choose the required time format, typically one of the UTC (UTC date, as YYYY....).
