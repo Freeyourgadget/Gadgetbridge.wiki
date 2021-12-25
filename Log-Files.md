@@ -3,6 +3,8 @@ gitea: none
 include_toc: true
 ---
 
+This article is about application logging in Android which consists of dumps a log of system messages, including stack traces when the device throws an error and messages that have been written by the application. These can be retrieved via [logcat](https://developer.android.com/studio/command-line/logcat.html#startingLogcat). Gadgetbridge also provides a way to save the application log into a file, which can then be read.
+
 # Log File Contents
 
 Please keep in mind Gadgetbridge log files may contain **lots of personal information**, including but not limited to health data, unique identifiers (such as a device MAC address), music preferences, etc. Consider editing the file and removing this information before sending the file to a public issue report.

@@ -2,7 +2,7 @@
 This should give some ideas and hints how to decode the bluetooth protocol used by a gadget.
 
 ## TODO
-Improve wrinting/information.
+Improve writing/information.
 Some pictures would be really nice to illustrate the procedure.
 
 ## Helpful Tools
@@ -17,13 +17,12 @@ Some pictures would be really nice to illustrate the procedure.
 - https://medium.com/@arunmag/my-journey-towards-reverse-engineering-a-smart-band-bluetooth-le-re-d1dea00e4de2
 - https://reverse-engineering-ble-devices.readthedocs.io/en/latest/index.html
 
+# Android's Bluetooth Logging (BT Snoop)
 
-## Part 1: Collecting Basic Information
-By using a BLE scanner (listed above), basic information like BT MAC address, supported GATT services and ATT layer communication can already be collected.
-
-## Part 2: Sniff Original Data Packets
 The most simple approach to "decode" the protocol would be sniffing packets sent by the original app.
 Android comes with a function to log all incoming and outgoing BT packets.
+
+In order to capture the Bluetooth traffic, open Android's "Settings" -> "Developer options" and check "Enable Bluetooth HCI snoop log". Then perform the action that you want to capture. After doing that, uncheck the option again.
 
 The logging process (on Android 10) requires the following steps:
 1. Enable developer options on your device
@@ -31,12 +30,56 @@ The logging process (on Android 10) requires the following steps:
 3. Enable Bluetooth HCI snoop log
 4. Toggle Bluetooth for logging to take effect
 5. Use original vendor app to connect to you your device, fire some commands
-6. Dump BT log by `adb shell dumpsys bluetooth_manager`
-7. Copy bugreport including BT log to PC `adb bugreport` or by `adb pull data/misc/bluetooth/logs/btsnoop_hci.log`  
-**Paths can vary depending on device / android version. adb needs to run as root (`adb root`) to access /data**
-8. Find the log in the .zip package if you choose the bugreport way 
 
-## Part 3: Analyze Logs, generic approach
+**Note**: On some devices/Android versions the Bluetooth snoop log might be stored in a different location (e.g. `/sdcard/Android/data/btsnoop_hci.log` for a Samsung Galaxy S5). If you cannot find the log file, you can find out the correct path with (ADB must be installed):
+
+`adb shell cat /etc/bluetooth/bt_stack.conf | grep BtSnoop`
+
+See [here](https://stackoverflow.com/questions/28445552/bluetooth-hci-snoop-log-not-generated#30352487) for further details.
+
+Alternatively, you can dump BT log by `adb shell dumpsys bluetooth_manager`:
+- Copy bugreport including BT log to PC `adb bugreport` or by `adb pull data/misc/bluetooth/logs/btsnoop_hci.log`  
+- **Paths can vary depending on device / android version. adb needs to run as root (`adb root`) to access /data**
+- Find the log in the .zip package if you choose the bugreport way 
+- You will find the logfile at `/sdcard/btsnoop_hci.log`.
+
+## Getting bt_snoop on LOS
+
+While the above explanations are correct, getting the bt_snoop easily is a critical skill and should be as fast as possible. Pulling data with `adb bugreport`, extracting the bt_snoop or even generating it with `pybtsnooz.py` takes a very long time and can often result in files which actually do not contain required data. Getting the bt_snoop is super easy on a rooted phone or an open ROM, like LOS, which actually provides rooted adb access directly (no installation of super su needed) in the Developer options in settings:
+
+- enable Developer options
+- enable Bluetooth HCI snoop log
+- enable Rooted debugging
+- enable root adb with `adb root` on the computer
+- get the log with `adb pull /data/misc/bluetooth/logs/btsnoop_hci.log btsnoop.log`
+
+To reset the log, simple erase it on the phone
+
+- `adb shell rm /data/misc/bluetooth/logs/btsnoop_hci.log`
+- disable/enable bluetooth and then pull a new log
+
+## Getting live bt_snoop data with Wireshark
+
+Wireshark has support for live bt_snoop capture. This seems to work even on phones without root or adb root. Make first sure that bt_snoop logging is enabled:
+
+- enable Developer options
+- enable Bluetooth HCI snoop log
+- Connect the phone with your computer over USB cable
+- start Wireshark and in the menu → Capture, select Refresh interfaces
+- select the newly visible Android Bluetooth Btsnoop
+- profit :)
+
+Image of the Capture Btsnoop interface:
+
+<a href="raw/images/bt_snooping/btsnoop_wireshark.png"><img src="images/bt_snooping/btsnoop_wireshark.png" height="200"></a>
+
+# Working with the data
+
+## Collecting Basic Information
+By using a BLE scanner (listed above), basic information like BT MAC address, supported GATT services and ATT layer communication can already be collected. Also, collect the bt_snoop data as per above.
+
+## Analyze Logs, generic approach
+
 Now that we have the log we can feed wireshark.
 
 1. Open the btsnoop_hci.log you just pulled with wireshark
@@ -46,10 +89,9 @@ Now that we have the log we can feed wireshark.
 5. Once found a simple command and its associated packet you can use it as "marker". Make use of the packet colorization function and set up a rule for this marker packet. (e.g. `btatt contains ab:00:00:00:01:02:07:01`).
 6. Fire a couple marker commands, then a command you want to know the packet for and afterwards some marker commands again. By varying the amount of markers you can easily differentiate between the different unknown commands.
 
-
 Once you found the first functions and its associated command bytes it makes to check the existing Gadgetbridge sources. It's really likely someone already uses this protocol (Or at least a similar version). That can make things a lot easier.
 
-## Part 4: Following the data
+## Following the data
 
 1. In Wireshark, set a filter to `btatt`, to only see the data flow and not all other stuff
 2. Find the place, where the phone did some action, to set something on the device (or the other way)
@@ -64,7 +106,7 @@ Bluetooth Attribute Protocol
 
 4. This gives you the characteristics and the data value.
 
-## Part 5: Isolate parts of the captured data
+## Isolate parts of the captured data
 
 In order to analyze data capture it is useful to isolate specific portion of the snoop. Here is one of the ways to do this. Basic capturing and exporting knowledge as describe above is presumed.
 
@@ -75,8 +117,3 @@ In order to analyze data capture it is useful to isolate specific portion of the
 5. Export only these lines via wireshark `menu` → `Export specific packets` → Choose `Export as Symbian OS btsnoop`, `Selected packets only`
 
 This now gives you only the performed action captured as bt_snoop. It seems, that MAC addresses are now reset to 00:00. This is not a bad thing in order to be able to share it.
-
-
-
-
-
