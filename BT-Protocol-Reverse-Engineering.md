@@ -15,7 +15,7 @@ Some pictures would be really nice to illustrate the procedure.
 - [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox) ([on Play Store](https://play.google.com/store/apps/details?id=no.nordicsemi.android.nrftoolbox&hl=en&gl=US))
 - [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile)
 - [Wireshark](https://www.wireshark.org/) *Network protocol analyzer*
-- [Frida](https://frida.re/docs/android/) Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers. Do note, that in order to know what functions to hook into, you need to list them first. See [this proof of concept code](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/src/branch/main/fitpro/frida) which is doing exactly that. Other way would be de-compiling the original app APK which [might not be legal](https://stackoverflow.com/questions/9674557/is-it-legal-to-decompile-an-apk-and-use-part-of-its-code-in-your-app) and thus is not advice-able.
+- [Frida](https://frida.re/docs/android/) Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers. Do note, that in order to know what functions to hook into, you need to list them first. See [this proof of concept code](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/src/branch/main/fitpro/frida) which is doing exactly that. Other way would be de-compiling the original app APK which [might not be legal](https://stackoverflow.com/questions/9674557/is-it-legal-to-decompile-an-apk-and-use-part-of-its-code-in-your-app) and thus is not adviceable.
 
 ## Helpful articles
 - https://www.instructables.com/Reading-Values-From-a-BLE-Device-Using-CSR1010-and/
