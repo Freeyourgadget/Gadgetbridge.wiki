@@ -53,7 +53,6 @@
      - [Casio GBD-200](Casio-GBX-100%2FGBD-200)
  - [[Fossil Hybrid HR]]
  - [[FitPro]]
- - [[iTag]]
  - [[SMA]]
 
 **Wireless Earbuds**
@@ -61,6 +60,12 @@
  - [[Nothing Ear (1)]]
  - [[Sony WH-1000XM3]]
 
+**Others**
+- [[iTag]] Keyring trackers
+- [[UM25]] USB Voltage meter
+- [[VESC]] BLDC controller VESC
+- [[Roidmi]] Roidmi/Mojietu FM Transmitters
+- [[Vibratissimo]] Private toy
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
 
