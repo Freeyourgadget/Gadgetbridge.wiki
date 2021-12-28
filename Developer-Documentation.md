@@ -18,7 +18,7 @@ You need to install
 
 On Ubuntu, you can use following commands (java 9 seems broken, please use java 8)
 ```
-sudo apt-get install openjdk-8-jdk git adb
+sudo apt-get install openjdk-11-jdk git adb
 ```
 
 ## Docker
