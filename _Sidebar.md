@@ -62,9 +62,10 @@
 
 **Others**
 - [[iTag]] Keyring trackers
+- [[Nut]] Keyring trackers
 - [[UM25]] USB Voltage meter
 - [[VESC]] BLDC controller VESC
-- [[Roidmi]] Roidmi/Mojietu FM Transmitters
+- [[Roidmi]] Roidmi/Mojietu FM Trans.
 - [[Vibratissimo]] Private toy
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
