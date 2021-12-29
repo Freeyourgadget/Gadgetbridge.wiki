@@ -11,6 +11,11 @@ There are multiple ways to get Gadgetbridge:
 
 * There is an unofficial, unsupported version at [Google Play](https://play.google.com/store/apps/details?id=ee.aegrel.gadgetbridge) and we **discourage anyone from using it**. It is not endorsed by the core team. This app might not be the latest version and we cannot guarantee that the source code is unmodified. Please see issue [#480](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/480) for some background, discussion and explanation of why the developers of Gadgetbridge will not publish on the Play Store.
 
+
+### Conflict with Pebble apps
+
+If you get the following error: `Failure [INSTALL_FAILED_CONFLICTING_PROVIDER: Scanning Failed.: Can't install because provider name com.getpebble.android.provider (in package nodomain.freeyourgadget.gadgetbridge) is already used by com.getpebble.android]`, this is not a bug, it is a platform restriction that can not be lifted. Please choose either one of the apps.
+
 ### Pairing/Connecting new device
 
 * It is typically NOT necessary to install the MiFit app at all. Unfortunately, this has been changing over time. New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, some devices:
