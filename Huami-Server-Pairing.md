@@ -21,9 +21,11 @@ New devices and older devices with updated firmware require server based pairing
 
 ### Requirements
 
-To set up your band/watch with Gadgetbridge you need Gadgetbridge > 0.35.0 and a unique key for your band. There are several ways to obtain the key.
+To set up your band/watch with Gadgetbridge unique key for your band. There are several ways to obtain the key.
 
 ### Obtaining the unique key
+
+- The key is available either from Mifit/Zepp internal data storage or from their online servers. You **must not unpair** the watch from their original app as this would erase the key.
 
 #### On rooted phones
 
@@ -68,12 +70,12 @@ This allows you to run the huami-token script right on your phone, so that you c
 
 On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
 
-### Preparations
+### Preparations for adding to Gadgetbridge
 
 - do not unpair the band/watch from MiFit/Amazfit/Zepp app
 - kill or uninstall the MiFit/Amazfit/Zepp app
 - ensure GPS/location services are enabled
-- unpair the band/watch from your phone's bluetooth (as per below)
+- unpair the band/watch from your *phone's bluetooth* (not from the app), as per below
 
 You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
 
@@ -81,7 +83,7 @@ If you already connected your band/watch with your phone, remove it from Android
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
 
-### Setup
+### Adding to Gadgetbridge
 
 #### 1. Once you own your unique key for your band/watch and [preparations](#preparations) are done, start Gadgetbridge, go to the home screen and tap "(+)":
 
