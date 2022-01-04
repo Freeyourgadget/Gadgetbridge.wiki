@@ -34,3 +34,29 @@ If you get the following error: `Failure [INSTALL_FAILED_CONFLICTING_PROVIDER: S
    * **Pebble** Bluetooth Low Energy support needs to be enabled in the settings before discovery, if you wish to use it
    * CompanionDevice API support increases the service's reliability, but it needs to be enabled in the settings before discovery, if you wish to use it
 * For further information check out the wiki for details about general configuration, some specifics about your particular device or, FAQ or developer info.
+
+
+### Testing an unsupported device
+
+Do not perform without being advised.
+
+You can now try if some existing implementation for some device can also control another device which might be of a similar type, rebranded device and so on. Do note, that if the device requires special pairing key (like the Huami devices), you must obtain it. 
+
+* **Read page [[Pairing]] for further details.** 
+
+Other requirements from above are still valid, like...:
+
+* If you have the MiFit/Amazfit/Zepp app, make sure it is not running. Kill or uninstall it.
+* Unpair the band/watch from the phone's Bluetooth.
+* Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6, read [more about it here](Permissions-Explained).).
+* Make sure to give Location service permissions to Gadgetbridge, read [more about it here](Permissions-Explained).
+
+To test unsupported device:
+
+- Run Gadgetbridge and open the Add new device by pressing the Plus button
+- In the Discovery and pairing options select "Discover unsupported devices"
+- Scan for devices. When your device is found, it has the "Unsupported" label
+- Long tap on the device, a dialog will pop-up and here you select a device which you think might be suitable
+- If the device requires special pairing key, open the Device preferences and edit the Auth Key
+- Tap the Device card to try to connect to the device
+
