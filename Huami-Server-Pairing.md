@@ -6,7 +6,12 @@
 
 ### Server based pairing
 
-New devices and older devices with updated firmware require server based pairing. This means, that you absolutely must use the original MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Mi Band 5**, **Mi Band 6**, **Amazfit Bip Lite** and **Amazfit GTR** are known to be the first devices with this enabled from the beginning.
+New devices and older devices with updated firmware require server based
+pairing. This means, that you absolutely must use the original
+MiFit/Amazfit/Zepp app to make the initial pairing, retrieve the pairing key
+and then use this key to pair with Gadgetbridge. Currently, **Mi Band 4**, **Mi
+Band 5**, **Mi Band 6**, **Amazfit Bip Lite** and **Amazfit GTR** are known to
+be the first devices with this enabled from the beginning.
 
 ### tldr; Entering the pairing key
 
@@ -21,15 +26,19 @@ New devices and older devices with updated firmware require server based pairing
 
 ### Requirements
 
-To set up your band/watch with Gadgetbridge unique key for your band. There are several ways to obtain the key.
+To set up your band/watch with Gadgetbridge unique key for your band. There are
+several ways to obtain the key.
 
 ### Obtaining the unique key
 
-- The key is available either from Mifit/Zepp internal data storage or from their online servers. You **must not unpair** the watch from their original app as this would erase the key.
+- The key is available either from Mifit/Zepp internal data storage or from
+  their online servers. You **must not unpair** the watch from their original
+  app as this would erase the key.
 
 #### On rooted phones
 
-On **rooted** phone you may grab the key from MiFit/Amazfit database which means that you must:
+On **rooted** phone you may grab the key from MiFit/Amazfit database which
+means that you must:
 
 - install MiFit (for Amazfit GTS install Amazfit)
 - create an account
@@ -63,12 +72,16 @@ Please see the [README](https://github.com/argrento/huami-token/blob/master/READ
 https://codeberg.org/vanous/huafetcher
 Please see the [README](https://codeberg.org/vanous/huafetcher/src/branch/master/README.md) for a detailed desctiption on the procedure
 
-This allows you to run the huami-token script right on your phone, so that you can easily copy and paste the key. 
+This allows you to run the huami-token script right on your phone, so that you
+can easily copy and paste the key. 
 
 
 ##### freemyband
 
-On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE that the procedure described there is not encouraged or supported by the Gadgetbridge developers and the devs have no information on that app and whether it is safe to use**
+On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE
+that the procedure described there is not encouraged or supported by the
+Gadgetbridge developers and the devs have no information on that app and
+whether it is safe to use**
 
 ### Preparations for adding to Gadgetbridge
 
@@ -77,9 +90,15 @@ On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE 
 - ensure GPS/location services are enabled
 - unpair the band/watch from your *phone's bluetooth* (not from the app), as per below
 
-You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
+You are allowing "location services", which include GPS, because on Android,
+Bluetooth discovery is considered to be able to [reveal a
+location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0).
+You can disable "location services" access for Gadgetbridge after pairing your
+device.
 
-If you already connected your band/watch with your phone, remove it from Android Bluetooth settings. The procedure depends on which ROM is installed on your smartphone. Here is an example for LineageOS 16 (Android 9):
+If you already connected your band/watch with your phone, remove it from
+Android Bluetooth settings. The procedure depends on which ROM is installed on
+your smartphone. Here is an example for LineageOS 16 (Android 9):
 
 [![connected](https://i.imgur.com/nvk6wNLm.png)](https://i.imgur.com/nvk6wNL.png) [![forget device](https://i.imgur.com/KEmFoLrm.png)](https://i.imgur.com/KEmFoLr.png) [![confirm](https://i.imgur.com/TutygHam.png)](https://i.imgur.com/TutygHa.png) [![cleared](https://i.imgur.com/Seszcmcm.png)](https://i.imgur.com/Seszcmc.png)
 
@@ -91,7 +110,11 @@ If you already connected your band/watch with your phone, remove it from Android
 
 #### 2. Allow access to location services (required since Android 6) and Bluetooth. Start discovery:
 
-You are allowing "location services", which include GPS, because on Android, Bluetooth discovery is considered to be able to [reveal a location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0). You can disable "location services" access for Gadgetbridge after pairing your device.
+You are allowing "location services", which include GPS, because on Android,
+Bluetooth discovery is considered to be able to [reveal a
+location](https://stackoverflow.com/questions/33045581/location-needs-to-be-enabled-for-bluetooth-low-energy-scanning-on-android-6-0).
+You can disable "location services" access for Gadgetbridge after pairing your
+device.
 
 [![allow location services](https://i.imgur.com/ukl6uEnm.png)](https://i.imgur.com/ukl6uEn.png) [![allow Bluetooth](https://i.imgur.com/HyC8S1Zm.png)](https://i.imgur.com/HyC8S1Z.png) [![start discovery](https://i.imgur.com/9VeoF33m.png)](https://i.imgur.com/9VeoF33.png)
 
@@ -101,7 +124,10 @@ You are allowing "location services", which include GPS, because on Android, Blu
 
 #### 4. Scroll down, tap "Auth Key" and enter your own key. Do NOT hit Enter/Return key.
 
-**IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key. Make sure 0x is really 0x , some keyboards might use different symbols.
+**IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is
+`fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`).
+Do not press the Enter key. Make sure 0x is really 0x , some keyboards might
+use different symbols.
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
 
@@ -119,7 +145,8 @@ Congratulations, you did it!
 
 ### Troubleshooting
 
-If you encounter problems with Bluetooth discovery or pairing process, try the following steps:
+If you encounter problems with Bluetooth discovery or pairing process, try the
+following steps:
 
 * Make sure MiFit/Amazfit/Zepp is not running
 * Make sure you did not unpair your band/watch from MiFit/Amazfit/Zepp
