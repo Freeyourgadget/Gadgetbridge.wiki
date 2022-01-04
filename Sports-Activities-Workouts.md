@@ -199,9 +199,13 @@ You can view the GPX file with for example these FLOSS applications:
      the file)
 
 
-## Not supported features 
-Please be aware that not every detail of a given workout is currently being stored in Gadgetbridge. Also, interpreting the data is a
-challenge, if you spot an issue, try to figure out what the correct representation might be and please report.
+## Not supported features
+
+Please be aware that not every detail of a given workout is currently being
+displayed in Gadgetbridge but the full workout is retrieved and stored. So as
+interpreting improves, the displayed data improves too. Interpreting the data
+is a challenge, if you spot an issue, try to figure out what the correct
+representation might be and please report.
 
 ## Other related articles
 
