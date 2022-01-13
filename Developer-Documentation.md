@@ -16,10 +16,18 @@ You need to install
 - git
 - adb (Android Debug Bridge, included in Android Studio)
 
-On Ubuntu, you can use following commands (java 9 seems broken, please use java 8)
+On Ubuntu, you can use following commands
 ```
 sudo apt-get install openjdk-11-jdk git adb
 ```
+
+## Currently used sdk
+
+(as of January 2022)
+
+- compileSdkVersion 29
+- minSdkVersion 19
+- targetSdkVersion 29
 
 ## Docker
 There are also [docker images available](https://github.com/docker-android-sdk) with all required tools inside.
