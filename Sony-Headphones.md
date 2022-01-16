@@ -31,10 +31,10 @@ Support for the WH-1000XM3 ANC headphones from Sony.
     - Firmware version
     - Audio Codec
     - Battery level
+- Disable equalizer / sound position / surround mode when not in SBC codec
 
 ### Missing Features
 
-- Disable equalizer / sound position / surround mode when not in SBC codec
 - Sound Quality Mode (SBC Codec / HD codecs)
 - Function of NC/AMBIENT button
 - Noise Canceling Optimizer
