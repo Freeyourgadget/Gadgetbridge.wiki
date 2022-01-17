@@ -7,6 +7,8 @@ include_toc: true
 
 Support for the WH-1000XM3 ANC headphones from Sony.
 
+Firmwares Tested: 4.5.2
+
 ### Supported features
 
 - Ambient Sound Control
@@ -16,6 +18,9 @@ Support for the WH-1000XM3 ANC headphones from Sony.
     - Ambient Sound
         - Volume level
         - Focus on Voice
+- Noise Canceling Optimizer
+    - Trigger
+    - Read atmospheric pressure
 - Sound Position Control
 - Surround Presets
 - Equalizer
@@ -37,15 +42,14 @@ Support for the WH-1000XM3 ANC headphones from Sony.
 
 - Sound Quality Mode (SBC Codec / HD codecs)
 - Function of NC/AMBIENT button
-- Noise Canceling Optimizer
-    - Trigger
-    - Read atmospheric pressure
 - Notification & Voice Guide Language (needs the language files to be uploaded to the headphones on change)
 - Firmware updates
 
 ## Sony WH-1000XM4
 
 Support for the WH-1000XM4 ANC headphones from Sony.
+
+Firmwares Tested: Based on dumps from 2.5.0, not extensively tested
 
 ### Supported features
 
@@ -56,6 +60,9 @@ Support for the WH-1000XM4 ANC headphones from Sony.
     - Ambient Sound
         - Volume level
         - Focus on Voice
+- Noise Canceling Optimizer
+    - Trigger
+    - Read atmospheric pressure
 - Equalizer
     - Presets
     - Custom Presets 1/2 (Bands + Bass)
@@ -74,9 +81,6 @@ Support for the WH-1000XM4 ANC headphones from Sony.
 
 - Power Off from app
 - Function of \[CUSTOM\] button
-- Noise Canceling Optimizer
-    - Trigger
-    - Read atmospheric pressure
 - Connect to two devices simultaneously
 - Speak-to-cheat and all its related settings
 - Notification & Voice Guide Language (needs the language files to be uploaded to the headphones on change)
@@ -85,6 +89,8 @@ Support for the WH-1000XM4 ANC headphones from Sony.
 ## Sony WF-SP800N
 
 Support for the WF-SP800N ANC true wireless headphones from Sony.
+
+Firmwares Tested: 1.1.0
 
 ### Supported features
 
