@@ -23,6 +23,7 @@ Some pictures would be really nice to illustrate the procedure.
 - https://reverse-engineering-ble-devices.readthedocs.io/en/latest/index.html
 - https://braincoke.fr/blog/2021/03/android-reverse-engineering-for-beginners-frida/#about-frida
 - https://yasoob.me/posts/reverse-engineering-android-apps-apktool/
+- https://yasoob.me/posts/reverse-engineering-nike-run-club-using-frida-android/
 # Android's Bluetooth Logging (BT Snoop)
 
 The most simple approach to "decode" the protocol would be sniffing packets sent by the original app.
