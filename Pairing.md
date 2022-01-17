@@ -11,6 +11,11 @@ Pairing establishing a connection between two Bluetooth devices. It can be a com
 - if you are pairing MiBand/Amazfit device, read about [Huami Server Pairing](#huami-server-pairing)
 - add the device to Gadgetbridge by using the `Add new device` Plus button.
 
+### Pairing in Android bluetooth settings
+
+Before you add the device to Gadgetbridge, it is recommended to unpair the band/watch from your phone's bluetooth. If your device settings then give you a chance to Enable Bluetooth pairing (Mifit/Amazfit devices do offer this) then do enable it, so your device is "added to Gadgetbridge AND also paired in the Bluetooth pairign screen of your phone). The bluetooth pairing is recommended because it allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device. Presumably, the [Companion Device pairing](#companion-device-pairing) might do the same. If you experience issues when adding/connecting to the device, try disabling this option.
+
+
 ### Extra pairing settings
 
 In the Settings, there are few options that are related to pairing. If your scan never finishes and seems to cause Gadgetbridge to freeze and become non responsive, check the `Disable new BLE scanning`.
