@@ -493,13 +493,18 @@ for line in data:
 
 # sleep
 data = csv.reader(open(sleep_file_name), delimiter=",")
-# 2017-07-05,1499317099,45,348,0,1499206440,1499230020
+# 2017-07-05,45,348,0,2017-07-05 08:23:00+0000,2017-07-05 08:23:00+0000
 next(data)  # skip header
 for line in data:
-    deep_sleep = int(line[2])
-    light_sleep = int(line[3])
-    timestamp = int(line[5])
-    ts_to = int(line[6])
+    deep_sleep = int(line[1])
+    light_sleep = int(line[2])
+    
+    dt = datetime.datetime.strptime(line[4], "%Y-%m-%d %H:%M:%S%z")
+    timestamp = dt.replace(tzinfo=datetime.timezone.utc).timestamp()
+    
+    dt_to = datetime.datetime.strptime(line[5], "%Y-%m-%d %H:%M:%S%z")
+    ts_to = dt_to.replace(tzinfo=datetime.timezone.utc).timestamp()
+    
     # deep sleep
     # timestamp=ts_from
     for i in range(0, deep_sleep):
