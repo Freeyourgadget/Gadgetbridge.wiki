@@ -104,6 +104,12 @@ File previously exported via [export function](#data-export) can be re-imported
 into the [export/import folder](#exportimport-folder), for example
 `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgetbridge`.
 
+Try to make sure that when you import the data, ideally you use the same version
+of Gadgetbridge that was used for exporting. If you are restoring some old
+backup, try to get older version of Gadgetbridge and then update Gadgetbridge.
+This will allow the internal update process to take care of updating internal
+data structures (running database and preference migrations).
+
 ### Database AutoExport
 
 Gadgetbridge activities database can be automatically exported periodically for
