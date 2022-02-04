@@ -1,4 +1,4 @@
-The Casio GBX-100 and GBD-200 are the second Casio watch generation supported by Gadgetbridge. Please keep in mind that, due to its recent addition, not all features are available.
+The Casio GBX-100, GBD-200 and GBD-H1000 are the second Casio watch generation supported by Gadgetbridge. Please keep in mind that, due to its recent addition, not all features are available.
 
 ## Pairing
 
@@ -24,6 +24,8 @@ So far, Gadgetbridge supports the following subset of the watch's features:
 #### Low Priority:
 
   * Exercise Data
+  * Heartrate Data (GBD-H1000 only)
+  * GPS Data (GBD-H1000 only)
 
 #### No Priority:
 
@@ -36,3 +38,7 @@ So far, Gadgetbridge supports the following subset of the watch's features:
 The synchronization is set up in the "Gadgetbridge-always-wins"-style. This means that all information changed on the watch will be overwritten by Gadgetbridge upon the next reconnect.
 
 The units are currently not synchronized. Other units than metric units have not been tried, although this part of the protocol is fully understood.
+
+## Supporting more features
+
+Help is wanted, especially regarding Exercise/Heartrate/GPS data. Bluetooth HCI Logs from the Casio app including the representation in the Casio UI would be very much appreciated!
