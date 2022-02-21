@@ -20,6 +20,7 @@ Some pictures would be really nice to illustrate the procedure.
 ## Helpful articles
 - https://www.instructables.com/Reading-Values-From-a-BLE-Device-Using-CSR1010-and/
 - https://medium.com/@arunmag/my-journey-towards-reverse-engineering-a-smart-band-bluetooth-le-re-d1dea00e4de2
+- https://medium.com/@arunmag/how-i-reverse-engineered-and-exploited-a-smart-massager-ee7c9f21bf33
 - https://reverse-engineering-ble-devices.readthedocs.io/en/latest/index.html
 - https://braincoke.fr/blog/2021/03/android-reverse-engineering-for-beginners-frida/#about-frida
 - https://yasoob.me/posts/reverse-engineering-android-apps-apktool/
