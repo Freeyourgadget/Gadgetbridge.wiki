@@ -147,7 +147,7 @@ You may set `EXTRA_FINISHED` to false if the watch is to wait for more content f
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
 To achieve this, Gadgetbridge's global Do Not Disturb option in Notification Settings must be disabled. If this setting is enabled, all notifications that are suppressed by the phone's Do Not Disturb setting will be ignored completely.
 
-## Common issues
+## Common issues and solutions
 ### The watch asks for confirmation on every reconnect
 #### Try pairing with the watch
 Starting from some firmware version, the watch asks the user to confirm connecting devices.
