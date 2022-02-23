@@ -92,6 +92,10 @@ Android Studio does all this automatically when you press the `Run` or `Debug` b
 - [DeviceCoordinator](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices/DeviceCoordinator.java) (see class hierarchy)
 - [ControlCenterv2](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/activities/ControlCenterv2.java) (main activity)
 
+## Examples
+
+Short article demonstrating adding a simple database/UI feature: [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org/adding_battery_stats.html).
+
 ## Overview
 ![Overview UML Component Diagram](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/assets/devintro.png)
 
