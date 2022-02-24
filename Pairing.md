@@ -33,7 +33,7 @@ Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certai
 
 ## [[Companion Device pairing]]
 
-Companion Device Management is a new Android way to establish further entrusted connection between devices. It can be benefitial as this can provide better environment for Gadgetbridge to run in the background, launch activities from background - for example during the [[Find phone]] command. Read more [here](Companion-Device-pairing).
+Companion Device Management is a new Android way to establish further entrusted connection between devices. It is eseential on Android 10 and up as it provided better environment for Gadgetbridge to run in the background, allow it to launch activities from background - for example during the [[Find phone]] command, which does not work if Companion Device pairing is not used. Read more [here](Companion-Device-pairing).
 
 ## [[Pebble Pairing]]
 
