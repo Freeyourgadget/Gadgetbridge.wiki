@@ -13,7 +13,7 @@ Pairing establishing a connection between two Bluetooth devices. It can be a com
 
 ### Pairing in Android bluetooth settings
 
-Before you add the device to Gadgetbridge, it is recommended to unpair the band/watch from your phone's bluetooth. If your device settings then give you a chance to Enable Bluetooth pairing (Mifit/Amazfit devices do offer this) then do enable it, so your device is "added to Gadgetbridge AND also paired in the Bluetooth pairign screen of your phone). The bluetooth pairing is recommended because it allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device. Presumably, the [Companion Device pairing](#companion-device-pairing) might do the same. If you experience issues when adding/connecting to the device, try disabling this option.
+Before you add the device to Gadgetbridge, it is recommended to unpair the band/watch from your phone's bluetooth. If your device settings then give you a chance to Enable Bluetooth pairing (Mifit/Amazfit devices do offer this, make sure that "Gadgetbridge → Settings → MiBand/Amazfit settings → Enable Bluetooth pairing" is checked) then do enable it, so your device is added to Gadgetbridge AND also paired in the Android pairing of your phone). The Android bluetooth pairing is recommended because it allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device and it ensures that for example Miband/Amazfit devices can reconnect after phone reboot. The [Companion Device pairing](#companion-device-pairing) extends trust between the pairded device and it is recommended to have it enabled as well. If you experience issues when adding/connecting to the device, try disabling this option.
 
 
 ### Extra pairing settings
@@ -33,7 +33,7 @@ Some device (Mi Bands, Amazfit watches and perhaps other brands too) from certai
 
 ## [[Companion Device pairing]]
 
-Companion Device Management is a new Android way to establish entrusted connection between devices. It can be benefitial as this can provide better environment for Gadgetbridge to run in the background, launch activities from background - for example during the [[Find phone]] command. Read more [here](Companion-Device-pairing).
+Companion Device Management is a new Android way to establish further entrusted connection between devices. It can be benefitial as this can provide better environment for Gadgetbridge to run in the background, launch activities from background - for example during the [[Find phone]] command. Read more [here](Companion-Device-pairing).
 
 ## [[Pebble Pairing]]
 
