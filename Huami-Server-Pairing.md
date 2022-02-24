@@ -26,8 +26,7 @@ be the first devices with this enabled from the beginning.
 
 ### Requirements
 
-To set up your band/watch with Gadgetbridge unique key for your band. There are
-several ways to obtain the key.
+To set up your band/watch with Gadgetbridge, you need to get the unique key for your band. It is stored on Huami servers or in original Mifit/Zepp apps database. There are several ways to obtain the key.
 
 ### Obtaining the unique key
 
