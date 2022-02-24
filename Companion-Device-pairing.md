@@ -1,4 +1,6 @@
-On phones running Android 8.0 (API level 26) and higher, it's possible to use companion device pairing. After the device is paired using this method, the device can leverage the `REQUEST_COMPANION_RUN_IN_BACKGROUND` permission to start the app from the background. This provides a better way for Gadgetbridge to keep its service running, read more about background service stability [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Failed-to-start-background-service).
+On phones running Android 8.0 (API level 26) and higher, it's possible to use companion device pairing. It is recommended to use this setting, especially on Android 10 and higher as without it for example the Find phone feature cannot work correctly.
+
+After the device is paired using this method, the device can leverage the `REQUEST_COMPANION_RUN_IN_BACKGROUND` permission to start the app from the background. This provides a better way for Gadgetbridge to keep its service running, read more about background service stability [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Failed-to-start-background-service).
 
 In the future there might be a possibility to use companion device pairing to perform a Bluetooth (or Wi-Fi) scan of nearby devices, without requiring the `ACCESS_FINE_LOCATION` or `BLUETOOTH_ADMIN` permission. This would minimize the number of permissions needed. Currently, these permissions are still required. See more details here: https://developer.android.com/guide/topics/connectivity/companion-device-pairing
 
