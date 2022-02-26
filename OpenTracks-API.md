@@ -1,10 +1,9 @@
-Stub, needs extending.
-
 ---
 gitea: none
 include_toc: true
 ---
 
+Stub, needs extending.
 # OpenTracks API
 
 ## Introduction
