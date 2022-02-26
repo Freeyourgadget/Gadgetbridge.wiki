@@ -54,4 +54,4 @@ This can remotely start (and i the future also stop) OpenTracks fitness activity
     2. Debug menu - you can use the "Fitness app tracking start" and "Show Fitness App Tracking status"
     3. In Mibands/Amazfit devices which support Button actions, you can choose the "Fitness app tracking start" as one of the actions
 
-Reminder: you can only use the "Start recording" for now. If you want to test also the "Stop recording", you need to modify manifest file for OpenTracks and remove the commented out `android:name=".publicapi.StopRecording"` activity section.
+Reminder: you can only use the "Start recording" for now. If you want to test also the "Stop recording", you need to modify manifest file for OpenTracks and remove the comments from the commented out `android:name=".publicapi.StopRecording"` activity section.
