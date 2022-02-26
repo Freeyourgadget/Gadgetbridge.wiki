@@ -38,6 +38,11 @@ process, so it can keep running and read the statistics with the correct
 `Context`. So, whatever class, device or activity calls the methods on
 the `OpenTracksContentObserver` from, it will always work.
 
+## What does it do for the user:
+
+This can remotely start (and i the future also stop) OpenTracks fitness activity recording. OpenTracks can provide feedback about current status (duration of activity, speed and so on) of the activity. This is very simiar to the "Workout recording" in MiFit does (with the selection of type of workout and so on...).
+
+
 ## To use/test this practically, you can/need:
 
 - download OpenTracks with this API
