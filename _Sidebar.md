@@ -78,6 +78,7 @@
  - [[Support for a new Device]]
  - [[New Device Tutorial]]
  - [[Translating Gadgetbridge]]
+ - [[OpenTracks-API]]
 
 **Feature Discussion**
  - [[Brainstorming new UI]]
