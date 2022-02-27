@@ -101,7 +101,16 @@ whatever class, device or activity calls the methods on the
 
 ## Testing the OpenTracks API from adb
 
+Start: 
+
 ```
 adb shell am start -n de.dennisguse.opentracks.debug/de.dennisguse.opentracks.publicapi.StartRecording
+```
+
+
+Stop: 
+
+```
 adb shell am start -n de.dennisguse.opentracks.debug/de.dennisguse.opentracks.publicapi.StopRecording
 ```
+
