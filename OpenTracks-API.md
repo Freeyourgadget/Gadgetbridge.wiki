@@ -97,3 +97,11 @@ the read permissions for the statistics URIs. The controller saves its
 can keep running and read the statistics with the correct `Context`. So,
 whatever class, device or activity calls the methods on the
 `OpenTracksContentObserver` from, it will always work.
+
+
+## Testing the OpenTracks API from adb
+
+```
+adb shell am start -n de.dennisguse.opentracks.debug/de.dennisguse.opentracks.publicapi.StartRecording
+adb shell am start -n de.dennisguse.opentracks.debug/de.dennisguse.opentracks.publicapi.StopRecording
+```
