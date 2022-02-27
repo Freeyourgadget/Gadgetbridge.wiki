@@ -69,6 +69,10 @@ and so on...). See short step by step manual below for how to use this.
   activity to be recorded, but activity type can of course be changed by the
   user later via editing the recorded activity in OpenTracks later.
 
+- For Miband/Amazfit devices, we currently **do not utilize** the "Record
+  activity/Workout" on the band (triggered either from the phone companion app
+  or from the band/watch on newer devices).
+
 ## API Implementation in Gadgetbridge
 
 https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/externalevents/OpenTracksController.java
