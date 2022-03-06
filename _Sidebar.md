@@ -25,6 +25,7 @@
 **Smart Device Related**
  - [[Pebble]]
  - [[PineTime]]
+     - [InfiniTime](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/PineTime#infinitime)
  - [Huami devices](Mi-Band)
     - [[Mi Band 1]]
     - [[Mi Band 2]]
