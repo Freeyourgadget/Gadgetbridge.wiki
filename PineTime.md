@@ -33,8 +33,19 @@ We have added initial support for [InfiniTime](https://github.com/JF002/Pinetime
 - Same as many other devices, Pinetime can be found with the Find lost device button. This will simulate a phone call made by Gadgetbridge and ring the watch.
 
 #### Special characters in notifications
-- Gadgetbride offers transliteration to correctly display text in notifications
+- Gadgetbride offers transliteration to correctly display text in notifications. This option can be enabled in the device settings
+
+#### Calls
+- Gadgetbridge with Infinitime support answering and declining a phone call right from your wrist
+
+#### Music control
+- Music or other media can be controlled from the music app in Infinitime. It allows you to skip, play/pause and play previous song
+
+#### Heartrate monitor
+- As of 1.8.0, Infinitime only supports manual hr measurments. This data in not send to Gadgetbridge and are not displayed in the graph
+
 
 #### Sleep tracking
 - Infinitime currently does not support sleep tracking.
-    
+ 
+
