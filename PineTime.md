@@ -42,7 +42,7 @@ We have added initial support for [InfiniTime](https://github.com/JF002/Pinetime
 - Music or other media can be controlled from the music app in Infinitime. It allows you to skip, play/pause and play previous song
 
 #### Heartrate monitor
-- As of 1.8.0, Infinitime only supports manual hr measurments. This data in not send to Gadgetbridge and are not displayed in the graph
+- As of 1.8.0, Infinitime only supports manual hr measurments. This data is not send to Gadgetbridge and is not displayed in the graph
 
 
 #### Sleep tracking
