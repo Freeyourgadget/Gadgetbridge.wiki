@@ -15,7 +15,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Steps                   | Yes       | |
 | Heart rate              | Yes       | |
 | Sleep tracking          | No        | Not tracked by watch but calculated by algorithm in official app |
-| GPS workouts            | No        | [Work in progress](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2577) |
+| GPS workouts            | Yes       | [Stopping the GPS track doesn't work yet](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2577) |
 | Phone notifications     | Yes       | |
 | Call accept/decline     | Yes       | |
 | Dismiss call with SMS   | Yes       | |
