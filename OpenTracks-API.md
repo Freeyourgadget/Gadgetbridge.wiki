@@ -36,13 +36,9 @@ and so on...). See short step by step manual below for how to use this.
 
 ## To use this practically:
 
-- Use OpenTracks version with this API implementation - you can self-compile
-  the debug, use [Nightly release](https://fdroid.storchp.de/fdroid/repo/) or
-  wait for soon to be published [official release on
+- Install OpenTracks [Nightly release](https://fdroid.storchp.de/fdroid/repo/) or [official release on
   F-Droid](https://f-droid.org/packages/de.dennisguse.opentracks/).
 - Enable the API in OpenTracks
-- Self compile debug version of Gadgetbridge or use the [Nightly
-  release](https://freeyourgadget.codeberg.page/fdroid/repo/)
 - In Gadgetbridge settings, select "OpenTracks package name" based on which
   OpenTracks version you installed. (official, playstore, debug, nightly...)
 - Use this function either in:
