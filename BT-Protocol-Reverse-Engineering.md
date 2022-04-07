@@ -81,6 +81,11 @@ Image of the Capture Btsnoop interface:
 
 <a href="raw/images/bt_snooping/btsnoop_wireshark.png"><img src="images/bt_snooping/btsnoop_wireshark.png" height="200"></a>
 
+On newer versions of Android the btsnoop port (8872) is not opened regardless of the option in Developer Options, so Wireshark won't detect it automatically. To check that this is the case use `adb shell nc localhost 8871`. As a workaround you can manually redirect the BtSnoop log into the port using the following command (copied [from here](https://wejn.org/2021/04/streaming-bluetooth-capture-to-wireshark-without-btsnoop-net/)):
+
+```
+adb shell su -c "'nc -s 127.0.0.1 -p 8872 -L system/bin/tail -f -c +0 data/misc/bluetooth/logs/btsnoop_hci.log'"
+```
 
 ## Wireshard dissectors
 
