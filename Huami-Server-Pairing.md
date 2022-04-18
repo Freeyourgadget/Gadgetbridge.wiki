@@ -62,9 +62,9 @@ sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAM
 
 ##### Using a python script with your account details
 
-https://github.com/argrento/huami-token
+https://codeberg.org/argrento/huami-token
 
-Please see the [README](https://github.com/argrento/huami-token/blob/master/README.md) for a detailed desctiption on the procedure
+Please see the [README](https://codeberg.org/argrento/huami-token/src/branch/master/README.md) for a detailed desctiption on the procedure
 
 ##### Using the huafetcher app with your account details
 
