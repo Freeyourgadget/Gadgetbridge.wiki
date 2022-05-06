@@ -53,6 +53,11 @@ sqlite3 /data/data/com.xiaomi.hm.health/databases/origin_db_[YOURDBNAMEHERE] "se
 ```
 sqlite3 /data/data/com.huami.watch.hmwatchmanager/databases/origin_db_[YOURDBNAMEHERE] "select AUTHKEY from DEVICE"
 ```
+##### for Mi Band 6 with Mi Fitness (Xiaomi Wear) (com.xiaomi.wearable)
+```
+sqlite3 /data/data/com.xiaomi.wearable/databases/device_db "select detail from device"
+```
+Within the contained JSON, the attribute `auth_key` contains the key.
 
 **NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit/Amazfit/Zepp the pairing key will be invalidated and you must make new pairing in MiFit/Amazfit/Zepp app.
 
