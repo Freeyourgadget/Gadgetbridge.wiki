@@ -47,7 +47,7 @@ Top keep the Bluetooth connection running even is the app is not in direct usage
 
 ## Automatic starting/running
 
-Gadgetbridge services are started automatically on boot, notifications ang bluetooth based on:
+Gadgetbridge services are started automatically on boot, notifications and bluetooth, based on:
 
 - android.permission.RECEIVE_BOOT_COMPLETED
 - android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
