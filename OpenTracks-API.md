@@ -19,8 +19,8 @@ Smart device developers of Gadgetbridge can use this programming interface to
 utilize GPS tracking for a smart band/watch device without GPS. Gadgetbridge
 has an internal implementation which smart devices can take use, currently the
 best implementation in Gadgetbridge is for the Fossil smart watch where it is
-used for it's workout app. Gadgetbridge also allows Mi bands/Amazfit
-bands/watches to use this API as a remote trigger via Button actions. The
+used for it's workout app. Gadgetbridge also allows Mibands/Amazfit
+bands/watches to use this API as a remote trigger via [Button](Huami-Button-Actions) and [Device](Huami-Device-Actions) actions. The
 Button actions allow you can to start activity recording in OpenTracks by using
 the button on the smart band/watch. In the Debug menu in Gadgetbridge, there
 are Start/Stop/Status buttons to do the same without any involvement of a on
@@ -44,31 +44,24 @@ and so on...). See short step by step manual below for how to use this.
 - Use this function either in:
     - Fossil: 
         - it is implemented as a workout app
+    - In Miband/Amazfit devices which support [Button](Huami-Button-Actions) and [Device](Huami-Device-Actions) actions:
+        - set "Fitness app tracking start/stop/toggle" as one of the Button/Device actions
     - Gadgetbridge Debug menu:
         - use the "Fitness app tracking start/stop" and "Show Fitness App
           Tracking status"
-    - In Miband/Amazfit devices which support Button actions:
-        - set "Fitness app tracking start" as one of the Button actions
+
 
 ## Current limitations
 
-- At this point, recording can only be started. To stop the recording, you must
-  open OpenTracks on the phone and long press the stop button. If you want to
-  test the "Stop recording" via the API, you need to modify manifest file for
-  OpenTracks and remove the comments from the commented out
-  `android:name=".publicapi.StopRecording"` activity section, then compile it
-  and use this self compiled version. Make sure to set the correct OpenTracks
-  package name in Gadgetbridge after you switch version.
-
 - The activity type (walking, running, biking...) is set in OpenTracks
-  settings. This means that you specify upfront via the API call the type of
+  settings. This means that you cannot specify upfront via the API call the type of
   activity to be recorded, but activity type can of course be changed by the
   user later via editing the recorded activity in OpenTracks later.
 
 - For Miband/Amazfit devices, we currently **do not utilize** the "Record
   activity/Workout" on the band (triggered either from the phone companion app
   or from the band/watch on newer devices).
-
+  
 ## API Implementation in Gadgetbridge
 
 https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/externalevents/OpenTracksController.java
