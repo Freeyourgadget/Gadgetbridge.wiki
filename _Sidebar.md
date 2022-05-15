@@ -23,6 +23,7 @@
 - [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps)
 
 **Smart Device Related**
+ - [[Bangle.js]]
  - [[Pebble]]
  - [[PineTime]]
      - [InfiniTime](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/PineTime#infinitime)
