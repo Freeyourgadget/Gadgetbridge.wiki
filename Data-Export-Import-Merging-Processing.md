@@ -43,7 +43,7 @@ Play](https://play.google.com/store/apps/details?id=com.simplemobiletools.filema
 [F-Droid](https://f-droid.org/en/packages/com.simplemobiletools.filemanager.pro/): 
 
 <img src="images/simple_file_manager.jpg" alt="Simple File Manager Pro
-screenshot" width="300">
+screenshot" height="300">
 
 ### Data export
 
