@@ -38,14 +38,12 @@ some file manager. Under Android 11 and newer versions, the Export/Import
 folder can only be accessed via file manager that is using the new [Scoped
 Storage](https://source.android.com/devices/storage/scoped) system of Android.
 
-One popular FLOSS file manager is a [Ghost 
-Commander](https://sourceforge.net/projects/ghostcommander/), 
-[F-Droid link](https://f-droid.org/en/packages/com.ghostsq.commander/), this is what you should do to be able to access the files folder:
+One popular FLOSS file manager is a Simple File Manager Pro, link to: [Google
+Play](https://play.google.com/store/apps/details?id=com.simplemobiletools.filemanager.pro),
+[F-Droid](https://f-droid.org/en/packages/com.simplemobiletools.filemanager.pro/): 
 
-<img src="images/GhostCommanderAccess.jpg" alt="Ghost Commander screenshot" width="300">
-
-If this doesn't work for you, i am sorry to say, use the non-free Total Commander from the Play Store, it works and allows you to access your data. Android 11 and up is really not making it easy for users to access their own data.
-
+<img src="images/simple_file_manager.jpg" alt="Simple File Manager Pro
+screenshot" width="300">
 
 ### Data export
 
