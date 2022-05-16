@@ -1,13 +1,22 @@
 # Fossil / Skagen Hybrid HR
 
-The work on Fossil Hybrid HR support in Gadgetbridge is ongoing and while the device is quite usable, it is useful if you are a developer who is able to help and contribute.
+The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and mature.
+
+### Contents
+* [About the device](#about-the-device)
+* [Feature support matrix](#feature-support-matrix)
+* [Obtaining the neccessary secret key](#obtaining-the-neccessary-secret-key)
+* [Connecting to Gadgetbridge](#connecting-to-gadgetbridge)
+* [Using Tasker, Easer or another automation app](#using-tasker-easer-or-another-automation-app)
+* [Do Not Disturb functionality](#do-not-disturb-functionality)
+* [Common issues and solutions](#common-issues-and-solutions)
 
 ## About the device
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
 The same device is also sold with slightly different cases under the Skagen brand.
 
-### Feature support matrix
+## Feature support matrix
 | Feature                 | Supported | Notes |
 | ----------------------- | --------- | ----- |
 | Time synchronization    | Yes       | |
@@ -24,6 +33,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Music info and control  | Yes       | |
 | Alarms                  | Yes       | |
 | Watchface configuration | Yes       | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
+| Google Fit integration  | No        | Gadgetbridge has no internet permissions |
 | Tasker/Intent actions   | Yes       | See below for configuration examples |
 
 ### Known firmware versions
@@ -101,7 +111,7 @@ Create a shared secret for Fossil HR watches and more - this app allows authenti
 https://github.com/dakhnod/WatchAuthenticator
 
 
-## Using Gadgetbridge
+## Connecting to Gadgetbridge
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
 * Press the + button in Gadgetbridge, long press on the Found "Fossil" Watch, enter the secret key (make sure you have no line breaks or spaces in your input)
 * Go back and tap on the Fossil watch in the list
