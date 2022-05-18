@@ -12,6 +12,8 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 * [Usage](#usage)
   * [Using Tasker, Easer or another automation app](#using-tasker-easer-or-another-automation-app)
   * [Commute app](#commute-app)
+  * [Custom widgets](#custom-widgets-firmware-dn1-0-2-20r-and-newer)
+  * [Custom menu](#custom-menu)
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
 
@@ -158,6 +160,10 @@ You may set `EXTRA_FINISHED` to false if the watch is to wait for more content f
    * Action: `nodomain.freeyourgadget.gadgetbridge.Q_SET_WIDGET_CONTENT`
    * Extra: `EXTRA_WIDGET_ID_temp:21°C`
 
+### Custom menu
+Gadgetbridge 0.67.0 introduced a new custom menu functionality for the Fossil/Skagen HR watches. The setup and usage of this custom menu is considered applicable for advanced users only, so no direct support was built into Gadgetbridge. Instead, a separate [Fossil HR Menu Companion App](https://github.com/dakhnod/Fossil-HR-Menu-Companion) was introduced to configure the custom menu.
+
+Because the custom menu is integrated in the [Fossil HR Gadgetbridge watchface code](https://codeberg.org/Freeyourgadget/fossil-hr-watchface), it is necessary to re-upload the watchface to the watch using Gadgetbridge 0.67.0 or newer. Watchfaces uploaded with older Gadgetbridge versions do not contain the custom menu functionality yet.
 
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
