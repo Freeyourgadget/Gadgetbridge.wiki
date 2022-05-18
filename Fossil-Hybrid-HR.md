@@ -4,11 +4,15 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 
 ### Contents
 * [About the device](#about-the-device)
-* [Feature support matrix](#feature-support-matrix)
-* [Obtaining the neccessary secret key](#obtaining-the-neccessary-secret-key)
+  * [Feature support matrix](#feature-support-matrix)
+  * [Known firmware versions](#known-firmware-versions)
 * [Connecting to Gadgetbridge](#connecting-to-gadgetbridge)
-* [Using Tasker, Easer or another automation app](#using-tasker-easer-or-another-automation-app)
-* [Do Not Disturb functionality](#do-not-disturb-functionality)
+  * [Obtaining the neccessary secret key](#obtaining-the-neccessary-secret-key)
+  * [Pairing and connecting to Gadgetbridge](#pairing-and-connecting-to-gadgetbridge)
+* [Usage](#usage)
+  * [Using Tasker, Easer or another automation app](#using-tasker-easer-or-another-automation-app)
+  * [Commute app](#commute-app)
+  * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
 
 ## About the device
@@ -16,7 +20,7 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
 The same device is also sold with slightly different cases under the Skagen brand.
 
-## Feature support matrix
+### Feature support matrix
 | Feature                 | Supported | Notes |
 | ----------------------- | --------- | ----- |
 | Time synchronization    | Yes       | |
@@ -63,7 +67,8 @@ Notes:
     * Note that it's not yet possible to configure automatic workout detection using Gadgetbridge. So you may want to adjust those settings to your liking in the original app before making the switch.
 * It's possible to switch back and forth between the original app and Gadgetbridge if required for some reason. However the watches' secret key may change if you re-pair it with the official app, so you may need to repeat the key extraction process described below after switching back and forth.
 
-## Obtaining the neccessary secret key
+## Connecting to Gadgetbridge
+### Obtaining the neccessary secret key
 
 Unfortunately the device is pretty locked down and it is neccessary to use the official app at least once. This is has two reasons:
 
@@ -111,14 +116,15 @@ Create a shared secret for Fossil HR watches and more - this app allows authenti
 https://github.com/dakhnod/WatchAuthenticator
 
 
-## Connecting to Gadgetbridge
+### Pairing and connecting to Gadgetbridge
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
 * Press the + button in Gadgetbridge, long press on the Found "Fossil" Watch, enter the secret key (make sure you have no line breaks or spaces in your input)
 * Go back and tap on the Fossil watch in the list
 * Should connect
 
 
-## Using Tasker, Easer or another automation app
+## Usage
+### Using Tasker, Easer or another automation app
 Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comments/en03r9/q_hr_hacks_and_custom_widgets/fva90vk/), [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-50206) and [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-58637).
 
 ### Commute app
@@ -153,7 +159,7 @@ You may set `EXTRA_FINISHED` to false if the watch is to wait for more content f
    * Extra: `EXTRA_WIDGET_ID_temp:21°C`
 
 
-## Do Not Disturb functionality
+### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
 To achieve this, Gadgetbridge's global Do Not Disturb option in Notification Settings must be disabled. If this setting is enabled, all notifications that are suppressed by the phone's Do Not Disturb setting will be ignored completely.
 
