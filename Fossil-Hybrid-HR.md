@@ -165,6 +165,14 @@ Gadgetbridge 0.67.0 introduced a new custom menu functionality for the Fossil/Sk
 
 Because the custom menu is integrated in the [Fossil HR Gadgetbridge watchface code](https://codeberg.org/Freeyourgadget/fossil-hr-watchface), it is necessary to re-upload the watchface to the watch using Gadgetbridge 0.67.0 or newer. Watchfaces uploaded with older Gadgetbridge versions do not contain the custom menu functionality yet.
 
+When a custom menu action is configured to send data to the phone, it will do so using a commute app event. Refer to [Commute app](#commute-app) for details on how to handle these events.
+
+Custom text can be shown on the left side of custom menu screens. To do so, send a broadcast Intent using one of the apps mentioned before, in this format:
+   * Action: `nodomain.freeyourgadget.gadgetbridge.Q_PUSH_CONFIG`
+   * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"customWatchFace._.config.response":{"message":"text here","is_finished":true}}}`
+
+**NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
+
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
 To achieve this, Gadgetbridge's global Do Not Disturb option in Notification Settings must be disabled. If this setting is enabled, all notifications that are suppressed by the phone's Do Not Disturb setting will be ignored completely.
