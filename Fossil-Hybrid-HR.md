@@ -24,25 +24,27 @@ The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round e
 The same device is also sold with slightly different cases under the Skagen brand.
 
 ### Feature support matrix
-| Feature                 | Supported | Notes |
-| ----------------------- | --------- | ----- |
-| Time synchronization    | Yes       | |
-| Hands calibration       | Yes       | |
-| Steps                   | Yes       | |
-| Heart rate              | Yes       | |
-| Sleep tracking          | No        | Not tracked by watch but calculated by algorithm in official app |
-| GPS workouts            | Yes       | [Stopping the GPS track doesn't work yet](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2577) |
-| Phone notifications     | Yes       | |
-| Call accept/decline     | Yes       | |
-| Dismiss call with SMS   | Yes       | |
-| Weather info            | Yes       | |
-| Physical buttons        | Yes       | |
-| Music info and control  | Yes       | |
-| Alarms                  | Yes       | |
-| Watchface configuration | Yes       | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
-| Google Fit integration  | No        | Gadgetbridge has no internet permissions |
-| Tasker/Intent actions   | Yes       | See below for configuration examples |
-| Custom apps             | Yes       | |
+| Feature                 | Gadgetbridge | Official app | Notes |
+| ----------------------- | --------- | ----- | ----- |
+| Time synchronization    | Yes       | Yes |
+| Hands calibration       | Yes       | Yes |
+| Steps                   | Yes       | Yes |
+| Heart rate              | Yes       | Yes |
+| Sleep tracking          | No        | Yes | Not tracked by watch but calculated by algorithm in official app |
+| GPS workouts            | Yes       | Yes | [Stopping the GPS track doesn't work yet](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2577) |
+| Phone notifications     | Yes       | Yes |
+| Call accept/decline     | Yes       | Yes |
+| Dismiss call with SMS   | Yes       | Yes |
+| Weather info            | Yes       | Yes |
+| Physical buttons        | Yes       | Yes |
+| Music info and control  | Yes       | Yes |
+| Alarms                  | Yes       | Yes |
+| Watchface configuration | Yes       | Yes | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
+| Google Fit integration  | No        | Yes | Gadgetbridge has no internet permissions |
+| Privacy friendly        | Yes       | No | |
+| Tasker/Intent actions   | Yes       | No | See below for configuration examples |
+| Custom apps             | Yes       | No | |
+| Custom menu             | Yes       | No | |
 
 ### Known firmware versions
 
