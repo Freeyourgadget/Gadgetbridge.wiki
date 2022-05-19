@@ -31,7 +31,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Steps                   | Yes       | Yes |
 | Heart rate              | Yes       | Yes |
 | Sleep tracking          | No        | Yes | Not tracked by watch but calculated by algorithm in official app |
-| GPS workouts            | Yes       | Yes | [Stopping the GPS track doesn't work yet](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2577) |
+| GPS workouts            | Yes       | Yes | Needs OpenTracks 3.29.0 or later installed |
 | Phone notifications     | Yes       | Yes |
 | Call accept/decline     | Yes       | Yes |
 | Dismiss call with SMS   | Yes       | Yes |
@@ -66,11 +66,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 
 Notes:
 
-* Downgrades seem possible, going from DN1.0.2.16r.v9 back to DN1.0.2.14r.v4 was successful, and downgrade from DN1.0.2.20r.v5 to DN1.0.2.19r.v7 to DN1.0.2.17r.v5 as well
-* When upgrading through Gadgetbridge features seem to break, this does not seem to be the case when upgrading through the official app
-    *  From 1.0.2.18 menu items vanish (music control, stop watch, etc), setting button functions break, so most features are inaccessible, this is because watchapps are now seperate and are only installed through the official app. There is a way to flash them with Gadgetbridge but we cannot re-distribute them.
-* To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge
-    * Note that it's not yet possible to configure automatic workout detection using Gadgetbridge. So you may want to adjust those settings to your liking in the original app before making the switch.
+* From DN1.0.2.18 up, several watch functions have moved from the firmware to watch apps. They can be uploaded with Gadgetbridge but we cannot re-distribute them. To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge
 * It's possible to switch back and forth between the original app and Gadgetbridge if required for some reason. However the watches' secret key may change if you re-pair it with the official app, so you may need to repeat the key extraction process described below after switching back and forth.
 
 ## Connecting to Gadgetbridge
@@ -81,9 +77,9 @@ Unfortunately the device is pretty locked down and it is neccessary to use the o
 1) The device seems to come with a demo firmware that is not functional and needs to be updated once
 2) There is a secret per-device key that gets negotiated with the Fossil servers. This process seems to be cryptographically secure, unfortunately.
 
-### Method 1: The hard way using mitmproxy (sniffing decrypted https traffic)
+#### Method 1: The hard way using mitmproxy (sniffing decrypted https traffic)
 
-#### Requirements
+**Requirements**
 
 To do it this way, you need the following
 
@@ -98,7 +94,7 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * Setup iptables to forward traffic though mitmproxy
 * Test if mitmproxy works (you should see decryted output when you use the browser and go so some https site)
 
-### Running the Fossil App with mitmproxy enabled
+**Running the Fossil App with mitmproxy enabled**
 
 * Now when you register a new device you can inspect the traffic from/to Fossil servers in mitmproxy. Facebook is also fed with data. You cannot opt out, but you can block the traffic.
 * Look for a PATCH request to the Fossil server ending with **/secret-key** (even if it has a 404 response)
@@ -109,13 +105,13 @@ The procedure is generally speaking (there should be detailed tutorials on using
 
 **NOTE: You need to fininsh the firmware installation to the Watch, and then activate your watch, if the process is interrupted, you need to start over, and you will get a new key, the old one will be invalid, so keep you mitmproxy running till the watch is usable. **
 
-### Method 2: The easy way using a patched app which will reveal the key
+#### Method 2: The easy way using a patched app which will reveal the key
 
 There is a patched original app which will reveal the keys, the code Gadgetbridge developers did not test it, this is not a recommendation, but it might work for you:
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
-### Method 3: Using FossilHRAuthenticator
+#### Method 3: Using FossilHRAuthenticator
 
 Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. I, for instance, use the authenticator to authenticate my Fossil HR against the Fossil servers.
 
