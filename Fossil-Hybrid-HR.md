@@ -45,6 +45,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Tasker/Intent actions   | Yes       | No | See below for configuration examples |
 | Custom apps             | Yes       | No | |
 | Custom menu             | Yes       | No | |
+| Custom widgets          | Yes       | No | |
 
 ### Known firmware versions
 
