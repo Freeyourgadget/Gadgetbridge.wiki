@@ -14,6 +14,7 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
   * [Commute app](#commute-app)
   * [Custom widgets](#custom-widgets-firmware-dn1-0-2-20r-and-newer)
   * [Custom menu](#custom-menu)
+  * [Custom apps](#custom-apps)
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
 
@@ -41,6 +42,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Watchface configuration | Yes       | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
 | Google Fit integration  | No        | Gadgetbridge has no internet permissions |
 | Tasker/Intent actions   | Yes       | See below for configuration examples |
+| Custom apps             | Yes       | |
 
 ### Known firmware versions
 
@@ -172,6 +174,13 @@ Custom text can be shown on the left side of custom menu screens. To do so, send
    * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"customWatchFace._.config.response":{"message":"text here","is_finished":true}}}`
 
 **NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
+
+### Custom apps
+The Hybrid HR supports installing apps from non-official sources, even though the official Fossil app doesn't allow this. Gadgetbridge includes an App Manager that can upload apps to the watch and delete apps on the watch. Internally, uploaded watchfaces are apps as well, so they can be managed through the App Manager too.
+
+Developers can use the [Fossil HR SDK](https://github.com/dakhnod/Fossil-HR-SDK) and its examples to develop new apps.
+
+One example of a ready made app is [Better Timer](https://github.com/dakhnod/Fossil-HR-SDK/releases). It replaces the default Stopwatch App and includes timer, stopwatch and alarm functionality combined in one app. To install, simply download the .wapp file on your phone, then upload it using the Gadgetbridge App Manager.
 
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
