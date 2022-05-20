@@ -18,6 +18,17 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
 
+## Screenshots
+Screenshots and photos to give an impression of the actual usage. Click on the images for larger versions.
+
+[![Main screen](https://i.imgur.com/QlVhSoHm.png)](https://i.imgur.com/QlVhSoH.png) [![Watchface designer](https://i.imgur.com/9m3u3G1m.png)](https://i.imgur.com/9m3u3G1.png) [![App manager](https://i.imgur.com/Vv1UN8Fm.png)](https://i.imgur.com/Vv1UN8F.png) [![Custom menu editor](https://i.imgur.com/8rdARj4m.png)](https://i.imgur.com/8rdARj4.png)
+
+<sup>The main screen, the watchface designer, the app manager, and the custom menu editor</sup>
+
+[![Watchface with regular widgets](https://i.imgur.com/NVkTSPlb.png)](https://i.imgur.com/NVkTSPl.png) [![Watchface with custom widgets](https://i.imgur.com/1HKgzvMb.png)](https://i.imgur.com/1HKgzvM.png) [![Custom menu](https://i.imgur.com/vSj1kNCb.png)](https://i.imgur.com/vSj1kNC.png) [![Snake game](https://i.imgur.com/SgmfPeOb.png)](https://i.imgur.com/SgmfPeO.png)
+
+<sup>Watchface with regular widgets, watchface with custom widgets, custom menu, and snake game</sup>
+
 ## About the device
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
