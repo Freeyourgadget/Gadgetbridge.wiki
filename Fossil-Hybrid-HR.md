@@ -75,10 +75,11 @@ The same device is also sold with slightly different cases under the Skagen bran
 | DN1.0.2.22r.v4     | 4.7.0 |                                  | works, but see notes |
 | DN1.0.2.22r.v5     | 4.8.0 |                                  | works, but see notes |
 | DN1.0.2.23r.v2     | 4.9.0 |                                  | works, but see notes |
+| DN1.0.3.0r.v3      | 5.0.0 |                                  | works, but see notes |
 
 Notes:
 
-* From DN1.0.2.18 up, several watch functions have moved from the firmware to watch apps. They can be uploaded with Gadgetbridge but we cannot re-distribute them. To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge
+* From DN1.0.2.18 up, more and more watch functions have moved from the firmware to watch apps. They can be uploaded with Gadgetbridge but we cannot re-distribute them. To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge.
 * It's possible to switch back and forth between the original app and Gadgetbridge if required for some reason. However the watches' secret key may change if you re-pair it with the official app, so you may need to repeat the key extraction process described below after switching back and forth.
 
 ## Connecting to Gadgetbridge
