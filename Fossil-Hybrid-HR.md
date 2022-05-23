@@ -69,13 +69,13 @@ The same device is also sold with slightly different cases under the Skagen bran
 | DN1.0.2.17r.v3(v5) | 4.3.0 |                                  | ok |
 | DN1.0.2.18r.v9     | |                                  | works, but see notes
 | DN1.0.2.19r.v5     | |                                  | works, but see notes
-| DN1.0.2.19r.v7     | 4.5.0 |                                  | works, but see notes
+| DN1.0.2.19r.v7     | 4.5.0 | b0194f9ad9346319d20ee29b67c22dd6 | works, but see notes
 | DN1.0.2.20r.v5     | 4.6.0 |                                  | works, but see notes |
-| DN1.0.2.21r.v1     | 4.6.0 |                                  | upgrading will invalidate your auth key, works, but see notes |
-| DN1.0.2.22r.v4     | 4.7.0 |                                  | works, but see notes |
-| DN1.0.2.22r.v5     | 4.8.0 |                                  | works, but see notes |
-| DN1.0.2.23r.v2     | 4.9.0 |                                  | works, but see notes |
-| DN1.0.3.0r.v3      | 5.0.0 |                                  | works, but see notes |
+| DN1.0.2.21r.v1     | 4.6.0 | ec75a07a151ef6b57a8fe4ad607371eb | upgrading will invalidate your auth key, works, but see notes |
+| DN1.0.2.22r.v4     | 4.7.0 | b9b9bafcbcde0b6c08f8cdb6c086de9c | works, but see notes |
+| DN1.0.2.22r.v5     | 4.8.0 | 0cb3bc6391b3c9a546afecbc53e70f07 | works, but see notes |
+| DN1.0.2.23r.v2     | 4.9.0 | 981c168fb879047accdc22a5b695393c | works, but see notes |
+| DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | works, but see notes |
 
 Notes:
 
