@@ -42,9 +42,7 @@ The Nightly build is a nightly build of the master branch. The master branch is 
 
 Look at how you can gather data from communication between the watch and the Android phone on which you first must run an app which can already talk to the watch.
 
-Simple data collection without root, [with Wireshark](BT-Protocol-Reverse-Engineering#getting-live-bt_snoop-data-with-wireshark).
-
-The data can then be used, for that see:
+For simple data collection without root see [collectin data with Wireshark](BT-Protocol-Reverse-Engineering#getting-live-bt_snoop-data-with-wireshark). The collected data can then be used by implementing a support in Gadgetbrige, for that see the following articles:
 
 - [[Support for a new Device]]
 - [[BT Protocol Reverse Engineering]]
