@@ -90,4 +90,6 @@ for that see the following articles:
 - [[BT Protocol Reverse Engineering]]
 - [[New Device Tutorial]]
 
+## Can you help me to build my own app?
 
+No, sorry, we do not have capacity for that.
