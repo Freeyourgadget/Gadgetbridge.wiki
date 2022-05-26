@@ -1,0 +1,53 @@
+---
+gitea: none
+include_toc: true
+---
+# Frequently Asked Questions
+
+## What is the best device for Gadgetbride
+
+This is very difficult to answer and it depends on your needs... if you are a sports person, if you only need notifications and so on. [[Pebble]] used to be the main driving force for features in Gadgetbridge and allowed a lot of features including writing own apps for the watch but with Pebble being largely out or the market, devices like Miband/Amazfit bands and watches have gained a lot of popularity and have good support in Gadgetbridge, however, they now require you to first obtain a secret key from the official app before you can pair them with Gadgetbridge. [[Bangle.js]], mainly in it's version 2 is quite popular and has ongoing development, apps and so on and is completely open. [[Fossil Hybrid HR]] is another very popular watch with a lot of features, possibility to create own apps but it also requires to get a secret key before you can pair it with Gadgetbridge.
+
+
+## When will a new release appear on F-droid?
+
+Unfortunately we have no control on when a new release will appear on F-droid, but there are a few steps you can perform to check by yourself and follow the progress. See more details [here in article: When will a new release appear on f-droid](When-will-a-new-release-appear-on-f-droid).
+
+## Is there a way to get more frequent updates of Gadgetbridge? Like a Nightly release?
+
+Yes, you can use our Nightly F-Droid repository. You need to install F-Droid, add our [repository](https://freeyourgadget.codeberg.page/fdroid/repo/), update F-Droid and install Gadgetbridge Nightly.
+
+This release is automatically build and released every night when new commits have been done to
+our repository. The Nightly release comes in two build types - "normal" Nightly
+release and "No Pebble provider" Nightly release. The "No Pebble provider"
+release was created due to the fact that if you have either the official
+Gadgetbridge [F-Droid
+release](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/) or
+the original Pebble app installed, you cannot install another app (for example
+the Gadgetbridge Nightly release) which provides something called "Pebble
+provider" (`com.getpebble.android.provider`). The "No Pebble provider" version
+allows to be installed alongside existing Gadgetbridge or Pebble app. If you
+are planning to use the Nightly release and want to migrate your data from the
+official release, make sure to be careful when exporting and backing up your
+data. See detailed explanation in [Data Export Import Merging Processing](Data-Export-Import-Merging-Processing#backup-your-data).
+
+
+## I am considering to switch to the Gadgetbridge (Nightly) release. Is it stable enough to use it instead of the stable release?
+
+
+The Nightly build is a nightly build of the master branch. The master branch is what most developers of Gadgetbridge use, except that they have to self-compile it more often, while the Nightly is prepared automatically. So yes, it is and has been pretty stable. Hopefully it will remain this way :)
+
+
+## I have a smart gadget and would like to help
+
+Look at how you can gather data from communication between the watch and the Android phone on which you first must run an app which can already talk to the watch.
+
+Simple data collection without root, [with Wireshark](BT-Protocol-Reverse-Engineering#getting-live-bt_snoop-data-with-wireshark).
+
+The data can then be used, for that see:
+
+- [[Support for a new Device]]
+- [[BT Protocol Reverse Engineering]]
+- [[New Device Tutorial]]
+
+
