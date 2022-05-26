@@ -5,6 +5,10 @@ At this point, [PineTime](https://www.pine64.org/pinetime/) by [Pine64](https://
 Initial PineTime support related conversation is in the [Issue tracker](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1824)
 
 
+### WASP
+
+Wasp-os is a firmware for smart watches that are based on the nRF52 family of microcontrollers, and especially for hacker friendly watches such as the Pine64 PineTime. See more details [here](https://wasp-os.readthedocs.io/en/latest/README.html).
+
 ### InfiniTime
 
 We have added initial support for [InfiniTime](https://github.com/JF002/Pinetime). It supports time setting and observing hardware and software version.
