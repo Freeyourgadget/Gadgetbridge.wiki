@@ -2,6 +2,7 @@
 ----
 **General**
  - [[Home]]
+ - [[FAQ]]
  - [ReadMe](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/README.md)
  - [[Configuration]]
  - [[Notifications]]
@@ -87,6 +88,7 @@
  - [[Activity Analysis]]
 
 **FAQ**
+ - [Frequently asked questions](FAQ)
  - [[Log Files]]
  - [Data Export, Import and Processing](Data-Export-Import-Merging-Processing)
  - [[Multiple devices]]
