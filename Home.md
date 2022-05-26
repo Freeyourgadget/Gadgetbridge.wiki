@@ -1,11 +1,17 @@
 IF YOU WANT TO EDIT THE WIKI, do so on [codeberg.org](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki) . The wiki on github.com is a read-only mirror, as is the git repo itself.
 
+### FAQ
+
+For Frequently asked questions, see our [[FAQ]].
+
 ### Obtaining Gadgetbridge
 There are multiple ways to get Gadgetbridge:
 
 * Official release channel is done via [F-Droid](https://f-droid.org/en/), see listing for [Gadgetbridge](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) and we encourage you to install the app through there. This will ensure timely updates and signed packages which are verifiably built from the published source code.
 
 * If you do not have F-Droid installed/cannot install it, you can download official, signed Gadgetbridge apks from the [Gadgetbridge](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge) listing page and side-load them into your device. You then have to take care of updating yourself.
+
+* Use Gadgetbridge F-droid repository of Nightly releases, see more info [here](FAQ#is-there-a-way-to-get-more-frequent-updates-of-gadgetbridge-like-a-nightly-release)
 
 * You can build Gadgetbridge from source code.
 
