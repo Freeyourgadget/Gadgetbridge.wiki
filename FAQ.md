@@ -47,8 +47,7 @@ but there are a few steps you can perform to check by yourself and follow the
 progress. See more details [here in article: When will a new release appear on
 f-droid](When-will-a-new-release-appear-on-f-droid).
 
-## Is there a way to get more frequent updates of Gadgetbridge? Like a Nightly
-release?
+## Is there a way to get more frequent updates of Gadgetbridge? Like a Nightly release?
 
 Yes, you can use our Nightly F-Droid repository. You need to install F-Droid,
 add our [repository](https://freeyourgadget.codeberg.page/fdroid/repo/), update
@@ -56,7 +55,7 @@ F-Droid and install Gadgetbridge Nightly.
 
 This release is automatically build and released every night when new commits
 have been done to our repository. The Nightly release comes in two build types
-- "normal" Nightly release and "No Pebble provider" Nightly release. The "No
+\- "normal" Nightly release and "No Pebble provider" Nightly release. The "No
 Pebble provider" release was created due to the fact that if you have either
 the official Gadgetbridge [F-Droid
 release](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/) or
@@ -69,8 +68,7 @@ official release, make sure to be careful when exporting and backing up your
 data. See detailed explanation in [Data Export Import Merging
 Processing](Data-Export-Import-Merging-Processing#backup-your-data).
 
-## I am considering to switch to the Gadgetbridge (Nightly) release. Is it
-stable enough to use it instead of the stable release?
+## I am considering to switch to the Gadgetbridge (Nightly) release. Is it stable enough to use it instead of the stable release?
 
 The Nightly build is a nightly build of the master branch. The master branch is
 what most developers of Gadgetbridge use, except that they have to self-compile
