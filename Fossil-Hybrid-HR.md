@@ -90,7 +90,7 @@ Unfortunately the device is pretty locked down and it is neccessary to use the o
 1) The device seems to come with a demo firmware that is not functional and needs to be updated once
 2) There is a secret per-device key that gets negotiated with the Fossil servers. This process seems to be cryptographically secure, unfortunately.
 
-We currently know of 3 methods to authenticate the watch and retrieve the auth key. They are outlined here, in increasing complexity:
+We currently know of 4 methods to authenticate the watch and retrieve the auth key. They are outlined here, in increasing complexity:
 
 #### Method 1: Using FossilHRAuthenticator
 
@@ -104,7 +104,26 @@ There is a patched official app which will reveal the key. This will downgrade t
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
-#### Method 3: Using mitmproxy (sniffing decrypted https traffic)
+#### Method 3: Get secret key from app cache
+
+*NOTE: This method needs independent verification, at the time of writing only the author did it*
+
+You need a rooted phone for this to work
+
+1. Start with a clean slate, i.e. the official app must not be paired with your watch yet.
+2. Pair the watch as usual.
+3. Search for `secret` in the apps internal cache directory, e.g. for the skagen app that is `/data/data/com.skagen.connected/cache`. There are many ways to do that, I used adb and the command `grep -rIi secret .`, you can do the same with termux or just copy that directory to your compute and search the directory with your favourite tools. I found the following (truncating some potential PI):
+
+```
+./cacheResponse/c4280c8aa94ab69d6fa8a9521d3dccc5.0:https://api.skagen.linkplatforms.com/v2/users/me/devices/D0S00212GU/secret-key
+./cacheResponse/c4280c8aa94ab69d6fa8a9521d3dccc5.1:{"id":"...","uid":"...","secretKey":"DIcI3xns...d4K4mOh0=","createdAt":"2022-05-24T18:53:29.624Z","updatedAt":"2022-05-24T20:06:09.736Z","_links":{"self":"/v2/users/me/devices/.../..."},"_etag":"...","_isNew":false}
+```
+
+What we are interested in is the `secretKey` value.
+
+4. Convert the key to be used in Gadgebridge, see instructions below for mitmproxy (command includes `hexdump`).
+
+#### Method 4: Using mitmproxy (sniffing decrypted https traffic)
 
 *NOTE: this section is probably outdated and needs testing*
 
