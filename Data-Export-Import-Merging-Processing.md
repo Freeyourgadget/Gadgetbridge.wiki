@@ -38,7 +38,7 @@ some file manager. Under Android 11 and newer versions, the Export/Import
 folder can only be accessed via file manager that is using the new [Scoped
 Storage](https://source.android.com/devices/storage/scoped) system of Android.
 
-One popular FLOSS file manager is a Simple File Manager Pro, link to: [Google
+One popular FLOSS file manager which is able to do this is a Simple File Manager Pro, link to: [Google
 Play](https://play.google.com/store/apps/details?id=com.simplemobiletools.filemanager.pro),
 [F-Droid](https://f-droid.org/en/packages/com.simplemobiletools.filemanager.pro/): 
 
