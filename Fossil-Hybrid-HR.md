@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 # Fossil / Skagen Hybrid HR
 
 The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and mature.
@@ -15,6 +19,7 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
   * [Custom widgets](#custom-widgets-firmware-dn1-0-2-20r-and-newer)
   * [Custom menu](#custom-menu)
   * [Custom apps](#custom-apps)
+  * [Activity tracking with OpenTracks integration](#activity-tracking-with-opentracks-integration)
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
 
@@ -208,6 +213,10 @@ Custom text can be shown on the left side of custom menu screens. To do so, send
    * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"customWatchFace._.config.response":{"message":"text here","is_finished":true}}}`
 
 **NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
+
+### Activity tracking with OpenTracks integration
+
+The official Workout app is supported by the [OpenTracks integration](OpenTracks-API). No custom apps needed. Just start a run or cycling workout and Gadgetbridge will automatically use OpenTracks for recording the track and providing statistics to the watch, exactly like the official app does without OpenTracks.
 
 ### Custom apps
 The Hybrid HR supports installing apps from non-official sources, even though the official Fossil app doesn't allow this. Gadgetbridge includes an App Manager that can upload apps to the watch and delete apps on the watch. Internally, uploaded watchfaces are apps as well, so they can be managed through the App Manager too.
