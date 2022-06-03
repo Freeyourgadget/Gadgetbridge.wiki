@@ -38,7 +38,39 @@ Support for the original Galaxy Buds (2019).
 
 ## Galaxy Buds Pro
 
-TODO
+- Factory reset (in Debug options in Gadgetbridge)
+- Battery readout and plotting for each of the buds and for the case.
+- Find buds function
+- Noise control:
+    - Active Noise Canceling
+        - Level
+    - Ambient Sound
+        - Volume
+- Equalizer
+- Touch events
+    - Switch Noise/Voice Assistant/Volume/Spotify
+        - Switch control
+            - Noise canceling/Ambient
+            - Noise canceling/Off
+            - Ambient/Off
+    - Lock
+    - Double tap edge
+- Settings
+    - Ear detection
+    - Seamless switch
+    - Noise control with one bud
+    - Balance
+    - Game mode
+- Ambient sound
+    - Voice detect
+    - During call
+    - Volume L/R
+    - Tone
+
+
+
+ 
+
 
 ## Pairing
 
