@@ -36,6 +36,10 @@ Support for the original Galaxy Buds (2019).
 - Game mode (no idea if this works, it does not seem to do anything)
 - Pressure relief with Ambient Sound
 
+## Galaxy Buds Pro
+
+TODO
+
 ## Pairing
 
 To add to Gadgetbridge, remove the buds from Android pairing and use Gadgetbridge to scan and then add it in. Allow it to pair. If you have issues pairing, make sure Wear app is either disabled or not installed.
