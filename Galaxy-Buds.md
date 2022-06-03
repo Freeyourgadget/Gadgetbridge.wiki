@@ -38,6 +38,10 @@ Support for the original Galaxy Buds (2019).
 
 ## Galaxy Buds Pro
 
+<img src="images/galaxy_buds_pro.png" alt="galaxy buds pro" width="200">
+
+### Supported features
+
 - Factory reset (in Debug options in Gadgetbridge)
 - Battery readout and plotting for each of the buds and for the case.
 - Find buds function
@@ -66,11 +70,6 @@ Support for the original Galaxy Buds (2019).
     - During call
     - Volume L/R
     - Tone
-
-
-
- 
-
 
 ## Pairing
 
