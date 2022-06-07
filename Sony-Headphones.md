@@ -4,6 +4,7 @@ include_toc: true
 ---
 
 # Supported features
+Note: actual available features per device depends on the device capabilities.
 
 - Ambient Sound Control
     - Off
