@@ -12,7 +12,7 @@
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Pairing]]
  - [[Find phone]]
- - [[Music-info]]
+ - [[Music info]]
  - [[Permissions Explained]]
 
 
