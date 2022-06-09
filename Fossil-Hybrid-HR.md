@@ -92,14 +92,19 @@ Notes:
 
 Unfortunately the device is pretty locked down and it is neccessary to use the official app at least once. This is has two reasons:
 
-1) The device seems to come with a demo firmware that is not functional and needs to be updated once
+1) The device seems to come with a demo firmware that is not functional and needs to be updated once. This can only be done in an official app.
 2) There is a secret per-device key that gets negotiated with the Fossil servers. This process seems to be cryptographically secure, unfortunately.
+
+You have to (later) make sure that the official app and Gadgetbridge do not collide with each other, perhaps have the official app installed on some other device and keep the device/bluetooth off...
 
 We currently know of 4 methods to authenticate the watch and retrieve the auth key. They are outlined here, in increasing complexity:
 
 #### Method 1: Using FossilHRAuthenticator
 
-Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. Use the values displayed in the README for retrieving the key from the Fossil servers.
+There are two possibilities:
+
+1) Fetch the secret key from official servers. This allows the same key to be used in Gadgetbridge and in the official app.
+2) Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. Use the values displayed in the README for retrieving the key from the Fossil servers.
 
 https://github.com/dakhnod/WatchAuthenticator
 
@@ -109,7 +114,7 @@ There is a patched official app which will reveal the key. This will downgrade t
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
-#### Method 3: Get secret key from app cache
+#### Method 3: Get secret key from app cache (Skangen only)
 
 *NOTE: This method needs independent verification, at the time of writing only the author did it*
 
@@ -160,13 +165,28 @@ The procedure is generally speaking (there should be detailed tutorials on using
 
 
 ### Pairing and connecting to Gadgetbridge
+
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
-* Press the + button in Gadgetbridge, long press on the Found "Fossil" Watch, enter the secret key (make sure you have no line breaks or spaces in your input)
-* Go back and tap on the Fossil watch in the list
-* Should connect
+* Press the + button (Connect new device in the menu) in Gadgetbridge
+* In the "Discovery and pairing options" of this screen, you must have the "Disable new BLE scanning" unchecked, otherwise the Fossil will not be discovered. (Or, if you have "Discover unsupported devices" checked, the Fossil watch will be discovered as UNSUPPORTED. You should also check the "Companion device pairing", to allow for example "Find my phone" to work correctly in Android 10 and up.
+* Start discovery and wait for the Fossil watch to be discovered
+* After the watch is found, long press on the "Fossil" Watch in the device list and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the device list.
+* Tap on the Fossil watch in the list, the watch should start connecting now
+* You will be asked to Pair with Fossil. You should pair, otherwise the watch will keep asking to confirm device connection. Companion device pairing may ask for confirmation - confirm it.
+* Watch should connect
+
+### Device name
+
+Depending on your model, the device should show a correct name (Q Commuter, Q Activist, Hybrid HR Collider).
+
+
+### Widgets on the watchface
+
+In order to have widgets (complications) like date, steps, weather... on the watchface, you must enable it in the watch settings: long press middle button → Settings - Dial info → ON
 
 
 ## Usage
+
 ### Using Tasker, Easer or another automation app
 Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comments/en03r9/q_hr_hacks_and_custom_widgets/fva90vk/), [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-50206) and [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-58637).
 
