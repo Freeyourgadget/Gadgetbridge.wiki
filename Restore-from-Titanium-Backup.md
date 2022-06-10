@@ -50,4 +50,17 @@ ACTIVITY_DESCRIPTION                 NO1_F1_ACTIVITY_SAMPLE
 If you restored to a device your device was paired to before, you should be done – and the device should pair fine. If you had to restore to a new device (e.g. as the old one broke), next we need to fix the pairing.
 
 ## Fix the pairing
-TBD
+If you restored to a device which was previously paired to your gadget, Gadgetbridge should simply have connected to it again without any issues. As you're still reading here, this was probably not the case. So most likely you restored to a different device. Now Gadgetbridge thinks it already knows your gadget and doesn't offer it to you for pairing – while your gadget does not know your new device and hence does not connect to it. To fix that, we need to make Gadgetbridge forget the gadget – which will mean all related data will be lost as well. Which we want to keep, so:
+
+1. Backup/Export your data, see [[Data Export Import Merging Processing]]
+2. Now delete your devices from Gadgetbridge
+3. Follow the pairing procedure specific for your device
+4. Once your device is paired again successfully, restore the data from your above export
+
+Now everything should show up fine again. But should at this point watch apps or watch faces be missing from the list in Gadgetbridge, one step of above restore process might be needed to repeat:
+
+1. Quit Gadgetbridge
+2. Check which files/directories from your TitanuimBackup `.tar.gz`s `.external.nodomain.freeyourgadget.gadgetbridge/files` are missing in `/sdcard/Android/data/nodomain.freeyourgadget.gadgetbridge/files` and copy them over again
+3. Start Gadgetbridge
+
+Now everything should be back. Note that some things might need a little time to sync to your gadget (e.g. with the Pebble, it can take several minutes until weather data show up in supported watch faces again), so don't despair (too early).
