@@ -79,4 +79,16 @@ For each app, you can establish detailed filtering rules, allowing to forward or
 <img src=images/notifications/filter02.jpg width=200>
 <img src=images/notifications/filter03.jpg width=200>
 
+### Send notifications to device from other apps
 
+It's possible to send notifications directly to the device using Intents, trough [PebbleKit](PebbleKit-Android-App-Compatibility) notifications. Despite having PebbleKit in the name, these work for any device.
+
+1. In the notification settings page, set `Pebble Messages` to `When screen is off` or `Always`
+2. Send a broadcast:
+
+```bash
+adb shell am broadcast \
+    -a "com.getpebble.action.SEND_NOTIFICATION" \
+    -e "messageType" "PEBBLE_ALERT" \
+    -e "notificationData" '[{"title":"PebbleKitTest","body":"sent from Gadgetbridge"}]'
+```
