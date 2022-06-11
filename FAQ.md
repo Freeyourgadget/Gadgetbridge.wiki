@@ -77,6 +77,9 @@ has been pretty stable. Hopefully it will remain this way :)
 
 ## I have a smart gadget and would like to help
 
+Check if your gadget already has an implementation for one of the similar type/vendor. You could try to use the [Unsupported device 
+pairing](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Home#testing-an-unsupported-device) which allows you to bypass the filter that distinguishes devices and you can add any device to Gadgetbridge as if it was any of the already supported devices. Then, look at older [PRs](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls) and see if you can follow along some of the previous additions.
+
 Look at how you can gather data from communication between the watch and the
 Android phone on which you first must run an app which can already talk to the
 watch.
