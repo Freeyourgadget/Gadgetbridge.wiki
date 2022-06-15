@@ -72,7 +72,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
         }
     ```
     
-    4. Implement the method `DeviceType getSupportedType(GBDeviceCandidate candidate)`. This method will be called during discovery in order to check wether the discovered device is supported by Gadgetbridge. To decide this, you might check further services, the MAC address, or even the device name if you don't know a better way, yet. If you're determined to support the given device candidate, you return the recognized `DeviceType`. Typically this is the one that you return in `getDeviceType()`. If you do *not* recognize the given candidate, return `DeviceType.UNKNOWN` so that another `DeviceCoordinator` can be asked.
+    4. Implement the method `DeviceType getSupportedType(GBDeviceCandidate candidate)`. This method will be called during discovery in order to check whether the discovered device is supported by Gadgetbridge. To decide this, you might check further services, the MAC address, or even the device name if you don't know a better way, yet. If you're determined to support the given device candidate, you return the recognized `DeviceType`. Typically this is the one that you return in `getDeviceType()`. If you do *not* recognize the given candidate, return `DeviceType.UNKNOWN` so that another `DeviceCoordinator` can be asked.
 
     ```java
         @NonNull
@@ -138,7 +138,7 @@ So, that was the first part. With these changes, Gadgetbridge should be able to 
 ## Part 2: Communication
 The next part deals with the communication between Gadgetbridge and your device. This part is very specific to the device and the communication protocol being used.
 
-This code lives in a separate package because it is used by a contiuously running background `Service`. This service is the `nodomain.freeyourgadget.gadgetbridge.service.DeviceCommunicationService`.
+This code lives in a separate package because it is used by a continuously running background `Service`. This service is the `nodomain.freeyourgadget.gadgetbridge.service.DeviceCommunicationService`.
 
 1. Create the package `nodomain.freeyourgadget.gadgetbridge.service.devices.superband4000`
 2. Create a `SuperBand4000DeviceSupport` class in that package. As the super class, choose one of the existing abstract classes like `nodomain.freeyourgadget.gadgetbridge.service.serial.AbstractSerialDeviceSupport` or `nodomain.freeyourgadget.gadgetbridge.service.btle.AbstractBTLEDeviceSupport`, depending on the transport layer.
@@ -622,7 +622,7 @@ When the user removes the device, make sure the remove the user data as well. Th
 
 That's it!
 
-If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to to it.
+If you have a device that does proper analysis for sleep on-device like the Pebble Time, which sends sleep data in a completely different format after a sleep session has ended for super, you will have to do some more work. TODO: explain how to do it.
 
 ## Part 5: Per-user-device settings
 
@@ -638,7 +638,7 @@ There are multiple reasons why we are switching to per-user-device settings:
 
 1) A growing list of devices that are supported let the menu grow and it was
 already  cluttered while most of the devices listed are completely
-uninteresting to users who only uses one single devie
+uninteresting to users who only uses one single device
 
 2) Per-user-device settings allows to configure devices of the same type in a
 different way, this is even necessary for paring keys that some newer
@@ -676,14 +676,14 @@ In this example, your super band supports switching the date format, allows you 
 Those three settings will be combined into a settings activity during
 runtime automatically!
 
-If you need a setting that is not availible in any of the xml files, you have to
+If you need a setting that is not available in any of the xml files, you have to
 create your own. But please keep in mind to use generic key names, do not
 prefix them with your device name or anything! Try to create xml files that
 can be reused for other devices. If you think you need settings that are
 unlikely being reused by other devices, create a
 devicesettings_superband4000.xml file where you collect those setting.
 
-### Accessing settings from you device's support class
+### Accessing settings from your device's support class
 
 To access a SharedPreferences object which is specific to the device in use there is a helper function in `GBApplicaction` called `getDeviceSpecificSharedPrefs()`. 
 
@@ -694,7 +694,7 @@ No you can access the settings by the same key that was defined in the correspon
 
 ### Reacting to changes on the fly
 
-Most alredy defined preferences have a handler that will cause `onSendConfiguration(String config)` to be called in your Support class.
+Most already defined preferences have a handler that will cause `onSendConfiguration(String config)` to be called in your Support class.
 
 For the example of the date format it can look like this:
 
@@ -718,9 +718,9 @@ If you created a new xml file with a new setting you can add a new change handle
 
 ## Part 6: Data about the user
 
-You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains a global place for user data preferences. Class `ActivityUser` is holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accesing the class methods, like for example `activityUser.getHeightCm()`
+You may need to provide some information about the user to the band, like their age (year of birth), height, gender but also some goals - sleep goal, step goal and so on. Gadgetbridge contains a global place for user data preferences. Class `ActivityUser` is holding the common user information needed by most activity trackers. Users can set their preference in `Gadgetbridge → Settings → About you` and you can retrieve this data by accessing the class methods, like for example `activityUser.getHeightCm()`
 
-Some of these user data might also be dependent on their preference of units - metric or imperial. This is handled by a global settings `Gadgetbridge → Settings → Language and refion settings`, accesible via `GBApplication.getPrefs().getString(SettingsActivity.PREF_MEASUREMENT_SYSTEM, GBApplication.getContext().getString(R.string.p_unit_metric))`.
+Some of these user data might also be dependent on their preference of units - metric or imperial. This is handled by a global settings `Gadgetbridge → Settings → Language and region settings`, accesible via `GBApplication.getPrefs().getString(SettingsActivity.PREF_MEASUREMENT_SYSTEM, GBApplication.getContext().getString(R.string.p_unit_metric))`.
 
 
 
