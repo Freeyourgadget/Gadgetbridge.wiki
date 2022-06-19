@@ -15,7 +15,7 @@ This is very difficult to answer and it depends on your needs and style, for
 example if you want the device for sports, for development, for notifications
 and so on. [[Pebble]] used to be the main driving force for features in
 Gadgetbridge and it had a lot of functions, including writing own apps for the
-watch. Unfortunately, with Pebble being largely out or the market, devices like
+watch. Unfortunately, with Pebble being largely out of the market, devices like
 Miband/Amazfit bands and watches have gained a lot of popularity and have good
 support in Gadgetbridge, however, they now require you to first obtain a secret
 key from the official app before you can pair them with Gadgetbridge.
