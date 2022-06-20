@@ -26,16 +26,18 @@
 
 **Smart Device Related**
  - [[Bangle.js]]
- - [[Pebble]]
- - [[PineTime]]
-     - [InfiniTime](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/PineTime#infinitime)
+ - [Casio devices](Casio)
+     - [Casio GB-5600B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+     - [Casio GB-6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+     - [Casio GB-X6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+     - [Casio GBD-200](Casio-GBX-100%2FGBD-200)
+     - [Casio GBD-H1000](Casio-GBX-100%2FGBD-200)
+     - [Casio GBX-100](Casio-GBX-100%2FGBD-200)
+     - [Casio STB-1000](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
+ - [[FitPro]]
+ - [[Fossil Hybrid HR]]
+ - [[HPlus]]
  - [Huami devices](Mi-Band)
-    - [[Mi Band 1]]
-    - [[Mi Band 2]]
-    - [[Mi Band 3]]
-    - [[Mi Band 4]]
-    - [[Mi Band 5]]
-    - [[Mi Band 6]]
     - [[Amazfit Band 5]]
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
@@ -46,18 +48,16 @@
     - [[Amazfit GTR]]
     - [[Amazfit GTS]]
     - [[Amazfit Neo]]
- - [[HPlus]]
+    - [[Mi Band 1]]
+    - [[Mi Band 2]]
+    - [[Mi Band 3]]
+    - [[Mi Band 4]]
+    - [[Mi Band 5]]
+    - [[Mi Band 6]]
  - [[MyKronoz ZeTime]]
- - [Casio devices](Casio)
-     - [Casio GB-X6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
-     - [Casio GB-6900B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
-     - [Casio GB-5600B](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
-     - [Casio STB-1000](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
-     - [Casio GBX-100](Casio-GBX-100%2FGBD-200)
-     - [Casio GBD-200](Casio-GBX-100%2FGBD-200)
-     - [Casio GBD-H1000](Casio-GBX-100%2FGBD-200)
- - [[Fossil Hybrid HR]]
- - [[FitPro]]
+ - [[Pebble]]
+ - [[PineTime]]
+     - [InfiniTime](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/PineTime#infinitime)
  - [[SMA]]
 
 **Wireless Earbuds**
