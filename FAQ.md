@@ -13,27 +13,52 @@ watches but also ear buds, multimeters and other gadgets.
 
 This is very difficult to answer and it depends on your needs and style, for
 example if you want the device for sports, for development, for notifications
-and so on. [[Pebble]] used to be the main driving force for features in
+and so on.
+
+### Pebble
+
+[[Pebble]] used to be the main driving force for features in
 Gadgetbridge and it had a lot of functions, including writing own apps for the
-watch. Unfortunately, with Pebble being largely out of the market, devices like
+watch. The step counting was not great, but notification and things like SMS replies from the watch were nice.
+
+### Amazfit/Mibands
+
 Miband/Amazfit bands and watches have gained a lot of popularity and have good
-support in Gadgetbridge, however, they now require you to first obtain a secret
+support in Gadgetbridge. They have fairly accurate step and heart rate sensors. Sleep cycles (light/deep sleep) are not accurately discovered, but the heart rate pattern allows you to observe your sleep patterns very well. Support in Gadgetbridge also includes workout tracking and newly (in nigltly releases) also workouts that require GPS.
+
+The new Amazfit/Miband devices  now require you to first obtain a secret
 key from the official app before you can pair them with Gadgetbridge.
+
 [[Amazfit Bip]] watch and the [[Mi Band 3]] band were the last devices that did
-not require obtaining of this secret paring code for pairing. [[Mi Band 5]]
-requires obtaining of the secret pairing key but the communication between the
+not require obtaining of this secret paring code for pairing. 
+
+[[Mi Band 5]] requires obtaining of the secret pairing key but the communication between the
 band and the watch is not encrypted and thus this device is nice for reverse
-engineering. [[Mi Band 6]] is a really nice band with good font support, full
-front-face screen display and great features but the communication is even more
+engineering.
+
+[[Mi Band 6]] is a really nice band with good font support, full
+front-face screen display and great features. The communication is even more
 locked down: to pair you must first get the secret key and it is not possible
 to just observe the Bluetooth traffic for reverse engineering because the data
-is encrypted. [[Bangle.js]], mainly in it's version 2 is quite popular and has
+is encrypted.
+
+### Bangle.js
+
+[[Bangle.js]], mainly in it's version 2 is quite popular and has
 good features, ongoing development, own apps and is completely open, but it may
-not be as polished as the commercial products. Same can be said about the
+not be as polished as the commercial products. It allowa own apps and sending of custom data via Intents.
+
+### PineTime
+
+Same can be said about the
 [[PineTime]] which is also an open source smart watch where firmware is a work
-in progress with features being gradually added in. [[Fossil Hybrid HR]] is
+in progress with features being gradually added in.
+
+### Fossil
+
+[[Fossil Hybrid HR]] is
 another very popular watch with a lot of features, possibility to create own
-apps but it also requires to get a secret key before you can pair it with
+apps, send custom data via Intents. Sports tracking features are not bad but are not great, there is no sleep tracking (in Gadgetbridge). It requires you to use it with the official app at least once and also to get a secret key before you can pair it with
 Gadgetbridge.
 
 ## Do you support watches with Asteroid OS?
