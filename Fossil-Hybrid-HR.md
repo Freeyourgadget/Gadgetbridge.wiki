@@ -243,7 +243,7 @@ The Hybrid HR supports installing apps from non-official sources, even though th
 
 Developers can use the [Fossil HR SDK](https://github.com/dakhnod/Fossil-HR-SDK) and its examples to develop new apps.
 
-One example of a ready made app is [Better Timer](https://github.com/dakhnod/Fossil-HR-SDK/releases). It replaces the default Stopwatch App and includes timer, stopwatch and alarm functionality combined in one app. To install, simply download the .wapp file on your phone, then upload it using the Gadgetbridge App Manager.
+One example of a ready made app is [Better Timer](https://github.com/dakhnod/Fossil-HR-Timer). It replaces the default Stopwatch App and includes timer, stopwatch and alarm functionality combined in one app. To install, simply download the .wapp file on your phone, then upload it using the Gadgetbridge App Manager.
 
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
