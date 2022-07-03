@@ -16,7 +16,7 @@ In order to provide data "on the wrist", Gadgetbridge must get the data first. S
 
 ## Can we have a weather app implemented directly into Gadgetbridge?
 
-No, as this would require network permission, see [here](user-content-why-does-gadgetbridge-ask-for-so-many-permissions).
+No, as this would require network permission, see [here](FAQ#user-content-why-does-gadgetbridge-ask-for-so-many-permissions).
 
 ## What is the best device for Gadgetbridge
 
