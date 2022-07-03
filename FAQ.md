@@ -9,6 +9,15 @@ include_toc: true
 No, Gadgetbridge is an Android companion app for smart devices like bands,
 watches but also ear buds, multimeters and other gadgets.
 
+
+## Why does Gadgetbridge ask for so many permissions?
+
+In order to provide data "on the wrist", Gadgetbridge must get the data first. See [[Permissions-Explained]] for more details. To ensure that none of the accessed data is ever forwarded anywhere, Gadgetbridge does not have (and will not have) Android network permission, which means that Gadgetbridge has no means of sending any data anywhere. This is one of the most critical safeguards in the Gadgetbridge permission system.
+
+## Can we have a weather app implemented directly into Gadgetbridge?
+
+No, as this would require network permission, see [here](why-so-many-permissions).
+
 ## What is the best device for Gadgetbridge
 
 This is very difficult to answer and it depends on your needs and style, for
