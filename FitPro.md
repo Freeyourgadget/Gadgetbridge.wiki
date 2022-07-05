@@ -1,8 +1,8 @@
-# FitPro devices (M6 band)
+# FitPro devices (devices that use FitPro app)
 
-The device used for the implementation was the M6 band (software version was 0.0.1 and no way to update) but very likely all bands as supported by the same protocol (likely by the FitPro app) will work. For this, their name will need to be added to Gadgetbridge. Currently, the M6 and M4 have been added.
+The band used for the implementation was called `M6` (software version was 0.0.1 and no way to update) but very likely all bands as supported by the same protocol (by the FitPro app) will work. For this, their name will need to be added to Gadgetbridge. Currently `M6`, `M4`, `LH716`, `Sunset 6`, `Watch7` and `Fit1900` have been added. If you have a band which works with the FitPro app and Gadgetbridge discovers it as "Unsupported", you can try to use the "[Add unsupported device](Home#testing-an-unsupported-device)" and choose FitPro as the type of band. Then check if features work OK and report the device in the issue tracker, so we can add it to the list of supported names.
 
-This is an OK device for notifications, weather and occasional music control. The display is not "full screen" as claimed and it only has one button and no touch screen so the menu control is based on short and long taps. Steps counting massively adds steps, so one should not rely on it too much. Same with the heart data - the measurements are super... fun. Battery seems to last for about three days.
+This is an OK device for notifications, weather and occasional music control. The display is not "full screen" as claimed and it only has one button and no touch screen so the menu control is based on short and long taps. Steps counting massively adds steps, so one should not rely on it too much. Same with the sleep and heart data - the measurements are super... fun. Battery seems to last for between three to five days.
 
 
 ## Pairing, connection, reconnecting and general device "security"
@@ -16,7 +16,7 @@ The "reconnect" parameter in the device coordinator is set to true, to try to co
 ## Implemented Features:
 
 - Discovery, pairing and initialization is implemented, of course
-- Set date time
+- Set date and time
 - Get device info and battery info. On the fly battery notification doesn't seem to be supported by the band. Also charging indication is not available from the band.
 - Messages, calls and app notifications with some icons. It seems to support UTF characters.
 - Find band, find phone. The `find band` vibration is very short, but if you first request heart rate measurement and immediatelly after you use the "Find lost device", the band will keep vibrating indefinitively. You can stop it with the "Found it".
@@ -26,7 +26,7 @@ The "reconnect" parameter in the device coordinator is set to true, to try to co
 - Media button events, mapped to `previous`, `pause` and `next` music controls.
 - Camera buttons events are received but not handled further. In the future, these could be mapped to some custom actions, like take a photo, if we have support for it... This type of control seems to allow to prepare for a shot and then it fires with a wrist turn.
 - Heart rate fetching - fetches heartrate, pressure and SpO2. These values are just a joke... but they do get stored to the database. Only HR can be seen in the charts.
-- Continuous heart rate - this setting doesn't seem to work on any of my bands but worked on a device with very similar protocol, so i kept this in.
+<!-- removed - Continuous heart rate - this setting doesn't seem to work on any of my bands but worked on a device with very similar protocol, so i kept this in. -->
 - Fetch "day summary" step/distance/calories statistics (this is not per minute data) - is implemented in the code but the data is not used anywhere.
 - Steps counting - the band provides steps in 5 minute chunks. This means that often after data fetching, few of the most recent data "seems missing" (the last few, maximum up to five minutes) The original app shows the "day summary steps" to the user to get around that. Gadgetbridge calculates real steps from the real provided activity data. Steps, distance and calories are fetched, only steps are presented in the charts.
 - Sleep data - the band provides sleep (light sleep, deep sleep, awake) in 15 minute chunks.
@@ -75,3 +75,8 @@ The protocol seems to be a variation on a frequently used style of communication
 - Frida script to list classes and get console log (could also be retrieved simply via adb) of 
 the FitPro app, available in the [Gadgetbridge-tools repo](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools/src/branch/main/fitpro).
  - I have also found [this project](https://github.com/vanous/MFitX/blob/AntiGoogle/app/src/main/java/anonymouls/dev/mgcex/app/backend/LM517CommandInterpreter.kt) which seem to already fetch some stuff and do other things.
+
+### MTU
+
+Some bands do require MTU size of 20. Other bands do not require it but work OK with this value.
+
