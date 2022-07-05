@@ -76,6 +76,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | timerApp | 3.8 | Yes | Countdown timer |
 | weatherApp | 3.9 | Yes | Shows weather info |
 | wellnessApp | 3.14 | Yes | Health dashboard |
+| commuteApp | 2.5 | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
 | workoutApp | N/A | Yes | Records workouts. Built into firmware. |
 | themeApp | N/A | Yes | Hidden on-watch watchface switcher. Built into firmware. |
 | snakeApp | 2.4 | No | Snake game |
