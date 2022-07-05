@@ -1,3 +1,7 @@
+---
+gitea: none
+include_toc: true
+---
 # FitPro devices (devices that use FitPro app)
 
 The band used for the implementation was called `M6` (software version was 0.0.1 and no way to update) but very likely all bands as supported by the same protocol (by the FitPro app) will work. For this, their name will need to be added to Gadgetbridge. Currently `M6`, `M4`, `LH716`, `Sunset 6`, `Watch7` and `Fit1900` have been added. If you have a band which works with the FitPro app and Gadgetbridge discovers it as "Unsupported", you can try to use the "[Add unsupported device](Home#testing-an-unsupported-device)" and choose FitPro as the type of band. Then check if features work OK and report the device in the issue tracker, so we can add it to the list of supported names.
