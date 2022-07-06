@@ -648,6 +648,11 @@ devices require to be obtained before using Gadgetbridge.
 not understand why they are presented options that won't work on their
 device.
 
+### Note about translations
+    
+Do not add translations by editing the language variants of strings.xml directly as this creates merge conflicts between Codeberg git repo and Weblate git repo. Always use Weblate, as per [info in the wiki](Translating-Gadgetbridge).
+
+
 ### Adding list of supported settings to the device coordinator class
 
 Technically you provide a list of xml snippets that are combined to a
