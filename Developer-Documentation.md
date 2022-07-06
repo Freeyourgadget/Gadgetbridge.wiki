@@ -171,7 +171,9 @@ One should try to re-use existing preferences. When adding new preferences, thes
 
 The [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org/adding_battery_stats.html) blog post is a friendly documentation of the steps needed to add a new feature to Gadgetbridge and it touches on several important parts - adding a new database table, hooking up device bluetooth events, storing data, adding a chart screen and so on.
 
-
+### Translations
+    
+Do not add translations by editing the language variants of strings.xml directly as this creates merge conflicts between Codeberg git repo and Weblate git repo. Always use Weblate, as per [info in the wiki](Translating-Gadgetbridge).
 
 
 # Short introduction to git and the related workflow
