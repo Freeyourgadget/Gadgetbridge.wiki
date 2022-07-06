@@ -26,7 +26,8 @@ If you get the error "Element cannot be installed" or "The file format is not su
 
 fw ver   | tested | known&nbsp;issues | res ver | fw-md5 | res-md5 
 ---------|--------|-------------------|---------|--------|---------
-1.0.1.54 | yes    | ? | ? | (preinstalled) | (preinstalled)
+1.0.1.54 | yes    | ? | v104 | (preinstalled) | (preinstalled)
+1.0.1.64 | yes    | ? | v106 | 5059569a309ce4447ead190f1d2ba778 | eb1c8065f5db04757f1a10754c0ccabf
 
 
 ## Custom Font (Emoji and Accented Characters)
