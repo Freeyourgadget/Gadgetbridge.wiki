@@ -1,4 +1,4 @@
-The preferred way to contribute translations is by using Weblate at https://hosted.weblate.org/engage/freeyourgadget/
+The way to contribute translations is by using Weblate at https://hosted.weblate.org/engage/freeyourgadget/
 
 To start translating, please 
 * create a Weblate account
