@@ -683,6 +683,19 @@ can be reused for other devices. If you think you need settings that are
 unlikely being reused by other devices, create a
 devicesettings_superband4000.xml file where you collect those setting.
 
+#### Customizing settings
+
+Look at how some devices utilize `getDeviceSpecificSettingsCustomizer` which allows to provide some device specific settings modifications without putting all the logic into a single global class.
+
+#### Settings grouping
+
+Device settings are grouped into three coordinators, in order not to have one super long settings screen:
+
+- `getSupportedDeviceSpecificSettings` → settings related to the device itself
+- `getSupportedDeviceSpecificApplicationSettings` → device's settings that are related to the application (like charts, connections...)
+- `getSupportedDeviceSpecificAuthenticationSettings` → if the device requires some special authentification key or something, add the preference here. On long tap on the device in the pairing screen, these settings will be made visible. Look at how this is used and you can even add some extra info screens, to make it more clear why these are needed or what needs to be done.
+
+
 ### Accessing settings from your device's support class
 
 To access a SharedPreferences object which is specific to the device in use there is a helper function in `GBApplicaction` called `getDeviceSpecificSharedPrefs()`. 
