@@ -93,16 +93,16 @@ The app names in the table above can be used in the custom menu companion app. S
 | DN1.0.2.14r.v4     | | 2af029ab917ed7825287f69abd2b4904 |  |
 | DN1.0.2.16r.v9     | | 06a7f6d32c36ddea28019805e76c6c32 | ok |
 | DN1.0.2.17r.v5     | 4.3.0 | 387a2645c5f4117e294afeeb2c17b797 | ok |
-| DN1.0.2.18r.v9     | 4.4.0 | 9695d8562b4d6b8ee0f4461dc5633370 | works, but see notes
-| DN1.0.2.19r.v5     | |                                  | works, but see notes
-| DN1.0.2.19r.v7     | 4.5.0 | b0194f9ad9346319d20ee29b67c22dd6 | works, but see notes
-| DN1.0.2.20r.v5     | 4.6.0 |                                  | works, but see notes |
-| DN1.0.2.21r.v1     | 4.6.0 | ec75a07a151ef6b57a8fe4ad607371eb | upgrading will invalidate your auth key, works, but see notes |
-| DN1.0.2.22r.v4     | 4.7.0 | b9b9bafcbcde0b6c08f8cdb6c086de9c | works, but see notes |
-| DN1.0.2.22r.v5     | 4.8.0 | 0cb3bc6391b3c9a546afecbc53e70f07 | works, but see notes |
-| DN1.0.2.23r.v2     | 4.9.0 | 981c168fb879047accdc22a5b695393c | works, but see notes |
-| DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | works, but see notes |
-| DN1.0.3.0r.v8      | 5.0.1 | c9a2cca8f2bd2b09869c648ef8b4de15 | works, but see notes |
+| DN1.0.2.18r.v9     | 4.4.0 | 9695d8562b4d6b8ee0f4461dc5633370 | ok
+| DN1.0.2.19r.v5     | |                                  | ok
+| DN1.0.2.19r.v7     | 4.5.0 | b0194f9ad9346319d20ee29b67c22dd6 | ok
+| DN1.0.2.20r.v5     | 4.6.0 |                                  | ok |
+| DN1.0.2.21r.v1     | 4.6.0 | ec75a07a151ef6b57a8fe4ad607371eb | upgrading to this version will invalidate your auth key, see notes |
+| DN1.0.2.22r.v4     | 4.7.0 | b9b9bafcbcde0b6c08f8cdb6c086de9c | ok |
+| DN1.0.2.22r.v5     | 4.8.0 | 0cb3bc6391b3c9a546afecbc53e70f07 | ok |
+| DN1.0.2.23r.v2     | 4.9.0 | 981c168fb879047accdc22a5b695393c | ok |
+| DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | ok |
+| DN1.0.3.0r.v8      | 5.0.1 | c9a2cca8f2bd2b09869c648ef8b4de15 | ok |
 
 Notes:
 
