@@ -102,6 +102,7 @@ The app names in the table above can be used in the custom menu companion app. S
 | DN1.0.2.22r.v5     | 4.8.0 | 0cb3bc6391b3c9a546afecbc53e70f07 | works, but see notes |
 | DN1.0.2.23r.v2     | 4.9.0 | 981c168fb879047accdc22a5b695393c | works, but see notes |
 | DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | works, but see notes |
+| DN1.0.3.0r.v8      | 5.0.1 | c9a2cca8f2bd2b09869c648ef8b4de15 | works, but see notes |
 
 Notes:
 
