@@ -49,7 +49,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Heart rate              | Yes       | Yes |
 | Sleep tracking          | No        | Yes | Not tracked by watch but calculated by algorithm in official app |
 | GPS workouts            | Yes       | Yes | Needs OpenTracks 3.29.0 or later installed |
-| Phone notifications     | Yes       | Yes |
+| Phone notifications     | Yes       | Yes | Settings under `Notification settings` in Gadgetbride menu, not in device settings
 | Call accept/decline     | Yes       | Yes |
 | Dismiss call with SMS   | Yes       | Yes |
 | Weather info            | Yes       | Yes | See https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Weather
