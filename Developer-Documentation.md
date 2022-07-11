@@ -180,8 +180,6 @@ Do not add translations by editing the language variants of strings.xml directly
 
 Git can be intimidating and being familiar with it takes some getting use to. There are numerous resources on the internet, like the [Dangit, Git!?!](https://dangitgit.com/en) or [Git documentation](https://git-scm.com/doc). Here is a short, opinionated, by no means comprehensive guide to the typical steps that are needed when working with Gadgetbridge code and repo. Use this as a simple guide but do make sure to read-up on git more in other places, in documentation and so on. If you spot an issue, please edit it too, to help other to be more confident and comfortable when using git.
 
-
-
 ## Forking the repository
 
 Initial step: fork the Gadgetbridge repo on Codeberg to have your own repo. You do this by using the `Fork` button on the [Gadgetbridge repo page](https://codeberg.org/Freeyourgadget/Gadgetbridge). This will create your copy of the repo in Codeberg, under your `username`. The username will be unique to you, so in this steps, `username` indicates a Codeberg and you must replace it with your username if you copy/paste these commands. As this copy is sitting on the remote Codeberg server, we will refer to it as a `remote` or as `origin`. In order to work with the code, you will need to make a local copy via cloning:
@@ -250,7 +248,8 @@ This updates your local master to be the same as upstream.
 
 You must also ensure, that your branch is actually based on the master. You do this by rebasing on top of the master:
 
-- First, switch to your branch: `git checkout my-branch`
+- Switch to the master and make sure it is up to date with upstream: `git pull upstream master`
+- Switch back to your branch: `git checkout my-branch`
 - Then "rebase" it on top of the remote master: `git rebase upstream/master`
 
 ## Resetting the master to the upstream
@@ -265,27 +264,25 @@ Sometimes, you mess things up badly and want to make sure that your `local maste
 
 The `git rebase` command is very power full and allows you to do many things, like remove, re-order or squash commits, edit the commit message and so on. Read-up about it in the documentation. One of the things it can do is to allow you to selectively squash commits. This can be done in an interactive way by using the `-i` option and choosing a commit where you want to start. As the action of using the `rebase` still makes a commit, so somewhat counter intuitively you must choose "one commit before the start" of your commits:
 
-`git rebase -i xxx-one-before-the-start-of-your-commits`
+`git rebase -i one-commit-before-the-start-of-your-commits`
 
-In the text editor that is opened for you, you leave the first line intact and edit the `pick` word in front of the commits. For example by changing the `pick` to `squash` (or to `s`), this commit will be squashed to the one above it.
+In the text editor that is opened for you, you leave the first line intact and edit the `pick` word in front of the commits on the following lines. For example by changing the `pick` to `squash` (or to `s`), this commit will be squashed to the one above it. As mentioned, leave the first line intact. Save and close the file, which will invoke the squashing.
 
 ## Force pushing 
 
-As the above-mentioned rebase actions overwrite git history, if you have previously pushed to your remote, you must force push now. You can only do this for your private work and should not do this if you share the repo with other people, because this breaks things for the (again, read-up about it). But for your work and/or while working alone in a dedicated branch, this is OK. You can also do this even if this branch is used as a pull/merge request.
+As the above-mentioned rebase actions overwrite git history, if you have previously pushed to your remote, you must force push now. You should not do this if this is for example a master branch and you share the repo with other people, because this breaks things for them (again, read-up about it). But for your work and/or while working alone in a dedicated branch, this is OK. You will also do this quite a bit if this branch is used as a pull/merge request.
 
 `git push -f origin new-branch`
 
 
+## Testing a pull request
 
+When people submit a pull request (PR), you can clone it and test it quite easily: `git pull upstream pull/1234/head:branch_name`. This will clone a PR number `1234` into a local branch called `branch_name`. Now the branch is local and you can work with it like with any other branch.
+    
 
-
-
-
-
-
-
-
-
+## An UNDO for git
+    
+As long as you added and commited your files and did not accidentally erased the `.git` folder, you can mostly recover all your commits even if you for example squashed or removed them or removed a complete branch. Use `git reflog`, (short for "reference logs") to get a list of previous commits and changes. Here you can note the commit hashes and get them back for example by cherry-picking: `git cherry-pick commit_hash`.
 
 
 
