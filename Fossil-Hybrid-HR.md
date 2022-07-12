@@ -199,7 +199,9 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * Start discovery and wait for the Fossil watch to be discovered
 * After the watch is found, long tap on the "Fossil" Watch in the device list, scroll down, and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the list of devices.
 
-<img src=./images/fossil/fossil_pair.png />
+<img src=./images/fossil/fossil_pair_01.png />
+<img src=./images/fossil/fossil_pair_02.png />
+<img src=./images/fossil/fossil_pair_03.png />
 
 * Tap on the Fossil watch in the list, the watch should start connecting now
 * You will be asked to Pair with Fossil. You should pair, otherwise the watch will keep asking to confirm device connection. Companion device pairing may ask for confirmation - confirm it.
