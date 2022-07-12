@@ -26,17 +26,17 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 
 ## Screenshots
 Screenshots and photos to give an impression of the actual usage. Click on the images for larger versions.
-<a href=images/fossil/fossil_01.jpeg><img src=images/fossil/fossil_01.jpeg width=200></a>
-<a href=images/fossil/fossil_02.jpeg><img src=images/fossil/fossil_02.jpeg width=200></a>
-<a href=images/fossil/fossil_03.jpeg><img src=images/fossil/fossil_03.jpeg width=200></a>
-<a href=images/fossil/fossil_04.jpeg><img src=images/fossil/fossil_04.jpeg width=200></a>
+<a href=raw/images/fossil/fossil_01.jpeg><img src=images/fossil/fossil_01.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_02.jpeg><img src=images/fossil/fossil_02.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_03.jpeg><img src=images/fossil/fossil_03.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_04.jpeg><img src=images/fossil/fossil_04.jpeg width=180></a>
 
 <sup>The main screen, the watchface designer, the app manager, and the custom menu editor</sup>
 
-<a href=images/fossil/fossil_05.jpeg><img src=images/fossil/fossil_05.jpeg width=200></a>
-<a href=images/fossil/fossil_06.jpeg><img src=images/fossil/fossil_06.jpeg width=200></a>
-<a href=images/fossil/fossil_07.jpeg><img src=images/fossil/fossil_07.jpeg width=200></a>
-<a href=images/fossil/fossil_08.jpeg><img src=images/fossil/fossil_08.jpeg width=200></a>
+<a href=raw/images/fossil/fossil_05.jpeg><img src=images/fossil/fossil_05.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_06.jpeg><img src=images/fossil/fossil_06.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_07.jpeg><img src=images/fossil/fossil_07.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_08.jpeg><img src=images/fossil/fossil_08.jpeg width=180></a>
 
 <sup>Watchface with regular widgets, watchface with custom widgets, custom menu, and snake game</sup>
 
