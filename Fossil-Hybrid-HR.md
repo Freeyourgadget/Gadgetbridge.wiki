@@ -33,10 +33,10 @@ Screenshots and photos to give an impression of the actual usage. Click on the i
 
 <sup>The main screen, the watchface designer, the app manager, and the custom menu editor</sup>
 
-<a href=raw/images/fossil/fossil_05.jpeg><img src=images/fossil/fossil_05.jpeg width=180></a>
-<a href=raw/images/fossil/fossil_06.jpeg><img src=images/fossil/fossil_06.jpeg width=180></a>
-<a href=raw/images/fossil/fossil_07.jpeg><img src=images/fossil/fossil_07.jpeg width=180></a>
-<a href=raw/images/fossil/fossil_08.jpeg><img src=images/fossil/fossil_08.jpeg width=180></a>
+<a href=raw/images/fossil/fossil_05.png><img src=images/fossil/fossil_05.png width=180></a>
+<a href=raw/images/fossil/fossil_06.png><img src=images/fossil/fossil_06.png width=180></a>
+<a href=raw/images/fossil/fossil_07.png><img src=images/fossil/fossil_07.png width=180></a>
+<a href=raw/images/fossil/fossil_08.png><img src=images/fossil/fossil_08.png width=180></a>
 
 <sup>Watchface with regular widgets, watchface with custom widgets, custom menu, and snake game</sup>
 
