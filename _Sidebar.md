@@ -14,6 +14,7 @@
  - [[Find phone]]
  - [[Music info]]
  - [[Permissions Explained]]
+ - [[Firmware Update]]
 
 
 **Sports/Activities**
