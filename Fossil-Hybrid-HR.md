@@ -27,11 +27,11 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 ## Screenshots
 Screenshots and photos to give an impression of the actual usage. Click on the images for larger versions.
 
-[![Main screen](https://i.imgur.com/QlVhSoHm.png)](https://i.imgur.com/QlVhSoH.png) [![Watchface designer](https://i.imgur.com/9m3u3G1m.png)](https://i.imgur.com/9m3u3G1.png) [![App manager](https://i.imgur.com/Vv1UN8Fm.png)](https://i.imgur.com/Vv1UN8F.png) [![Custom menu editor](https://i.imgur.com/8rdARj4m.png)](https://i.imgur.com/8rdARj4.png)
+[![Main screen](images/fossil/fossil_01.jpeg)](images/fossil/fossil_01.jpeg) [![Watchface designer](images/fossil/fossil_02.jpeg)](images/fossil/fossil_02.jpeg) [![App manager](images/fossil/fossil_03.jpeg)](images/fossil/fossil_03.jpeg) [![Custom menu editor](images/fossil/fossil_04.jpeg)](images/fossil/fossil_04.jpeg)
 
 <sup>The main screen, the watchface designer, the app manager, and the custom menu editor</sup>
 
-[![Watchface with regular widgets](https://i.imgur.com/NVkTSPlb.png)](https://i.imgur.com/NVkTSPl.png) [![Watchface with custom widgets](https://i.imgur.com/1HKgzvMb.png)](https://i.imgur.com/1HKgzvM.png) [![Custom menu](https://i.imgur.com/vSj1kNCb.png)](https://i.imgur.com/vSj1kNC.png) [![Snake game](https://i.imgur.com/SgmfPeOb.png)](https://i.imgur.com/SgmfPeO.png)
+[![Watchface with regular widgets](images/fossil/fossil_05.jpeg)](images/fossil/fossil_05.jpeg) [![Watchface with custom widgets](images/fossil/fossil_06.jpeg)](images/fossil/fossil_06.jpeg) [![Custom menu](images/fossil/fossil_07.jpeg)](images/fossil/fossil_07.jpeg) [![Snake game](images/fossil/fossil_08.jpeg)](images/fossil/fossil_08.jpeg)
 
 <sup>Watchface with regular widgets, watchface with custom widgets, custom menu, and snake game</sup>
 
@@ -192,7 +192,10 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * Press the + button (Connect new device in the menu) in Gadgetbridge
 * In the "Discovery and pairing options" of this screen, you must have the "Disable new BLE scanning" unchecked, otherwise the Fossil will not be discovered. (Or, if you have "Discover unsupported devices" checked, the Fossil watch will be discovered as UNSUPPORTED. You should also check the "Companion device pairing", to allow for example "Find my phone" to work correctly in Android 10 and up.
 * Start discovery and wait for the Fossil watch to be discovered
-* After the watch is found, tap on the gear icon under the "Fossil" Watch in the device list, scroll down, and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the device list.
+* After the watch is found, long tap on the "Fossil" Watch in the device list, scroll down, and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the list of devices.
+
+<img src=./images/fossil/fossil_pair.png />
+
 * Tap on the Fossil watch in the list, the watch should start connecting now
 * You will be asked to Pair with Fossil. You should pair, otherwise the watch will keep asking to confirm device connection. Companion device pairing may ask for confirmation - confirm it.
 * Watch should connect
