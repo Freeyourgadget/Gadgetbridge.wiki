@@ -1,3 +1,4 @@
+[WARNING]: <> (Do not rename this page, it is linked from the app!)
 ## Pairing
 
 Read this whole info to the end. These instructions are known to work but not following the steps exactly will cause issues.
