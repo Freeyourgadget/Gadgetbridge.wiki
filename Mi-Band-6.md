@@ -1,3 +1,5 @@
+[WARNING]: <> (Do not rename this page, it is linked from the app!)
+
 ### Contents
 * [[Pairing]]
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
@@ -10,6 +12,7 @@
 * [Sleep Detection](Huami-Deep-Sleep-Detection)
 
 #### New auth protocol
+[WARNING]: <> (Do not rename this section, it is linked from the app!)
 
 If you get a "Update the app to latest version" message on the band, make sure to check the "New Auth Protocol" in the device settings in Gadgetbridge:
 
