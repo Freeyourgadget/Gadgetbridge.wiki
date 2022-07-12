@@ -1,3 +1,5 @@
+[WARNING]: <> (Do not rename this page, it is linked from the app!)
+
 ## CAUTION
 
 This feature **has the potential to brick your device**! That said, this has never happened to any of the developers through flashing, but remember **you're doing this at your own risk**.
