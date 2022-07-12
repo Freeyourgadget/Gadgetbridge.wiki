@@ -25,4 +25,4 @@ Since we may not distribute the firmware you will have to do a little work to ge
 - [[Amazfit Cor 2 Firmware Update]]
 - [[Mi Band Firmware Update]]
 - [[Pebble Firmware updates]]
-- [[Fossil Hybrid HR]]
+- [Fossil Hybrid HR](Fossil-Hybrid-HR#user-content-known-firmware-versions)
