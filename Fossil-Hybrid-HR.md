@@ -60,7 +60,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Weather info            | Yes       | Yes | See https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Weather
 | Physical buttons        | Yes       | Yes |
 | Music info and control  | Yes       | Yes |
-| Alarms                  | Yes       | Yes |
+| Alarms                  | Yes       | Yes | Last alarm slot is used for quick alarm set from the [Widget](Widget).
 | Watchface configuration | Yes       | Yes | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
 | Google Fit integration  | No        | Yes | Gadgetbridge has no internet permissions |
 | Privacy friendly        | Yes       | No | |
