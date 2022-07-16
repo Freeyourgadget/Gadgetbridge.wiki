@@ -70,22 +70,22 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Custom widgets          | Yes       | No | |
 
 ### Known watch apps
-| App name | Version | Official | Description |
-| -------- | ------- | -------- | ----------- |
-| launcherApp | 3.8  | Yes | New on-watch menu introduced with official app v5 |
-| settingApp | 3.11 | Yes | Settings menu |
-| notificationsPanelApp | 3.4 | Yes | Notifications list and actions |
-| musicApp | 3.4 | Yes | Music control |
-| ringPhoneApp | 3.7 | Yes | Locate phone from watch by ringing it |
-| stopwatchApp | 3.5 | Yes | Stopwatch |
-| timerApp | 3.8 | Yes | Countdown timer |
-| weatherApp | 3.9 | Yes | Shows weather info |
-| wellnessApp | 3.14 | Yes | Health dashboard |
-| commuteApp | 2.5 | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
-| workoutApp | N/A | Yes | Records workouts. Built into firmware. |
-| themeApp | N/A | Yes | Hidden on-watch watchface switcher. Built into firmware. |
-| snakeApp | 2.4 | No | Snake game |
-| timerApp | 2.4 | No | Integrated timer/stopwatch/alarm app |
+| App name              | Version | Official | Description |
+| --------------------- | ------- | -------- | ----------- |
+| launcherApp           | 3.8  | Yes | New on-watch menu introduced with official app v5 |
+| settingApp            | 3.12 | Yes | Settings menu |
+| notificationsPanelApp | 3.5  | Yes | Notifications list and actions |
+| musicApp              | 3.4  | Yes | Music control |
+| ringPhoneApp          | 3.7  | Yes | Locate phone from watch by ringing it |
+| stopwatchApp          | 3.5  | Yes | Stopwatch |
+| timerApp              | 3.8  | Yes | Countdown timer |
+| weatherApp            | 3.10 | Yes | Shows weather info |
+| wellnessApp           | 3.15 | Yes | Health dashboard |
+| commuteApp            | 2.5  | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
+| workoutApp            | N/A  | Yes | Records workouts. Built into firmware. |
+| themeApp              | N/A  | Yes | Hidden on-watch watchface switcher. Built into firmware. |
+| snakeApp              | 2.4  | No  | Snake game |
+| timerApp              | 2.4  | No  | Integrated timer/stopwatch/alarm app |
 
 The app names in the table above can be used in the custom menu companion app. See below for details.
 
