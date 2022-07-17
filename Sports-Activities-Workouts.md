@@ -87,7 +87,9 @@ src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
 ## GPS data
 
-Gadgetbridge does not provide GPS data for activity tracking. If you think it
+TODO: GPS data is provided as of 0.68 (unreleased at the time of writing this, but can be used from [Nightly repo](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FAQ#is-there-a-way-to-get-more-frequent-updates-of-gadgetbridge-like-a-nightly-release)).
+
+~~Gadgetbridge does not provide GPS data for activity tracking. If you think it
 does provide GPS because Location permission is required, it is not correct.
 Location permission is required for Bluetooth scanning, because on Android this
 is considered as a possible way to reveal information about the user's
@@ -99,7 +101,7 @@ have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
 recorded with their "Workout" or "Sports" recorded activities, but you can use
 external sports tracking app and some [dedicated
 features](GPS-recording-of-sports-activities) of Gadgetbridge and the link the GPX to your Sports Activity, see details below.
-
+~~
 
 Some watches that [do have
 GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for
