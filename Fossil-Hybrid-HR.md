@@ -66,8 +66,8 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Privacy friendly        | Yes       | No | |
 | Tasker/Intent actions   | Yes       | No | See below for configuration examples |
 | Custom apps             | Yes       | No | |
-| Custom menu             | Yes       | No | |
-| Custom widgets          | Yes       | No | |
+| Custom menu             | Yes       | No | Requires extra companion app |
+| Custom widgets          | Yes       | No | Requires Tasker or other Intent sending app |
 
 ### Known watch apps
 | App name              | Version | Official | Description |
