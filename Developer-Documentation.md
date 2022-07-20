@@ -178,7 +178,9 @@ Do not add translations by editing the language variants of strings.xml directly
 
 # Short introduction to git and the related workflow
 
-Git can be intimidating and being familiar with it takes some getting use to. There are numerous resources on the internet, like the [Dangit, Git!?!](https://dangitgit.com/en) or [Git documentation](https://git-scm.com/doc). Here is a short, opinionated, by no means comprehensive guide to the typical steps that are needed when working with Gadgetbridge code and repo. Use this as a simple guide but do make sure to read-up on git more in other places, in documentation and so on. If you spot an issue, please edit it too, to help other to be more confident and comfortable when using git.
+Git can be intimidating and being familiar with it takes some getting use to. There are numerous resources on the internet, like the [Dangit, Git!?!](https://dangitgit.com/en) or [Git documentation](https://git-scm.com/doc), [Git from the bottom up](https://jwiegley.github.io/git-from-the-bottom-up/), [Things I wish everyone knew about Git](https://blog.plover.com/prog/git/).
+    
+Here is a short, opinionated, by no means comprehensive guide to the typical steps that are needed when working with Gadgetbridge code and repo. Use this as a simple guide but do make sure to read-up on git more in other places, in documentation and so on. If you spot an issue, please edit it too, to help other to be more confident and comfortable when using git.
 
 ## Forking the repository
 
@@ -280,6 +282,11 @@ As the above-mentioned rebase actions overwrite git history, if you have previou
 When people submit a pull request (PR), you can clone it and test it quite easily: `git pull upstream pull/1234/head:branch_name`. This will clone a PR number `1234` into a local branch called `branch_name`. Now the branch is local and you can work with it like with any other branch.
     
 
+## Save a snapshot without creating a commit in your working branch
+    
+    Do a `git stash`, followed by a `git stash apply`. This will create a named commit which can be accessed or checked out at any time back. List all stashed with `git stash list`.
+        
+    
 ## An UNDO for git
     
 As long as you added and commited your files and did not accidentally erased the `.git` folder, you can mostly recover all your commits even if you for example squashed or removed them or removed a complete branch. Use `git reflog`, (short for "reference logs") to get a list of previous commits and changes. Here you can note the commit hashes and get them back for example by cherry-picking: `git cherry-pick commit_hash`.
