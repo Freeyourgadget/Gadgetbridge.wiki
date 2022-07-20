@@ -284,7 +284,7 @@ When people submit a pull request (PR), you can clone it and test it quite easil
 
 ## Save a snapshot without creating a commit in your working branch
     
-    Do a `git stash`, followed by a `git stash apply`. This will create a named commit which can be accessed or checked out at any time back. List all stashed with `git stash list`.
+Do a `git stash`, followed by a `git stash apply`. This will create a named commit which can be accessed or checked out at any time back. List all stashed with `git stash list`.
         
     
 ## An UNDO for git
