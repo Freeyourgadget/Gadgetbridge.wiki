@@ -20,6 +20,7 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
   * [Custom widgets](#custom-widgets-firmware-dn1-0-2-20r-and-newer)
   * [Custom menu](#custom-menu)
   * [Custom apps](#custom-apps)
+  * [Automatic watchface switching](#automatic-watchface-switching)
   * [Activity tracking with OpenTracks integration](#activity-tracking-with-opentracks-integration)
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
 * [Common issues and solutions](#common-issues-and-solutions)
@@ -108,7 +109,7 @@ The app names in the table above can be used in the custom menu companion app. S
 | DN1.0.2.23r.v2     | 4.9.0 | 981c168fb879047accdc22a5b695393c | ok |
 | DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | ok |
 | DN1.0.3.0r.v8      | 5.0.1 | c9a2cca8f2bd2b09869c648ef8b4de15 | ok |
-| DN1.0.3.0r.v9      | 5.0.2 | 3dac8e6cdc2abad18883d23c4fa58fdb | ok |
+| DN1.0.3.0r.v9      | 5.0.3 | 3dac8e6cdc2abad18883d23c4fa58fdb | ok |
 
 Notes:
 
@@ -223,6 +224,8 @@ In order to have widgets (complications) like date, steps, weather... on the wat
 ### Using Tasker, Easer or another automation app
 Note: information taken from [here](https://www.reddit.com/r/FossilHybrids/comments/en03r9/q_hr_hacks_and_custom_widgets/fva90vk/), [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-50206) and [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1751#issuecomment-58637).
 
+Several of the usage descriptions below require the use of Tasker, Easer or another app that can send custom broadcast Intents.
+
 ### Commute app
 1. Configure one or more Actions in Gadgetbridge. These will be your Commute destinations. Example: "Test"
 2. Create a profile in Tasker with the event "Intent Received" with the following content:
@@ -267,16 +270,22 @@ Custom text can be shown on the left side of custom menu screens. To do so, send
 
 **NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
 
-### Activity tracking with OpenTracks integration
-
-The official Workout app is supported by the [OpenTracks integration](OpenTracks-API). No custom apps needed. Just start a run or cycling workout and Gadgetbridge will automatically use OpenTracks for recording the track and providing statistics to the watch, exactly like the official app does without OpenTracks.
-
 ### Custom apps
 The Hybrid HR supports installing apps from non-official sources, even though the official Fossil app doesn't allow this. Gadgetbridge includes an App Manager that can upload apps to the watch and delete apps on the watch. Internally, uploaded watchfaces are apps as well, so they can be managed through the App Manager too.
 
 Developers can use the [Fossil HR SDK](https://github.com/dakhnod/Fossil-HR-SDK) and its examples to develop new apps.
 
 One example of a ready made app is [Better Timer](https://github.com/dakhnod/Fossil-HR-Timer). It replaces the default Stopwatch App and includes timer, stopwatch and alarm functionality combined in one app. To install, simply download the .wapp file on your phone, then upload it using the Gadgetbridge App Manager.
+
+### Automatic watchface switching
+With the latest firmware (DN1.0.3.0*), the watch can contain 2 watchfaces. It is possible to switch between these watchfaces via the app manager by tapping on them. Starting with Gadgetbridge 0.68.0 it is also possible to automate this step by sending an Intent from an app like Tasker.
+
+Use the following contents in a broadcast Intent to switch watchface:
+   * Action: `nodomain.freeyourgadget.gadgetbridge.Q_SWITCH_WATCHFACE`
+   * Extra: `WATCHFACE_NAME:NewWatchface`
+
+### Activity tracking with OpenTracks integration
+The official Workout app is supported by the [OpenTracks integration](OpenTracks-API). Just start a run or cycling workout and Gadgetbridge will automatically use OpenTracks for recording the track and providing statistics to the watch, exactly like the official app does without OpenTracks.
 
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
