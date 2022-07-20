@@ -199,7 +199,7 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * Press the + button (Connect new device in the menu) in Gadgetbridge
 * In the "Discovery and pairing options" of this screen, you must have the "Disable new BLE scanning" unchecked, otherwise the Fossil will not be discovered. (Or, if you have "Discover unsupported devices" checked, the Fossil watch will be discovered as UNSUPPORTED. You should also check the "Companion device pairing", to allow for example "Find my phone" to work correctly in Android 10 and up.
 * Start discovery and wait for the Fossil watch to be discovered
-* After the watch is found, long tap on the "Fossil" Watch in the device list, scroll down, and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the list of devices.
+* After the watch is found, long tap on the "Fossil" Watch in the device list and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the list of devices.
 
 <img src=./images/fossil/fossil_pair_01.png width=180>
 <img src=./images/fossil/fossil_pair_02.png width=180>
