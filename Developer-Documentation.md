@@ -14,7 +14,7 @@ Android device connected to USB to run your code straight from Android Studio
 on the device. Be aware that you cannot install your own built version
 (`mainDebug`) and F-Droid's at the same time due to the conflict in Pebble
 provider, but you can use the `mainNopebble` or `banglejsDebug` build types
-for that, see [Build flavors and types](build-flavors-and-types). You can
+for that, see [Build flavors and types](#build-flavors-and-types). You can
 export and import your database, though.
 
 ## Tools
