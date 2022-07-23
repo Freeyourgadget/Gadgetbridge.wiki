@@ -21,13 +21,34 @@ On Ubuntu, you can use following commands
 sudo apt-get install openjdk-11-jdk git adb
 ```
 
-## Currently used sdk
+## Currently used SDK versions
 
 (as of January 2022)
 
 - compileSdkVersion 29
 - minSdkVersion 19
 - targetSdkVersion 29
+
+Frequent question is: `The minSdkVersion is rather low... and how about Java 8...?`
+
+Do not upgrade the SDK, including the minSdkVersion, we still would like to
+keep support for Android 4.4 KITKAT. Another problem with upgrading is that
+since we have a lot of deep integration into the Android system (to make sure
+that calls, notifications, media... can be controlled, displayed and so on from
+a bluetooth tethered device), updating the SDK needs a lot of testing on many
+devices and Android versions, since every time we have bumped the SDK it caused
+(a lot of hidden) problems for us. Another problem is that we cannot downgrade
+the SDK anymore once it has been bumped.
+
+Another frequent question: `What about Kotlin or Dart&Flutter?`
+
+Kotlin could be nice but this project started long before Kotlin was added as
+Android supported alternative to the Java compiler. Rewrite is unfortunately
+not what we are planning on. Making APK larger by adding Kotlin for some parts
+is also not preferred.
+
+Flutter is not a great choice from a software freedom perspective:
+https://github.com/flutter/flutter/issues/104219
 
 ## Docker
 There are also [docker images available](https://github.com/docker-android-sdk) with all required tools inside.
@@ -61,6 +82,47 @@ git clone https://codeberg.org/Freeyourgadget/Gadgetbridge.git
 (after you did that once, you can use `git pull` to get the newest Gadgetbridge code)
 
 Alternatively you can use Android Studio to clone the Gadgetbridge repository.
+
+## Build flavors and types
+
+### Product Flavors
+
+#### Main
+
+There is the `main` flavor which is used for normal day to day coding, F-droid
+releases, for Nightly releases and so on.  
+
+#### Banglejs
+
+Then there is the `banglejs` flavor. This particular custom flavor makes use of
+some extra features, together with added permission for networking. Do note
+that this permission is not enabled for our normal Gadgetbridge releases and is
+only available on the Bangle.js specific build, as the Bangle.js watch is built
+around their online application repository and it requires internet
+connectivity for proper function. We believe that this cooperation with the
+Bangle project is very useful for both sides and that communities around both
+Bangle.js and Gadgetbridge can benefit from this connection. We can already see
+some contributions that help to clarify for example requests for permissions,
+making Gadgetbridge more user friendly during the initial onboarding
+experience.  Bangle implementation also got new communication intents to be
+able to share data from/to other Android apps.
+
+### Build Types
+
+There are several build types:
+
+- `release` - for releases (F-droid...)
+- `debug` - for developing and local testing
+- `nightly` - for nightly release in our [own F-droid
+  repo](https://freeyourgadget.codeberg.page/fdroid/repo/). It cannot be
+  installed if you already have either the Gadgetbridge or the Pebble app
+  installed, due to a conflict in the Pebble provider.
+- `nopebble` - for nightly release in our [own F-droid
+  repo](https://freeyourgadget.codeberg.page/fdroid/repo/). This version has
+  the Pebble provider renamed to prevent conflicts, so some Pebble related
+  integrations will not work, but it can be installed alongside existing
+  Gadgetbridge installation. 
+
 
 ## Building and installing the Gadgetbridge apk
 If you only want to compile the code, you can simply execute
