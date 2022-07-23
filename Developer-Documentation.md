@@ -7,8 +7,15 @@ include_toc: true
 
 ## Android Studio
 
-The core team uses Debian GNU/Linux + [Android Studio](https://developer.android.com/studio/index.html), latest version. It is also available for Windows and Mac, but we never used that.
-You can use any Android device connected to USB to run your code straight from Android Studio on the device. Be aware that you cannot install your own built version and F-Droid's at the same time. You can export and import your database, though.
+The core team uses Debian GNU/Linux + [Android
+Studio](https://developer.android.com/studio/index.html), latest version. It is
+also available for Windows and Mac, but we never used that. You can use any
+Android device connected to USB to run your code straight from Android Studio
+on the device. Be aware that you cannot install your own built version
+(`mainDebug`) and F-Droid's at the same time due to the conflict in Pebble
+provider, but you can use the `mainNopebble` or `banglejsDebug` build types
+for that, see [Build flavors and types](build-flavors-and-types). You can
+export and import your database, though.
 
 ## Tools
 You need to install
@@ -23,7 +30,7 @@ sudo apt-get install openjdk-11-jdk git adb
 
 ## Currently used SDK versions
 
-(as of January 2022)
+(as of summer 2022)
 
 - compileSdkVersion 29
 - minSdkVersion 19
@@ -123,22 +130,39 @@ There are several build types:
   integrations will not work, but it can be installed alongside existing
   Gadgetbridge installation. 
 
+## Running tests
+
+All tests:
+
+```
+./gradlew test
+```
+
+Running just one specific tests:
+
+```
+./gradlew :app:testBangleDebugUnitTest :app:testMainDebugUnitTest
+```
+
+Or run just one particular test class:
+
+```
+./gradlew :app:testMainDebugUnitTest --tests nodomain.freeyourgadget.gadgetbridge.test.FitProTests
+```
 
 ## Building and installing the Gadgetbridge apk
 If you only want to compile the code, you can simply execute
 ```
-./gradlew assembleDebug
+./gradlew assembleMainDebug
 ```
-or
+or install it:
 ```
-./gradlew assembleRelease
-```
-And install it to your mobile or tablet by executing
-```
-adb install app/build/outputs/apk/app-debug.apk
+./gradlew installMainDebug
 ```
 
-Android Studio does all this automatically when you press the `Run` or `Debug` button, you may have to open the root directory of the repo for the configuration to be loaded.
+Android Studio does all this automatically when you press the `Run` or `Debug`
+button, you may have to open the root directory of the repo for the
+configuration to be loaded.
 
 <img src="images/android_studio_run.png" width="600" alt="Android Studio run button" />
 
