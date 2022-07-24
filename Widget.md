@@ -11,7 +11,7 @@ Upon tapping the Zzz, this widget quickly sets an alarm after "Preferred sleep d
 
 #### Main widget
 
-It shows current device name, Total step count, Total distance (steps * step length), sleep hours and battery level/or status if not connected (Not connected/Connecting/Battery percentage). 
+It shows current device name, Total step count, Total distance (steps * step length), sleep hours (since the previous day's noon) and battery status/level (Not connected/Connecting/Battery percentage). 
 
 The widget provides quick access to several actions:
 
