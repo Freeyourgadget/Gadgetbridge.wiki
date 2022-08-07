@@ -15,5 +15,5 @@ If you are satisfied with a third party tracker and want to switch off the integ
 Note that at least [Pebble discourages using multiple tracking apps simultaneously](https://help.getpebble.com/customer/en/portal/articles/2239065-pebble-health?b_id=8308) (quote: *Pebble Health is very efficient and should use less battery than other third party fitness trackers. Please note, running two activity trackers will increase battery drain, and is not recommended.*) So better decide for one.
 
 ### Multiple Gadgets and one Android device
-This is currently not possible, as [Gadgetbridge only allows one device to be connected at a time](https://github.com/Freeyourgadget/Gadgetbridge/issues/305#issuecomment-219798461). It is [technically possible](https://github.com/Freeyourgadget/Gadgetbridge/issues/305#issuecomment-221086169), though, and thoughts are being made. But it's not yet on the roadmap for one of the next releases.
 
+As of Gadgetbridge 0.68.0, it is possible to connect to multiple gadgets. This feature should be considered experimental, as there are still potential issues and regressions introduced by the changes.
