@@ -5,7 +5,7 @@
 * [Alarms](Huami-Alarms)
 * [[Mi Band 4 Firmware Update]]
 * [Custom watchface](Watchfaces)
-* [[Starting Activity from the band]]
+* [Starting Activity from the band](Sports-Activities-Workouts#user-content-bands-without-integrated-gps)
 * [Heartrate measurement](Huami-Heartrate-measurement)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 * [Sleep Detection](Huami-Deep-Sleep-Detection)

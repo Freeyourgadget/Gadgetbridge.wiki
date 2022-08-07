@@ -22,7 +22,6 @@
 - [[Activity Sessions List]]
 - [[Activity and Sleep Charts]]
 - [Heartrate measurement](Huami-Heartrate-measurement)
-- [[GPS recording of sports activities]]
 - [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps)
 
 **Smart Device Related**
