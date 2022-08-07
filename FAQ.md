@@ -12,7 +12,12 @@ watches but also ear buds, multimeters and other gadgets.
 
 ## Why does Gadgetbridge ask for so many permissions?
 
-In order to provide data "on the wrist", Gadgetbridge must get the data first. See [[Permissions-Explained]] for more details. To ensure that none of the accessed data is ever forwarded anywhere, Gadgetbridge does not have (and will not have) Android network permission, which means that Gadgetbridge has no means of sending any data anywhere. This is one of the most critical safeguards in the Gadgetbridge permission system.
+In order to provide data "on the wrist", Gadgetbridge must get the data first.
+See [[Permissions-Explained]] for more details. To ensure that none of the
+accessed data is ever forwarded anywhere, Gadgetbridge does not have (and will
+not have) Android network permission, which means that Gadgetbridge has no
+means of sending any data anywhere. This is one of the most critical safeguards
+in the Gadgetbridge permission system.
 
 ## Can we have a weather app implemented directly into Gadgetbridge?
 
@@ -22,18 +27,25 @@ No, as this would require network permission, see [here](FAQ#user-content-why-do
 
 This is very difficult to answer and it depends on your needs and style, for
 example if you want the device for sports, for development, for notifications
-and so on.
+and so on. Look at each devices' wiki page for more details. We would also
+appreciate if you help to fill the wiki pages of devices with more useful info
+after you have used the device for some time.
 
 ### Pebble
 
-[[Pebble]] used to be the main driving force for features in
-Gadgetbridge and it had a lot of functions, including writing own apps for the
-watch. The step counting was not great, but notification and things like SMS replies from the watch were nice.
+[[Pebble]] used to be the main driving force for features in Gadgetbridge and
+it had a lot of functions, including writing own apps for the watch. The step
+counting was not great, but notification and things like SMS replies from the
+watch were nice.
 
 ### Amazfit/Mibands
 
 Miband/Amazfit bands and watches have gained a lot of popularity and have good
-support in Gadgetbridge. They have fairly accurate step and heart rate sensors. Sleep cycles (light/deep sleep) are not accurately discovered, but the heart rate pattern allows you to observe your sleep patterns very well. Support in Gadgetbridge also includes workout tracking and newly (in nigltly releases) also workouts that require GPS.
+support in Gadgetbridge. They have fairly accurate step and heart rate sensors.
+Total sleep hours are measured and info is provided but sleep cycles
+(light/deep sleep) are not accurately discovered, but the heart rate pattern
+allows you to observe your sleep patterns very well. Support in Gadgetbridge
+includes workout tracking and also workouts that require GPS.
 
 The new Amazfit/Miband devices  now require you to first obtain a secret
 key from the official app before you can pair them with Gadgetbridge.
@@ -41,9 +53,9 @@ key from the official app before you can pair them with Gadgetbridge.
 [[Amazfit Bip]] watch and the [[Mi Band 3]] band were the last devices that did
 not require obtaining of this secret paring code for pairing. 
 
-[[Mi Band 5]] requires obtaining of the secret pairing key but the communication between the
-band and the watch is not encrypted and thus this device is nice for reverse
-engineering.
+[[Mi Band 5]] requires obtaining of the secret pairing key but the
+communication between the band and the watch is not encrypted and thus this
+device is nice for reverse engineering.
 
 [[Mi Band 6]] is a really nice band with good font support, full
 front-face screen display and great features. The communication is even more
@@ -53,9 +65,10 @@ is encrypted.
 
 ### Bangle.js
 
-[[Bangle.js]], mainly in it's version 2 is quite popular and has
-good features, ongoing development, own apps and is completely open, but it may
-not be as polished as the commercial products. It allowa own apps and sending of custom data via Intents.
+[[Bangle.js]], mainly in it's version 2 is quite popular and has good features,
+ongoing development, own apps and is completely open, but it may not be as
+polished as the commercial products. It allowa own apps and sending of custom
+data via Intents.
 
 ### PineTime
 
@@ -65,10 +78,11 @@ in progress with features being gradually added in.
 
 ### Fossil
 
-[[Fossil Hybrid HR]] is
-another very popular watch with a lot of features, possibility to create own
-apps, send custom data via Intents. Sports tracking features are not bad but are not great, there is no sleep tracking (in Gadgetbridge). It requires you to use it with the official app at least once and also to get a secret key before you can pair it with
-Gadgetbridge.
+[[Fossil Hybrid HR]] is another very popular watch with a lot of features,
+possibility to create own apps, send custom data via Intents. Sports tracking
+features are not bad but are not great, there is no sleep tracking (in
+Gadgetbridge). It requires you to use it with the official app at least once
+and also to get a secret key before you can pair it with Gadgetbridge.
 
 ## Do you support watches with Asteroid OS?
 

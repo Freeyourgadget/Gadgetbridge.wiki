@@ -5,8 +5,12 @@ include_toc: true
 
 ## Sports Activities
 
-Some devices (MiBands, Amazfit...) can record "workouts" ("activities", "trainings"...).
-To create these recorded activities, you must start the recording on the watch/band via the Training/Activity menu. These can then be synchronized with Gadgetbridge. If you do not synchronize these activities for a long time, the device might stop being able to record more data and will show "Your data is full" message (or a similar one).
+Some devices (MiBands, Amazfit...) can record "workouts" ("activities",
+"trainings"...).  To create these recorded activities, you must start the
+recording on the watch/band via the Training/Activity menu. These can then be
+synchronized with Gadgetbridge. If you do not synchronize these activities for
+a long time, the device might stop being able to record more data and will show
+"Your data is full" message (or a similar one).
 
 Use the running man icon <img src="images/workouts/icon_running.png"
 alt="running man icon" width="20"> in the device card to open the Sports
@@ -84,41 +88,46 @@ src="images/workouts/ic_menu_edit.png" alt="pencil icon" width="20">.
 
 <img src="images/workouts/label.jpg" alt="edit name" width="200">
 
-
 ## GPS data
 
-TODO: GPS data is provided as of 0.68 (unreleased at the time of writing this, but can be used from [Nightly repo](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FAQ#is-there-a-way-to-get-more-frequent-updates-of-gadgetbridge-like-a-nightly-release)).
+### Bands without integrated GPS
 
-~~Gadgetbridge does not provide GPS data for activity tracking. If you think it
-does provide GPS because Location permission is required, it is not correct.
-Location permission is required for Bluetooth scanning, because on Android this
-is considered as a possible way to reveal information about the user's
-location, please see the explanation
-[here](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Permissions-Explained#used-for-bluetooth-access).
+[[Mi Band 3]], [[Mi Band 4]], [[Mi Band 5]], [[Amazfit Band 5]] and [[Mi Band
+6]] **with the official app** provide a feature to start an Activity which
+combines GPS data (from the phone) with steps/heart rate data (from the band).
 
-So if the band/watch does not have it's own GPS, the recorded Activity will not
-have GPS in the form of GPX file. Therefore the MB3/4/5... do not have GPS
-recorded with their "Workout" or "Sports" recorded activities, but you can use
-external sports tracking app and some [dedicated
-features](GPS-recording-of-sports-activities) of Gadgetbridge and the link the GPX to your Sports Activity, see details below.
-~~
+Mi Band 4 and above even allow you to start this activity from the band itself
+and show GPS data on the band (current speed, distance). This is now supported
+by Gadgetbridge, by enabling the "Send GPS during workout" setting and is
+enabled for Mi Band 4, Mi Band 5, Amazfit Band 5 and Mi Band 6. 
+
+### Bands with GPS
 
 Some watches that [do have
 GPS](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/HUAMI-GPS) are for
 example the [[Amazfit Bip]] and they do contain GPS track in the recorded
 Sports activities.
 
+### Integration with other tracking apps
+
+If the band/watch does not have it's own GPS (and cannot do it in the way the
+Mi Bands do as per above), the recorded Activity will not have GPS in the form
+of GPX file, but you can use external sports tracking app and some dedicated
+features of Gadgetbridge and the link the GPX to your Sports Activity, see
+[[Integrating with Sports Tracking apps]].
 
 ## GPX files
 
-Activity which contain GPS track can export this GPS data in the form of [GPX file](https://www.topografix.com/gpx.asp).
+Activity which contain GPS track can export this GPS data in the form of [GPX
+file](https://www.topografix.com/gpx.asp).
 
-GPX files can be found in in the `files` [folder](Data-Export-Import-Merging-Processing#export-import-folder)
+GPX files can be found in in the `files`
+[folder](Data-Export-Import-Merging-Processing#export-import-folder)
 `android/data/nodomain.freyourgadget.gadgetbridge/files` along with log files.
 The prefix is "gadgetbridge-track-" followed by the date/time.
 
-If you like to make a GPS record of your activity, you can also use another sports
-tracking app and utilize some dedicated Gadgetbridge features that make
+If you like to make a GPS record of your activity, you can also use another
+sports tracking app and utilize some dedicated Gadgetbridge features that make
 integration nicer. This allows to utilize the Activity tracking on the watch
 with some addition details and processing, like number of steps or strokes and
 so on.
@@ -133,7 +142,9 @@ GPS linked) include Workout, Outdoor running, Outdoor walking, Treadmill,
 Freestyle, Indoor cycling, Rowing machine, Pool swimming. These of course must
 exist in the band/watch, which depends on the watch version.
 
-To link a GPX to an activity, you must either manually copy the GPX file to the `files` folder or you can use the Share icon in the sports tracking app and use the Gadgetbridge GPX Receiver, which will copy the file to the `files` folder.
+To link a GPX to an activity, you must either manually copy the GPX file to the
+`files` folder or you can use the Share icon in the sports tracking app and use
+the Gadgetbridge GPX Receiver, which will copy the file to the `files` folder.
 
 Sharing a file:
 
@@ -184,10 +195,8 @@ You can view the GPX file with for example these FLOSS applications:
 
 - on mobile:
     - [OpenTracks](https://f-droid.org/packages/de.dennisguse.opentracks)
-    - [OSM Dashboard for
-      OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
-    - [OSM Dashboard Offline for
-      OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
+    - [OSM Dashboard for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin/)
+    - [OSM Dashboard Offline for OpenTracks](https://f-droid.org/packages/de.storchp.opentracks.osmplugin.offline/)
     - [FitoTrack ](https://f-droid.org/packages/de.tadris.fitness) (not via
       sharing icon, but by using import function in FitoTrack)
     - [Another Android Tracker](https://f-droid.org/packages/ch.bailu.aat/)
@@ -197,8 +206,7 @@ You can view the GPX file with for example these FLOSS applications:
     - [Milkha](https://apt.izzysoft.de/fdroid/index/apk/com.tensorfoo.milkha) 
 
 - on desktop:
-   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in
-     the file)
+   - [GPXSee](https://www.gpxsee.org/) (shows also heart rate if included in the file)
 
 
 ## Not supported features
@@ -211,6 +219,5 @@ representation might be and please report.
 
 ## Other related articles
 
-- [[GPS recording of sports activities]]
 - [Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts](Integrating-with-Sports-Tracking-apps)
 

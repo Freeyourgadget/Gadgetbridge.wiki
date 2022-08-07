@@ -2,14 +2,8 @@
 gitea: none
 include_toc: true
 ---
-Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts
 
-Contents:
-
-- Recording with [OpenTracks](#opentracks)
-- Recording [FitoTrack](#fitotrack)
-- [View details of the recorded GPX track](#view-details-of-the-recorded-gpx-track)
-- [Notifications](#notifications)
+## Integrating Sports Tracking apps with Gadgetbridge Sports Activities/Workouts
 
 If you like to make a GPS record of your activity, you can use another sports
 tracking app and utilize some dedicated Gadgetbridge features that make
@@ -213,6 +207,18 @@ Another Activity Tracker or others.
 <img src=images/integrating_sports/22.jpg width=220 alt="OpenTracks">
 
 
+### Starting the sports app directly from the watch/band
+
+OpenTracks supports an Intent based integration to start/stop workout recording. This is implemented into some devices in Gadgetbridge, read full description (mostly for developers) [here](OpenTracks-API). To use it:
+
+- Enable the API in OpenTracks
+- In Gadgetbridge settings, select "OpenTracks package name" based on which
+  OpenTracks version you installed. (official, playstore, debug, nightly...)
+- Use this function either in:
+    - Fossil: 
+        - it is implemented as a workout app - when a workout is started, the OpenTracks is started to record the activity.
+    - In Miband/Amazfit devices which support [Button](Huami-Button-Actions) and [Device](Huami-Device-Actions) actions:
+        - set "Fitness app tracking start/stop/toggle" as one of the Button/Device actions
 ### Notifications
 
 #### Audio Announcements

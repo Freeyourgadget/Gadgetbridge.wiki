@@ -1,3 +1,5 @@
+Essentially the same as [[Amazfit Band 5]] but without the extra VO2 max sensor.
+
 ### Contents
 * [[Pairing]]
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
