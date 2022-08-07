@@ -13,7 +13,7 @@ so on.
 
 See a [dedicated
 post](https://blog.freeyourgadget.org/add_gps_track_to_any_sports_activity.html)
-on our blog.
+on our blog. Also see the [[Sports Activities Workouts]] page.
 
 This now offers a new possibility to link a GPX file to a sports activity that
 did not even allow to have a GPS recording in the first place - like outdoor
