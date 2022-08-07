@@ -67,6 +67,14 @@ Weather information is forwarded to Gadgetbridge from
 - lineageos.permission.READ_WEATHER
 - org.omnirom.omnijaws.READ_WEATHER
 
+## Used for workout GPS track recording
+
+For workouts started from the band, if supportd by the band and by Gadgetbridge
+
+- android.permission.ACCESS_COARSE_LOCATION
+- android.permission.ACCESS_FINE_LOCATION
+
+
 ### Note
 
 - page started based on https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2062
