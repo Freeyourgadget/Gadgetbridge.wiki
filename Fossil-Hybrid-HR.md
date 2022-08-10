@@ -113,39 +113,126 @@ The app names in the table above can be used in the custom menu companion app. S
 
 Notes:
 
-* From DN1.0.2.18 up, more and more watch functions have moved from the firmware to watch apps. They can be uploaded with Gadgetbridge but we cannot re-distribute them. To make sure the watch is in fully working condition, upgrade it using the latest official Fossil app before switching to Gadgetbridge.
-* It's possible to switch back and forth between the original app and Gadgetbridge if required for some reason. However the watches' secret key may change if you re-pair it with the official app, so you may need to repeat the key extraction process described below after switching back and forth.
+* From DN1.0.2.18 up, more and more watch functions have moved from the
+  firmware to watch apps. They can be uploaded with Gadgetbridge but we cannot
+  re-distribute them. To make sure the watch is in fully working condition,
+  upgrade it using the latest official Fossil app before switching to
+  Gadgetbridge.
+* It's possible to switch back and forth between the original app and
+  Gadgetbridge if required for some reason. However the watches' secret key may
+  change if you re-pair it with the official app, so you may need to repeat the
+  key extraction process described below after switching back and forth.
 
 ## Connecting to Gadgetbridge
-### Obtaining the neccessary secret key
+### Obtaining the necessary secret key
 
-Unfortunately the device is pretty locked down and it is neccessary to use the official app at least once. This is has two reasons:
+Unfortunately the device is pretty locked down and it is necessary to use the
+official app at least once. This is has two reasons:
 
-1) The device seems to come with a demo firmware that is not functional and needs to be updated once. This can only be done in an official app.
-2) There is a secret per-device key that gets negotiated with the Fossil servers. This process seems to be cryptographically secure, unfortunately.
+1) The device seems to come with a demo firmware that is not functional and
+needs to be updated once. This can only be done in an official app.  2) There
+is a secret per-device key that gets negotiated with the Fossil servers. This
+process seems to be cryptographically secure, unfortunately.
 
-You have to (later) make sure that the official app and Gadgetbridge do not collide with each other, perhaps have the official app installed on some other device and keep the device/bluetooth off...
+You have to (later) make sure that the official app and Gadgetbridge do not
+collide with each other, perhaps have the official app installed on some other
+device and keep the device/bluetooth off...
 
-We currently know of 4 methods to authenticate the watch and retrieve the auth key. They are outlined here, in increasing complexity:
+We currently know of 4 methods to authenticate the watch and retrieve the auth
+key. They are outlined here, in increasing complexity:
 
 #### Method 1: Using FossilHRAuthenticator
 
-There are two possibilities:
-
-1) Fetch the secret key from official servers. This allows the same key to be used in Gadgetbridge and in the official app.
-2) Create a shared secret for Fossil HR watches and more - this app allows authenticating against all endpoints that support the same protocol. Use the values displayed in the README for retrieving the key from the Fossil servers.
+1) Fetch the secret key from official servers. This allows the same key to be
+used in Gadgetbridge and in the official app.  2) Create a shared secret for
+Fossil HR watches and more - this app allows authenticating against all
+endpoints that support the same protocol. Use the values displayed in the
+README for retrieving the key from the Fossil servers.
 
 https://github.com/dakhnod/WatchAuthenticator
 
-#### Method 2: Using a patched official app
+#### Method 2: Use a python script to fetch the key
 
-There is a patched official app which will reveal the key. This will downgrade the watch firmware though, so after retrieving the auth key with the patched app, you will need to install the latest official app from the Play Store to upgrade the watch to the latest firmware. This will not change the auth key.
+
+<details>
+  <summary>Click to see the code of the python script</summary>
+
+```python
+#!/usr/bin/env python3
+import requests
+import sys
+import json
+import base64
+
+def die(s, r):
+	print(s, file=sys.stderr)
+	print(r.text, file=sys.stderr)
+	sys.exit(1)
+
+if len(sys.argv) != 3:
+	print("Usage: %s username password" % (sys.argv[0]), file=sys.stderr)
+	exit(1)
+
+email = sys.argv[1]
+password = sys.argv[2]
+
+base_url = 'https://api.skagen.linkplatforms.com/v2.1'
+auth_url = base_url + '/rpc/auth/login'
+keys_url = base_url + '/users/me/device-secret-keys'
+
+# add in the email and password
+auth_fields = {
+	"email": email,
+	"password": password,
+	"clientId": "xxx",
+}
+
+# try to fetch the auth URL with this username / password
+r = requests.post(auth_url, json=auth_fields)
+if r.status_code != 200:
+	die("wrong username/password?", r)
+
+token = json.loads(r.text).get("accessToken")
+if not token:
+	die("no access token in results?", r)
+
+# now we can fetch the device keys using the bearer token
+r = requests.get(keys_url, headers={
+	"Authorization": "Bearer " + token,
+})
+if r.status_code != 200:
+	die("access token not valid?", r)
+
+devices = json.loads(r.text).get("_items")
+if not devices:
+	die("no devices in response?", r)
+
+for dev in devices:
+	devid = dev.get("id")
+	key = dev.get("secretKey")
+	if not key:
+		die(devid + ": no secret key?", r)
+	
+	# only output the first 16 bytes of the secret key
+	print(devid, base64.b64decode(key).hex()[0:32])
+
+```
+</details>
+
+
+#### Method 3: Using a patched official app
+
+There is a patched official app which will reveal the key. This will downgrade
+the watch firmware though, so after retrieving the auth key with the patched
+app, you will need to install the latest official app from the Play Store to
+upgrade the watch to the latest firmware. This will not change the auth key.
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
-#### Method 3: Get secret key from app cache (Skangen only)
+#### Method 4: Get secret key from app cache (Skangen only)
 
-*NOTE: This method needs independent verification, at the time of writing only the author did it*
+*NOTE: This method needs independent verification, at the time of writing only
+the author did it*
 
 You need a rooted phone for this to work
 
@@ -162,7 +249,7 @@ What we are interested in is the `secretKey` value.
 
 4. Convert the key to be used in Gadgebridge, see instructions below for mitmproxy (command includes `hexdump`).
 
-#### Method 4: Using mitmproxy (sniffing decrypted https traffic)
+#### Method 5: Using mitmproxy (sniffing decrypted https traffic)
 
 *NOTE: this section is probably outdated and needs testing*
 
@@ -195,28 +282,43 @@ The procedure is generally speaking (there should be detailed tutorials on using
 
 ### Pairing and connecting to Gadgetbridge
 
-* Uninstall the fossil app if you plan to use Gadgetbridge on the same device you obtained the key on, unpair the Watch from Android settings if it is paired
+* Uninstall the fossil app if you plan to use Gadgetbridge on the same device
+  you obtained the key on, unpair the Watch from Android settings if it is
+  paired
 * Press the + button (Connect new device in the menu) in Gadgetbridge
-* In the "Discovery and pairing options" of this screen, you must have the "Disable new BLE scanning" unchecked, otherwise the Fossil will not be discovered. (Or, if you have "Discover unsupported devices" checked, the Fossil watch will be discovered as UNSUPPORTED. You should also check the "Companion device pairing", to allow for example "Find my phone" to work correctly in Android 10 and up.
+* In the "Discovery and pairing options" of this screen, you must have the
+  "Disable new BLE scanning" unchecked, otherwise the Fossil will not be
+  discovered. (Or, if you have "Discover unsupported devices" checked, the
+  Fossil watch will be discovered as UNSUPPORTED. You should also check the
+  "Companion device pairing", to allow for example "Find my phone" to work
+  correctly in Android 10 and up.
 * Start discovery and wait for the Fossil watch to be discovered
-* After the watch is found, long tap on the "Fossil" Watch in the device list and enter (paste) the secret key into the Auth key. Make sure you have no line breaks or spaces in your input and that it starts with 0x. Then go back to the list of devices.
+* After the watch is found, long tap on the "Fossil" Watch in the device list
+  and enter (paste) the secret key into the Auth key. Make sure you have no
+  line breaks or spaces in your input and that it starts with 0x. Then go back
+  to the list of devices.
 
 <img src=./images/fossil/fossil_pair_01.png width=180>
 <img src=./images/fossil/fossil_pair_02.png width=180>
 <img src=./images/fossil/fossil_pair_03.png width=180>
 
 * Tap on the Fossil watch in the list, the watch should start connecting now
-* You will be asked to Pair with Fossil. You should pair, otherwise the watch will keep asking to confirm device connection. Companion device pairing may ask for confirmation - confirm it.
+* You will be asked to Pair with Fossil. You should pair, otherwise the watch
+  will keep asking to confirm device connection. Companion device pairing may
+  ask for confirmation - confirm it.
 * Watch should connect
 
 ### Device name
 
-Depending on your model, the device should show a correct name (Q Commuter, Q Activist, Hybrid HR Collider).
+Depending on your model, the device should show a correct name (Q Commuter, Q
+Activist, Hybrid HR Collider).
 
 
 ### Widgets on the watchface
 
-In order to have widgets (complications) like date, steps, weather... on the watchface, you must enable it in the watch settings: long press middle button → Settings - Dial info → ON
+In order to have widgets (complications) like date, steps, weather... on the
+watchface, you must enable it in the watch settings: long press middle button →
+Settings - Dial info → ON
 
 
 ## Usage
@@ -237,7 +339,8 @@ Several of the usage descriptions below require the use of Tasker, Easer or anot
        * Extra: `EXTRA_MESSAGE:Test action received!`
        * Extra: `EXTRA_FINISHED:true`
 
-You may set `EXTRA_FINISHED` to false if the watch is to wait for more content from the phone, and then send another intent with more content.
+You may set `EXTRA_FINISHED` to false if the watch is to wait for more content
+from the phone, and then send another intent with more content.
 
 ### Custom widgets (firmware DN1.0.2.20r and newer)
 1. Configure one or more custom widgets in Gadgetbridge 0.63.0 or higher
