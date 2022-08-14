@@ -249,7 +249,7 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
     
 #### Colors of windows, text... 
     
-|Preview|Color|Name|
+||Color|Name|
 |---|---|---|
 |<kbd><img src='images/theme/ff3d00.png' /></kbd>|`#ff3d00`|primary_light|
 |<kbd><img src='images/theme/dd2c00.png' /></kbd>|`#dd2c00`|primarydark_light|
@@ -267,7 +267,7 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
     
 #### Colors used in charts
     
-|Preview|Color|Name|
+||Color|Name|
 |---|---|---|
 |<kbd><img src='images/theme/ffab40.png' /></kbd>|`#ffab40`|chart_heartrate|
 |<kbd><img src='images/theme/8b0000.png' /></kbd>|`#8B0000`|chart_heartrate_alternative|
@@ -284,7 +284,7 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
     
 #### Colors used in tables
 
-|Preview|Color|Name|
+||Color|Name|
 |---|---|---|
 |<kbd><img src='images/theme/ffededed.png' /></kbd>|`#FFEDEDED`|alternate_row_background_light|
 |<kbd><img src='images/theme/545254.png' /></kbd>|`#545254`|alternate_row_background_dark|
