@@ -251,43 +251,43 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
     
 |Preview|Color|Name|
 |---|---|---|
-|<img src='images/theme/ff3d00.png'>|`#ff3d00`|primary_light|
-|<img src='images/theme/dd2c00.png'>|`#dd2c00`|primarydark_light|
-|<img src='images/theme/ff3d00.png'>|`#ff3d00`|primary_dark|
-|<img src='images/theme/dd2c00.png'>|`#dd2c00`|primarydark_dark|
-|<img src='images/theme/0091ea.png'>|`#0091ea`|accent|
-|<img src='images/theme/000000.png'>|`#000000`|primarytext_light|
-|<img src='images/theme/ffffff.png'>|`#ffffff`|primarytext_dark|
-|<img src='images/theme/ff808080.png'>|`#ff808080`|secondarytext|
-|<img src='images/theme/ffd0d0d0.png'>|`#ffd0d0d0`|tertiarytext_light|
-|<img src='images/theme/ff606060.png'>|`#ff606060`|tertiarytext_dark|
-|<img src='images/theme/000000.png'>|`#000000`|tertiarytext_black|
-|<img src='images/theme/1f000000.png'>|`#1f000000`|divider|
+|<kbd><img src='images/theme/ff3d00.png' /></kbd>|`#ff3d00`|primary_light|
+|<kbd><img src='images/theme/dd2c00.png' /></kbd>|`#dd2c00`|primarydark_light|
+|<kbd><img src='images/theme/ff3d00.png' /></kbd>|`#ff3d00`|primary_dark|
+|<kbd><img src='images/theme/dd2c00.png' /></kbd>|`#dd2c00`|primarydark_dark|
+|<kbd><img src='images/theme/0091ea.png' /></kbd>|`#0091ea`|accent|
+|<kbd><img src='images/theme/000000.png' /></kbd>|`#000000`|primarytext_light|
+|<kbd><img src='images/theme/ffffff.png' /></kbd>|`#ffffff`|primarytext_dark|
+|<kbd><img src='images/theme/ff808080.png' /></kbd>|`#ff808080`|secondarytext|
+|<kbd><img src='images/theme/ffd0d0d0.png' /></kbd>|`#ffd0d0d0`|tertiarytext_light|
+|<kbd><img src='images/theme/ff606060.png' /></kbd>|`#ff606060`|tertiarytext_dark|
+|<kbd><img src='images/theme/000000.png' /></kbd>|`#000000`|tertiarytext_black|
+|<kbd><img src='images/theme/1f000000.png' /></kbd>|`#1f000000`|divider|
     
     
 #### Colors used in charts
     
 |Preview|Color|Name|
 |---|---|---|
-|<img src='images/theme/ffab40.png'>|`#ffab40`|chart_heartrate|
-|<img src='images/theme/8b0000.png'>|`#8B0000`|chart_heartrate_alternative|
-|<img src='images/theme/fadab1.png'>|`#fadab1`|chart_heartrate_fill|
-|<img src='images/theme/0071b7.png'>|`#0071b7`|chart_deep_sleep_light|
-|<img src='images/theme/4c5aff.png'>|`#4c5aff`|chart_deep_sleep_dark|
-|<img src='images/theme/46acea.png'>|`#46acea`|chart_light_sleep_light|
-|<img src='images/theme/b6bfff.png'>|`#b6bfff`|chart_light_sleep_dark|
-|<img src='images/theme/60bd6d.png'>|`#60bd6d`|chart_activity_light|
-|<img src='images/theme/59b22c.png'>|`#59b22c`|chart_activity_dark|
-|<img src='images/theme/545254.png'>|`#545254`|chart_not_worn_light|
-|<img src='images/theme/d8d9d8.png'>|`#d8d9d8`|chart_not_worn_dark|
+|<kbd><img src='images/theme/ffab40.png' /></kbd>|`#ffab40`|chart_heartrate|
+|<kbd><img src='images/theme/8b0000.png' /></kbd>|`#8B0000`|chart_heartrate_alternative|
+|<kbd><img src='images/theme/fadab1.png' /></kbd>|`#fadab1`|chart_heartrate_fill|
+|<kbd><img src='images/theme/0071b7.png' /></kbd>|`#0071b7`|chart_deep_sleep_light|
+|<kbd><img src='images/theme/4c5aff.png' /></kbd>|`#4c5aff`|chart_deep_sleep_dark|
+|<kbd><img src='images/theme/46acea.png' /></kbd>|`#46acea`|chart_light_sleep_light|
+|<kbd><img src='images/theme/b6bfff.png' /></kbd>|`#b6bfff`|chart_light_sleep_dark|
+|<kbd><img src='images/theme/60bd6d.png' /></kbd>|`#60bd6d`|chart_activity_light|
+|<kbd><img src='images/theme/59b22c.png' /></kbd>|`#59b22c`|chart_activity_dark|
+|<kbd><img src='images/theme/545254.png' /></kbd>|`#545254`|chart_not_worn_light|
+|<kbd><img src='images/theme/d8d9d8.png' /></kbd>|`#d8d9d8`|chart_not_worn_dark|
     
     
 #### Colors used in tables
 
 |Preview|Color|Name|
 |---|---|---|
-|<img src='images/theme/ffededed.png'>|`#FFEDEDED`|alternate_row_background_light|
-|<img src='images/theme/545254.png'>|`#545254`|alternate_row_background_dark|
+|<kbd><img src='images/theme/ffededed.png' /></kbd>|`#FFEDEDED`|alternate_row_background_light|
+|<kbd><img src='images/theme/545254.png' /></kbd>|`#545254`|alternate_row_background_dark|
     
     
     
