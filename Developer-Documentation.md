@@ -247,6 +247,7 @@ and if you want to optimize it even further, change the `strokeWidth` to remove 
     
 The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/colors.xml) defines colors which are then used throughout the app. See also [`styles.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/styles.xml)
     
+#### Colors of windows, text... 
     
 |Preview|Color|Name|
 |---|---|---|
@@ -262,6 +263,12 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
 |<img src='images/theme/ff606060.png'>|`#ff606060`|tertiarytext_dark|
 |<img src='images/theme/000000.png'>|`#000000`|tertiarytext_black|
 |<img src='images/theme/1f000000.png'>|`#1f000000`|divider|
+    
+    
+#### Colors used in charts
+    
+|Preview|Color|Name|
+|---|---|---|
 |<img src='images/theme/ffab40.png'>|`#ffab40`|chart_heartrate|
 |<img src='images/theme/8b0000.png'>|`#8B0000`|chart_heartrate_alternative|
 |<img src='images/theme/fadab1.png'>|`#fadab1`|chart_heartrate_fill|
@@ -273,6 +280,10 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
 |<img src='images/theme/59b22c.png'>|`#59b22c`|chart_activity_dark|
 |<img src='images/theme/545254.png'>|`#545254`|chart_not_worn_light|
 |<img src='images/theme/d8d9d8.png'>|`#d8d9d8`|chart_not_worn_dark|
+    
+    
+#### Colors used in tables
+    
 |<img src='images/theme/ffededed.png'>|`#FFEDEDED`|alternate_row_background_light|
 |<img src='images/theme/545254.png'>|`#545254`|alternate_row_background_dark|
     
