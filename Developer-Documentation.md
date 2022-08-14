@@ -245,7 +245,7 @@ and if you want to optimize it even further, change the `strokeWidth` to remove 
 
 ### Colors
     
-The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/colors.xml) defines colors which are then used throughout the app. See also [`styles.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/styles.xml)
+The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/colors.xml) defines colors which are then used throughout the app. See also [`styles.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/styles.xml).
     
 #### Colors of windows, text... 
     
