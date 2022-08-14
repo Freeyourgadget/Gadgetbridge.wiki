@@ -243,6 +243,40 @@ android:viewportHeight="30"
 
 and if you want to optimize it even further, change the `strokeWidth` to remove unnecessary precision, for example from `strokeWidth="0.498675"` to `strokeWidth=0.5"`. Look at the other device icons for examples.
 
+### Colors
+    
+The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/colors.xml) defines colors which are then used throughout the app. See also [`styles.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/res/values/styles.xml)
+    
+    
+|Preview|Color|Name|
+|---|---|---|
+|<img src='images/theme/#ff3d00.png'>|`#ff3d00`|primary_light|
+|<img src='images/theme/#dd2c00.png'>|`#dd2c00`|primarydark_light|
+|<img src='images/theme/#ff3d00.png'>|`#ff3d00`|primary_dark|
+|<img src='images/theme/#dd2c00.png'>|`#dd2c00`|primarydark_dark|
+|<img src='images/theme/#0091ea.png'>|`#0091ea`|accent|
+|<img src='images/theme/#000000.png'>|`#000000`|primarytext_light|
+|<img src='images/theme/#ffffff.png'>|`#ffffff`|primarytext_dark|
+|<img src='images/theme/#ff808080.png'>|`#ff808080`|secondarytext|
+|<img src='images/theme/#ffd0d0d0.png'>|`#ffd0d0d0`|tertiarytext_light|
+|<img src='images/theme/#ff606060.png'>|`#ff606060`|tertiarytext_dark|
+|<img src='images/theme/#000000.png'>|`#000000`|tertiarytext_black|
+|<img src='images/theme/#1f000000.png'>|`#1f000000`|divider|
+|<img src='images/theme/#ffab40.png'>|`#ffab40`|chart_heartrate|
+|<img src='images/theme/#8B0000.png'>|`#8B0000`|chart_heartrate_alternative|
+|<img src='images/theme/#fadab1.png'>|`#fadab1`|chart_heartrate_fill|
+|<img src='images/theme/#0071b7.png'>|`#0071b7`|chart_deep_sleep_light|
+|<img src='images/theme/#4c5aff.png'>|`#4c5aff`|chart_deep_sleep_dark|
+|<img src='images/theme/#46acea.png'>|`#46acea`|chart_light_sleep_light|
+|<img src='images/theme/#b6bfff.png'>|`#b6bfff`|chart_light_sleep_dark|
+|<img src='images/theme/#60bd6d.png'>|`#60bd6d`|chart_activity_light|
+|<img src='images/theme/#59b22c.png'>|`#59b22c`|chart_activity_dark|
+|<img src='images/theme/#545254.png'>|`#545254`|chart_not_worn_light|
+|<img src='images/theme/#d8d9d8.png'>|`#d8d9d8`|chart_not_worn_dark|
+|<img src='images/theme/#FFEDEDED.png'>|`#FFEDEDED`|alternate_row_background_light|
+|<img src='images/theme/#545254.png'>|`#545254`|alternate_row_background_dark|
+    
+    
     
 ### Preferences
     
