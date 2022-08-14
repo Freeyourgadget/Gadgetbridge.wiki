@@ -283,7 +283,9 @@ The [`colors.xml`](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/m
     
     
 #### Colors used in tables
-    
+
+|Preview|Color|Name|
+|---|---|---|
 |<img src='images/theme/ffededed.png'>|`#FFEDEDED`|alternate_row_background_light|
 |<img src='images/theme/545254.png'>|`#545254`|alternate_row_background_dark|
     
