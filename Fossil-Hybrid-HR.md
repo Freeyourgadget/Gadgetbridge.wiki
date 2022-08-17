@@ -308,6 +308,18 @@ The procedure is generally speaking (there should be detailed tutorials on using
   ask for confirmation - confirm it.
 * Watch should connect
 
+
+### Factory reset
+
+If you have hard time pairing the watch and you need to factory reset it, here is how. Source and more details on [reddit](https://www.reddit.com/r/FossilHybrids/comments/f6j4nr/comment/fsqq2vc/?utm_source=share&utm_medium=web2x&context=3).
+
+- Remove My Watch in the watch settings in the fossil app
+- Go to Bluetooth settings and forget the Fossil Watch
+- Press and hold the middle button until the watch buzzes hard and it resets
+- Set the watch on its charger
+- Press and hold the center button AGAIN until the watch resets again
+- Open the fossil app and “Pair my First Watch”
+
 ### Device name
 
 Depending on your model, the device should show a correct name (Q Commuter, Q
