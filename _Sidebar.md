@@ -54,6 +54,7 @@
     - [[Mi Band 4]]
     - [[Mi Band 5]]
     - [[Mi Band 6]]
+    - [[Mi Band 7]]
  - [[MyKronoz ZeTime]]
  - [[Pebble]]
  - [[PineTime]]
