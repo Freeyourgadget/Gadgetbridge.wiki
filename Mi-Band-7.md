@@ -13,6 +13,7 @@
 - Find device does not work through DND
 - Music info is unstable
 - Calendar events sometimes get out of sync
+- Notification icons for work profile applications do not work
 
 ### Missing Features
 - Activity Sync (fetch recorded data, fetch activities)
