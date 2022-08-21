@@ -14,6 +14,7 @@
 - Music info is unstable
 - Calendar events sometimes get out of sync
 - Notification icons for work profile applications do not work
+- Notification icons require high MTU (enable in device settings)
 
 ### Missing Features
 - Activity Sync (fetch recorded data, fetch activities)
