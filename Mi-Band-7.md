@@ -4,7 +4,6 @@
 * [Weather information](Weather)
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
-* [Starting Activity from the band](Starting-Activity-from-the-band)
 * [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
 
 ### Known Issues
