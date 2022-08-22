@@ -26,6 +26,7 @@ If you get the following error: `Failure [INSTALL_FAILED_CONFLICTING_PROVIDER: S
    * **Mi Band 4**
    * **Mi Band 5**
    * **Mi Band 6**
+   * **Mi Band 7**
    * **Amazfit Bip Lite** 
    * **Amazfit GTR**
    *  **Amazfit GTS**  
