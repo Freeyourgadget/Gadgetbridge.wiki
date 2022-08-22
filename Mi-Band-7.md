@@ -4,7 +4,7 @@
 * [Weather information](Weather)
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
-* [Heart Rate 3rd party apps data sharing](Heart-Rate-data-sharing)
+* [Heart Rate 3rd party apps data sharing](Huami-Heartrate-measurement)
 
 ### Known Issues
 - 3rd party realtime HR access is not working, even with the official app
