@@ -8,8 +8,7 @@
 
 ### Known Issues
 - 3rd party realtime HR access is not working, even with the official app
-- Flashing firmware updates is not tested, and it is therefore disabled
-- Find device does not work through DND
+1- Find device does not work through DND
 - Music info is unstable
 - Calendar events sometimes get out of sync
 - Notification icons for work profile applications do not work
@@ -28,5 +27,9 @@
 
 ### Tested Firmwares
 
-- FW 1.19.1.5
-- HW 0.91.177
+- 1.19.1.5
+- 1.20.3.1
+
+### Tested Hardware
+
+- 0.91.177
