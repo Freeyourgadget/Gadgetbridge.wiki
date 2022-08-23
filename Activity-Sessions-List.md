@@ -4,16 +4,22 @@ include_toc: true
 ---
 ## Activity (Sessions) List
 
-This tab in [charts](Activity-and-Sleep-Charts#activity-sessions) allows observing and analyzing your movement/activity sessions throughout the day without having to turn on explicit Activity Tracking on the watch.
+This tab in [charts](Activity-and-Sleep-Charts#activity-sessions) allows
+observing and analyzing your movement/activity sessions throughout the day
+without having to turn on explicit Activity Tracking on the watch.
 
 
 ### Activity List dashboard
 
-Make sure to adjust your personal settings and goals, available in menu: `Settings → About you` (or now also available via `Settings → About you` in the Charts screens → Settings icon.
+Make sure to adjust your personal settings and goals, available in menu:
+`Settings → About you` (or now also available via `Settings → About you` in the
+Charts screens → Settings icon.
 
-- `Step length` → this will be used to calculate distance from the number of Active steps.
+- `Step length` → this will be used to calculate distance from the number of
+  Active steps.
 
-The following items will be used to calculate percentage charts between your achievement and your goal:
+The following items will be used to calculate percentage charts between your
+achievement and your goal:
 
 - `Daily target: distance`
 - `Daily target: active time`
@@ -21,7 +27,8 @@ The following items will be used to calculate percentage charts between your ach
 
 ### Activity sessions
 
-You can change how activities are being detected, via Charts → `Settings → Activity list`. Here are the determinig factors:
+You can change how activities are being detected, via Charts → `Settings →
+Activity list`. Here are the determining factors:
 
 - Activity session is detected by steps per minute or by activity intensity. Minumum steps per minute ([this is internally linked to minimum intensity](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/activities/charts/StepAnalysis.java#L49)) required for an activity to be detected as activity session can be set in the settings `Minimal steps per minute to detect activity`
 - Activity session must be at least X minutes long, this minimal duration can be set in the settings `Minimal activity length`
@@ -43,6 +50,13 @@ You can change how activities are being detected, via Charts → `Settings → A
 - <img src="images/activity_list/ic_intensity.png" alt="icon intensity" width="20"> [Movement Intensity](#intensity-of-activity) (as reported by the band)
 - <img src="images/activity_list/ic_heartrate.png" alt="icon heart rate" width="20"> Average Heart rate
 
+## Live activity detection
+
+When you perform activity synchronization and an ongoing activity is detected,
+toast is displayed with current status. You can enable/disable this in charts
+settings.
+
+<img src="images/activity_list/ongoing_toast.jpg" alt="ongoing activity" width="20">
 
 ## Preference settings:
 
