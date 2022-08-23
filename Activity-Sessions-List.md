@@ -56,7 +56,7 @@ When you perform activity synchronization and an ongoing activity is detected,
 toast is displayed with current status. You can enable/disable this in charts
 settings.
 
-<img src="images/activity_list/ongoing_toast.jpg" alt="ongoing activity" width="20">
+<img src="images/activity_list/ongoing_toast.jpg" alt="ongoing activity" width="200">
 
 ## Preference settings:
 
