@@ -59,6 +59,19 @@ The Y axis shows light/deep sleep, make sure to add them up for total amount of 
 
 <img src="images/charts/StepsPerMonth.png" alt="charts image steps" width="200">
 
+#### Steps Streaks
+
+The Steps per month now provide new icon to access Steps Streaks screen:
+
+<img src="images/charts/StreaksIcon.jpg" alt="steps streaks icon" width="200">
+
+Steps streaks screen shows ongoing (if present), longest steps streak (series
+of days without interruption with the daily step goal reached) and also total
+statistics of daily goals success rate.  You can use long press on some text
+elements to read more details, for example the total steps per day average.
+
+<img src="images/charts/StepsStreaks.jpeg" alt="steps streaks" width="200">
+
 ### Speed zones
 
 See breakdown by steps per minute.
