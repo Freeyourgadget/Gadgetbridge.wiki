@@ -65,3 +65,5 @@ Estimation of sleep stages in a healthy adult population from optical plethysmog
 
 
 Rahimi-Eichi H, Coombs Iii G, Vidal Bustamante CM, Onnela JP, Baker JT, Buckner RL. Open-source Longitudinal Sleep Analysis From Accelerometer Data (DPSleep): Algorithm Development and Validation. JMIR Mhealth Uhealth. 2021 Oct 6;9(10):e29849. doi: 10.2196/29849. PMID: 34612831; PMCID: PMC8529474  [Paper here](https://pubmed.ncbi.nlm.nih.gov/34612831/)
+
+[Another search results](https://duckduckgo.com/?q=sleep+detection+accelerometer+open+source+&t=fpas&ia=web)
