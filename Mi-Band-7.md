@@ -16,6 +16,7 @@
 
 ### Missing Features
 - Activity Sync (fetch recorded data, fetch activities)
+- Firmware upgrades (#2834)
 - Stress Sync
 - SPO2 Sync
 - Heartrate manual measure
