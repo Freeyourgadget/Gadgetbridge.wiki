@@ -76,7 +76,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | launcherApp           | 3.8  | Yes | New on-watch menu introduced with official app v5 |
 | settingApp            | 3.12 | Yes | Settings menu |
 | notificationsPanelApp | 3.5  | Yes | Notifications list and actions |
-| musicApp              | 3.4  | Yes | Music control |
+| musicApp              | 3.9  | Yes | Music control |
 | ringPhoneApp          | 3.7  | Yes | Locate phone from watch by ringing it |
 | stopwatchApp          | 3.5  | Yes | Stopwatch |
 | timerApp              | 3.8  | Yes | Countdown timer |
