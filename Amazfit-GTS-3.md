@@ -8,6 +8,7 @@
 
 ### Known Issues
 - 3rd party realtime HR access is not working, even with the official app
+- Firmware upgrades are not working
 - Find device does not work through DND
 - Music info is unstable
 - Calendar events sometimes get out of sync
