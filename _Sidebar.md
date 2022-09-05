@@ -47,6 +47,7 @@
     - [[Amazfit Cor 2]]
     - [[Amazfit GTR]]
     - [[Amazfit GTS]]
+    - [[Amazfit GTS 3]]
     - [[Amazfit Neo]]
     - [[Mi Band 1]]
     - [[Mi Band 2]]
