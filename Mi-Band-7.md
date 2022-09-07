@@ -15,7 +15,7 @@
 - Notification icons require high MTU (enable in device settings)
 
 ### Missing Features
-- Activity Sync (fetch recorded data, fetch activities)
+- Activity Sync (fetch recorded data #2837, fetch activities)
 - Stress Sync
 - SPO2 Sync
 - Heartrate manual measure
