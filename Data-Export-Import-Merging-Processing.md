@@ -123,6 +123,14 @@ Set interval period (in hours) via `Export interval`.
 One can test the AutoExport via menu `Database management` → `AutoExport` →
 `Run AutoExport now`.
 
+#### Opening exported database on desktop
+
+The sqlite database file `Gadgetbridge` can be open on desktop by using various tools, like [DBeaver](https://dbeaver.io/) and [others](https://unix.stackexchange.com/questions/38620/is-there-any-good-sqlite-gui-for-linux.
+
+#### Export data data as comma separated values (CSV)
+
+While it generally is better to export the database as is an open it on desktop, if you want to make an export on your Android device you can use [SQLiteViewer](https://f-droid.org/en/packages/com.orpheusdroid.sqliteviewer/). Do note that exporting the data will take a long time. (Can be about 10 minutes per one year of data).
+
 
 ### SQL snippets
 
