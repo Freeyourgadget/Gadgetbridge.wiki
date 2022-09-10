@@ -176,7 +176,8 @@ if len(sys.argv) != 3:
 email = sys.argv[1]
 password = sys.argv[2]
 
-base_url = 'https://api.skagen.linkplatforms.com/v2.1'
+base_url = 'https://c.fossil.com/v2.1'  # use for fossil watches
+#base_url = 'https://api.skagen.linkplatforms.com/v2.1'  # use for skagen watches
 auth_url = base_url + '/rpc/auth/login'
 keys_url = base_url + '/users/me/device-secret-keys'
 
