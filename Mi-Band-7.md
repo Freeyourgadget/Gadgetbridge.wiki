@@ -5,25 +5,11 @@
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Huami-Heartrate-measurement)
+* [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues)
 
-### Known Issues
-- 3rd party realtime HR access is not working, even with the official app
-- Find device does not work through DND
-- Music info is unstable
-- Calendar events sometimes get out of sync
-- Notification icons for work profile applications do not work
-- Notification icons require high MTU (enable in device settings)
+### Known Issues and Missing Features
 
-### Missing Features
-- Activity Sync (fetch recorded data #2837, fetch activities)
-- Stress Sync
-- SPO2 Sync
-- Heartrate manual measure
-- Female Health
-- Weather (half working, but has issues)
-- World Clocks (not yet available in official app)
-- Silent Mode (protocol implemented, but needs some work)
-- Updating reminders database when requesting from band
+See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues)
 
 ### Tested Firmwares
 
