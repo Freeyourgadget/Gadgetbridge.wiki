@@ -13,14 +13,17 @@ This page lists the current known issues and missing features for Huami 2021 dev
 
 ### Missing Features
 
-- Activity Sync (fetch recorded data #2837, fetch activities)
-- Stress Sync
-- SPO2 Sync
-- Heartrate manual measure
+- Activity Sync
+  - Fetch recorded data - #2837
+  - Fetch activities
+  - Stress Sync - #2712
+  - SPO2 Sync
+- Heartrate manual measurement
 - Female Health
 - Weather
   - Half working, but has issues
   - Single location only - official app does not allow for locations to be removed
-- World Clocks (not yet available in official app)
-- Silent Mode (protocol implemented, but needs some work)
+- World Clocks
+- Silent Mode
+  - Protocol implemented, but needs some work - #2698
 - Updating reminders database when requesting from band
