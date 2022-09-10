@@ -5,8 +5,8 @@ This page lists the current known issues and missing features for Huami 2021 dev
 ### Known Issues
 
 - 3rd party realtime HR access is not working, even with the official app
-- Find device does not work through DND
-- Music info is unstable
+- Find device does not work through DND - #2804
+- Music info is unstable - #2846
 - Calendar events sometimes get out of sync
 - Notification icons for work profile applications do not work
 - Notification icons require high MTU (enable in device settings)
