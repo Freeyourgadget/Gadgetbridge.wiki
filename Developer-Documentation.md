@@ -36,10 +36,10 @@ sudo apt-get install openjdk-11-jdk git adb
 - minSdkVersion 19
 - targetSdkVersion 29
 
-Frequent question is: `The minSdkVersion is rather low... and how about Java 8...?`
+Frequent question is: `The minSdkVersion is rather low... ?`
 
 Do not upgrade the SDK, including the minSdkVersion, we still would like to
-keep support for Android 4.4 KITKAT. Another problem with upgrading is that
+keep support for Android 5.0 (Lollipop). Another problem with upgrading is that
 since we have a lot of deep integration into the Android system (to make sure
 that calls, notifications, media... can be controlled, displayed and so on from
 a bluetooth tethered device), updating the SDK needs a lot of testing on many
