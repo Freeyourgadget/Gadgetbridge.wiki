@@ -101,7 +101,7 @@ So the backup/restore procedure is:
 
 File previously exported via [export function](#data-export) can be re-imported
 (current data will be overwritten!) by placing the previously exported files
-into the [export/import folder](#exportimport-folder), for example
+into the [export/import folder](#export-import-folder), for example
 `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/Gadgetbridge`.
 
 Try to make sure that when you import the data, ideally you use the same version
