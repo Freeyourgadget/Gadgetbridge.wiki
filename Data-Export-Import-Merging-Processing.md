@@ -25,8 +25,10 @@ screen.
 Very often, the folder path is
 `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`
 
+Do note that if you use the Bangle.js or Nightly or any other [product flavor of Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Developer-Documentation#build-flavors-and-types), the path will be slightly different, based on the name of that variant.
+
 Some Android versions might not have yet created the `/storage/emulated/0`,
-resulting in GB error saying, 'Cannot find export path'. This was probably
+resulting in Gadgetbridge error saying, 'Cannot find export path'. This was probably
 because there was no /storage/sdcard0/ directory. After inserting external
 storage and tried exporting, Android probably created the `/storage/sdcard0/`
 directory. `/storage/sdcard0/` is still in local storage.
