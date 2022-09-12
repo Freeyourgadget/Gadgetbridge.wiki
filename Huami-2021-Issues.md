@@ -14,8 +14,7 @@ This page lists the current known issues and missing features for Huami 2021 dev
 ### Missing Features
 
 - Activity Sync
-  - Fetch recorded data - #2837
-  - Fetch activities
+  - Fetch recorded activity, sleep and workout data - #2837
   - Stress Sync - #2712
   - SPO2 Sync
 - Heartrate manual measurement
