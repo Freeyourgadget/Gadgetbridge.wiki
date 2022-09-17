@@ -8,6 +8,8 @@
 
 ### Known Issues and Missing Features
 
+- Unanswered weather requests are causing extra battery drain on the device.
+
 See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues)
 
 ### Tested Firmwares
