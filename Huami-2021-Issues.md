@@ -19,9 +19,7 @@ This page lists the current known issues and missing features for Huami 2021 dev
   - SPO2 Sync
 - Heartrate manual measurement
 - Female Health
-- Weather
-  - Half working, but has issues
-  - Single location only - official app does not allow for locations to be removed
+- Weather only works for a single location (GB does not support multiple locations at the moment)
 - World Clocks
 - Silent Mode
   - Protocol implemented, but needs some work - #2698
