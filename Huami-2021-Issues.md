@@ -10,6 +10,7 @@ This page lists the current known issues and missing features for Huami 2021 dev
 - Calendar events sometimes get out of sync
 - Notification icons for work profile applications do not work
 - Notification icons require high MTU (enable in device settings)
+- Sunrise and sunset do not match weather location
 
 ### Missing Features
 
