@@ -46,6 +46,7 @@
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
     - [[Amazfit GTR]]
+    - [[Amazfit GTR 3]]
     - [[Amazfit GTS]]
     - [[Amazfit GTS 3]]
     - [[Amazfit Neo]]
