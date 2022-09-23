@@ -8,7 +8,9 @@
 
 ### Known Issues and Missing Features
 
-See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues)
+- Weather is not working
+
+See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues) for a list of issues common to Huami 2021 devices.
 
 ### Tested Firmwares
 
