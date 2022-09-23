@@ -1,6 +1,6 @@
 This page lists the current known issues and missing features for Huami 2021 devices. This includes:
 - Mi Band 7 and above
-- Amazfit GTS 3 and above
+- Amazfit GTS 3 / GTR 3 and above
 
 ### Known Issues
 
