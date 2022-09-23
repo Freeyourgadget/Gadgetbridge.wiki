@@ -1,3 +1,5 @@
+Also known as Xiaomi Smart Band 7.
+
 ### Contents
 * [Huami Server Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
