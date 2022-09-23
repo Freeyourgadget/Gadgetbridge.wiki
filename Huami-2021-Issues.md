@@ -12,6 +12,7 @@ This page lists the current known issues and missing features for Huami 2021 dev
 - Notification icons for work profile applications do not work
 - Notification icons require high MTU (enable in device settings)
 - Sunrise and sunset do not match weather location
+- Some firmware upgrades fail to transfer
 
 ### Missing Features
 
