@@ -17,6 +17,7 @@ See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues) for a list
 
 - 1.19.1.5
 - 1.20.3.1
+- 1.27.0.4
 
 ### Tested Hardware
 
