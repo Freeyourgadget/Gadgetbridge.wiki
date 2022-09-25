@@ -12,3 +12,5 @@ This page tries to link back to pages that provide information about Intent/Broa
 [Miband/Amazfit send Intent on wake up/sleep detection](Huami-Device-Actions#using-broadcast-messages)
 
 [Miband/Amazfit send Intent on button press](Huami-Button-Actions#broadcast-message)
+
+[Flipper Zero Intent examples (todo)](Flipper-Zero#todo)
