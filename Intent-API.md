@@ -54,7 +54,7 @@ adb shell am broadcast \
 See pages below that are describing Intent/Broadcast way of how Gadgetbridge can control other apps or how it can be controlled from other apps.
 
 
-- [Send notifications to device from other apps](#Notifications#send-notifications-to-device-from-other-apps)
+- [Send notifications to device from other apps](Notifications#send-notifications-to-device-from-other-apps)
 - [Bangle.js 2 Intent support](http://www.espruino.com/Gadgetbridge)
 - [Fossil Hybrid HR Intent support](Fossil-Hybrid-HR#user-content-using-tasker-easer-or-another-automation-app)
 - [Miband/Amazfit send Intent on wake up/sleep detection](Huami-Device-Actions#using-broadcast-messages)
