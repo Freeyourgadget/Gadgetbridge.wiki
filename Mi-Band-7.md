@@ -7,11 +7,11 @@ Also known as Xiaomi Smart Band 7.
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Huami-Heartrate-measurement)
-* [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues)
+* [Zepp OS](Zepp-OS)
 
 ### Known Issues and Missing Features
 
-See [Huami 2021 Known Issues and Missing Features](Huami-2021-Issues) for a list of issues common to Huami 2021 devices.
+See [Zepp OS](Zepp-OS) for a list of issues common to Zepp OS devices.
 
 ### Tested Firmwares
 
