@@ -5,6 +5,8 @@ This page tries to link back to pages that provide information about Intent/Broa
 
 [Device Connection/Disconnection](Bluetooth-Intent-API#device-connection)
 
+[Set Device Settings](Bluetooth-Intent-API#device-settings)
+
 [Bangle.js 2 Intent support](http://www.espruino.com/Gadgetbridge)
 
 [Fossil Hybrid HR Intent support](Fossil-Hybrid-HR#user-content-using-tasker-easer-or-another-automation-app)
