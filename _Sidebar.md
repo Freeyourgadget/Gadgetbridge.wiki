@@ -74,6 +74,7 @@
 - [[Nut]] Keyring trackers
 - [[UM25]] USB Voltage meter
 - [[VESC]] BLDC controller VESC
+- [[Flipper Zero]] Multi-tool Device for Geeks
 - [[Roidmi]] Roidmi/Mojietu FM Trans.
 - [[Vibratissimo]] Private toy
 
