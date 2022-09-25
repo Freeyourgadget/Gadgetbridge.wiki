@@ -3,9 +3,9 @@ This page tries to link back to pages that provide information about Intent/Broa
 
 [Send notifications to device from other apps](#Notifications#send-notifications-to-device-from-other-apps)
 
-[Device Connection/Disconnection](Bluetooth-Intent-API#device-connection)
+[Device Connection/Disconnection](Intent-API#device-connection)
 
-[Set Device Settings](Bluetooth-Intent-API#device-settings)
+[Set Device Settings](Intent-API#device-settings)
 
 [Bangle.js 2 Intent support](http://www.espruino.com/Gadgetbridge)
 

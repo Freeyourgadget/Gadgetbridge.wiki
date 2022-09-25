@@ -88,7 +88,7 @@
  - [[New Device Tutorial]]
  - [[Translating Gadgetbridge]]
  - [[OpenTracks-API]]
- - [[Bluetooth-Intent-API]]
+ - [[Intent-API]]
 
 **Feature Discussion**
  - [[Brainstorming new UI]]
