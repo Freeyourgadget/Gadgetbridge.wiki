@@ -8,13 +8,14 @@
  - [[Notifications]]
  - [ChangeLog](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/CHANGELOG.md)
  - [[Widget]]
-- [[Weather]]
+ - [[Weather]]
  - [Data Backup](Data-Export-Import-Merging-Processing#user-content-backup-your-data)
  - [[Pairing]]
  - [[Find phone]]
  - [[Music info]]
  - [[Permissions Explained]]
  - [[Firmware Update]]
+ - [[Automation-via-Intents]]
 
 
 **Sports/Activities**
