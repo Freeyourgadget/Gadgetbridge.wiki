@@ -15,7 +15,7 @@
  - [[Music info]]
  - [[Permissions Explained]]
  - [[Firmware Update]]
- - [[Automation via Intents]]
+ - [Automation via Intents](Intent-API)
 
 
 **Sports/Activities**
