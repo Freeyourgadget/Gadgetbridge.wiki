@@ -59,4 +59,4 @@ See pages below that are describing Intent/Broadcast way of how Gadgetbridge can
 - [Fossil Hybrid HR Intent support](Fossil-Hybrid-HR#user-content-using-tasker-easer-or-another-automation-app)
 - [Miband/Amazfit send Intent on wake up/sleep detection](Huami-Device-Actions#using-broadcast-messages)
 - [Miband/Amazfit send Intent on button press](Huami-Button-Actions#broadcast-message)
-- [Flipper Zero Intent examples (todo)](Flipper-Zero#todo)
+- [Flipper Zero Intent examples](Flipper-Zero#using-intent-based-api-to-play-a-file)
