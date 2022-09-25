@@ -24,7 +24,7 @@ Gadgetbridge then checks if the device is already connected. If it isn't, it tri
 ```bash
 	adb shell am broadcast \
 	-a "nodomain.freeyourgadget.gadgetbridge.flipper.zero.PLAY_FILE" \
-	-e "EXTRA_FILE_PATH:/ext/subghz/Vehicles/Tesla/charge_650_long.sub" \
+	-e "EXTRA_FILE_PATH" "/ext/subghz/Vehicles/Tesla/charge_650_long.sub" \
 	-e "EXTRA_DURATION" "5000"
 ```
 ### Optional parameters
