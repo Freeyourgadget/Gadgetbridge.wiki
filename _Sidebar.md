@@ -77,7 +77,7 @@
 - [[Flipper Zero]] Multi-tool Device for Geeks
 - [[Roidmi]] Roidmi/Mojietu FM Trans.
 - [[Vibratissimo]] Private toy
-- [Shell Racing](SuperCars)
+- [Shell Racing](SuperCars) Toy RC cars
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
 
