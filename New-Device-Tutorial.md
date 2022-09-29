@@ -169,6 +169,12 @@ protected TransactionBuilder initializeDevice(TransactionBuilder builder) {
 
     // ... custom initialization logic ...
 
+    // set device firmware to prevent the following error when you (later) try to save data to database and 
+    // device firmware has not been set yet
+    // Error executing 'the bind value at index 2 is null'java.lang.IllegalArgumentException: the bind value at index 2 is null
+    getDevice().setFirmwareVersion("N/A");
+    getDevice().setFirmwareVersion2("N/A");
+    
     // mark the device as initialized
     builder.add(new SetDeviceStateAction(getDevice(), GBDevice.State.INITIALIZED, getContext()));
     return builder;
