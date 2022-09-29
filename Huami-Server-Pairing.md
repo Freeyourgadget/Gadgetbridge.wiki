@@ -43,7 +43,7 @@ To set up your band/watch with Gadgetbridge, you need to get the unique key for 
 On **rooted** phone you may grab the key from MiFit/Amazfit database which
 means that you must:
 
-- install MiFit (for Amazfit GTS install Amazfit)
+- install Zepp Life (for Amazfit GTS install Zepp)
 - create an account
 - pair the band/watch
  
