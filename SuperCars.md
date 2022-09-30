@@ -20,3 +20,13 @@ NOTE: After implementing initial support by record/replay for this Bluetooth Low
 Controlled cars, we found that there is an excellent write up and summary,
 including the protocol and encryption,
 [here](https://gist.github.com/scrool/e79d6a4cb50c26499746f4fe473b3768).
+
+
+## Improvements 
+
+- Send data as generated packets rather than replays.
+
+
+- Run sending periodically. Right now ,if you wiggle a finger on the joystick, it sends periodically 😃
+
+- Detect versions , as there's likely type of cars without the lights.
