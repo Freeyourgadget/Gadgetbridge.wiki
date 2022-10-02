@@ -8,7 +8,6 @@ This page lists the current known issues and missing features for Zepp OS device
 ### Known Issues
 
 - 3rd party realtime HR access is not working, even with the official app
-- Find device does not work through DND - #2804
 - Music info is unstable - #2846
 - Calendar events sometimes get out of sync
 - Weather only works for a single location (GB does not support multiple locations at the moment)
