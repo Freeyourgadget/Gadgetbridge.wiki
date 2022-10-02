@@ -10,7 +10,8 @@ All features of the original app are supperted, plus some extras :)
 
 ## Joystick control:
 
-<img src="./images/supercars.jpg" width="200" alt="SuperCars Control activity screen with joystick" />
+<img src="./images/supercars.jpg" width="300" alt="SuperCars Control activity screen with joystick" />
+<img src="./images/supercars_battery.jpg" width="300" alt="SuperCars Battery activity with history" />
 
 
 ## Developers:
