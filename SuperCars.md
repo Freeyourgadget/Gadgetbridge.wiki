@@ -1,10 +1,12 @@
 # Shell Motorsport Racing Supercars
 
-## Users:
+All features of the original app are supperted, plus some extras :)
 
 - Normal and Turbo speed modes
 - Lights On/Off
-- Battery level 
+- Blinking lights
+- Battery level
+- Battery charging/discharging history
 
 ## Joystick control:
 
