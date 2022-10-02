@@ -206,6 +206,31 @@ private static final Logger LOG = LoggerFactory.getLogger(Your.class);
 LOG.error("Error accessing database", e);`
 ```
 
+### GBDevice is cached in activities
+
+Most activities receive the GBDevice via Intent during activity invocation. Be aware that the device in the activity is a copy of the device and thus it might not have the same updated information. So if you for example subscribe to device state updates and then want to get current data from the device (for example `device.getBatteryLevel()`, make sure to update the activities local copy of GBDevice:
+
+```java
+
+BroadcastReceiver commandReceiver = new BroadcastReceiver() {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            LOG.debug("device receiver received " + intent.getAction());
+            if (intent.getAction().equals(GBDevice.ACTION_DEVICE_CHANGED)) {
+                GBDevice newDevice = intent.getParcelableExtra(GBDevice.EXTRA_DEVICE);
+                if (newDevice.equals(device)) {
+                    device = newDevice; // ← update local copy of the GBDevice
+                    //do your stuff here...
+                }
+
+            }
+        }
+    };
+
+```
+
+
+
 ### Information Display
 Use one of the `nodomain.freeyourgadget.gadgetbridge.util.GB#toast()` methods to display information to the user.
 
