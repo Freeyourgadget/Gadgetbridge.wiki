@@ -1,10 +1,11 @@
 # Shell Motorsport Racing Supercars
 
-All features of the original app are supperted, plus some extras :)
+All features of the original app are supported, plus some extras :)
 
 - Normal and Turbo speed modes
 - Lights On/Off
 - Blinking lights
+- Predefined tricks (circles and u-turns)
 - Battery level
 - Battery charging/discharging history
 
@@ -12,7 +13,6 @@ All features of the original app are supperted, plus some extras :)
 
 <img src="./images/supercars.jpg" width="300" alt="SuperCars Control activity screen with joystick" />
 <img src="./images/supercars_battery.jpg" width="300" alt="SuperCars Battery activity with history" />
-
 
 ## Developers:
 
