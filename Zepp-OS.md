@@ -24,6 +24,5 @@ This page lists the current known issues and missing features for Zepp OS device
 - Heartrate manual measurement from phone
 - Female Health / Cycle Tracking
 - World Clocks
-- Silent Mode
-  - Protocol implemented, but needs some work - #2698
+- Silent Mode - #2698
 - Updating reminders database when requesting from band
