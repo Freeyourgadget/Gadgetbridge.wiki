@@ -20,7 +20,7 @@ This page lists the current known issues and missing features for Zepp OS device
 ### Missing Features
 
 - Stress Sync - #2712
-- SPO2 Sync
+- SPO2 Sync - #2712
 - Heartrate manual measurement from phone
 - Female Health / Cycle Tracking
 - World Clocks
