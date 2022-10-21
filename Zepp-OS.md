@@ -20,6 +20,7 @@ This page lists the current known issues and missing features for Zepp OS device
 ### Missing Features
 
 - App integrations / app management
+- Calendar: repeating events, event notification delay
 - Shortcut cards (resident application settings)
 - Membership cards
 - Alexa
