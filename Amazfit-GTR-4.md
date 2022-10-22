@@ -1,5 +1,3 @@
-**Not yet supported** - Open PR: #2929
-
 ### Contents
 * [Huami Server Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
