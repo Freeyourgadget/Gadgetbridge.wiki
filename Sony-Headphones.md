@@ -91,3 +91,4 @@ Firmwares Tested: 1.4.2
 - Equalizer custom bands
 - Voice assistant
 - Determine optimal wearing conditions (seal test)
+- Speak-to-Chat
