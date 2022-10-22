@@ -92,3 +92,4 @@ Firmwares Tested: 1.4.2
 - Voice assistant
 - Determine optimal wearing conditions (seal test)
 - Speak-to-Chat
+- Requesting audio codec
