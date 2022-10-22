@@ -23,24 +23,29 @@ This page lists the current known issues and missing features for Zepp OS device
 ### Missing Features
 
 - AGPS updates
-- Alexa
 - App integrations / app management
 - Calendar: repeating events, event notification delay
 - Camera remote (requires re-pairing through official app)
-- Female Health / Cycle Tracking
 - Heartrate manual measurement from phone
-- Membership cards
-- Morning Updates
 - Music on device memory (needs Wi-Fi / Network Addon)
-- PAI Sync
 - Phone
+- Silent Mode - #2698
 - Route upload (not yet supported by official app)
 - Shortcut cards (resident application settings)
-- Silent Mode - #2698
+- Updating reminders database when requesting from band
+
+### Missing data syncs
+
 - SPO2 Sync - #2712
 - Stress Sync - #2712
+- PAI Sync
+
+### Missing integrations built-in apps
+- Alexa
+- Female Health / Cycle Tracking
+- Membership cards
+- Morning Updates
 - Sun & Moon
 - To-Do List
-- Updating reminders database when requesting from band
 - Voice memos (needs Wi-Fi / Network Addon)
 - World Clocks
