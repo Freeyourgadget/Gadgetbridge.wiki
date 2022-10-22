@@ -10,7 +10,10 @@ This page lists the current known issues and missing features for Zepp OS device
 - 3rd party realtime HR access is not working, even with the official app
 - Music info is unstable - #2846
 - Calendar events sometimes get out of sync
-- Weather only works for a single location (GB does not support multiple locations at the moment)
+- Weather has limited support, due to GB limitations:
+  - Only works for a single location
+  - No tide support
+  - No moon phases support
 - Notification icons for work profile applications do not work
 - Notification icons require high MTU (enable in device settings)
 - Sunrise and sunset do not match weather location
@@ -19,27 +22,25 @@ This page lists the current known issues and missing features for Zepp OS device
 
 ### Missing Features
 
+- AGPS updates
+- Alexa
 - App integrations / app management
 - Calendar: repeating events, event notification delay
-- Shortcut cards (resident application settings)
-- Membership cards
-- Alexa
-- Phone
-- On-device Music (needs Wi-Fi / Network Addon)
-- To-Do List
-- World clocks
-- Voice memos (needs Wi-Fi / Network Addon)
-- Route upload (not yet supported by official app)
-- Morning Updates
-- AGPS updates
-- Stress Sync - #2712
-- SPO2 Sync - #2712
-- PAI Sync
-- Heartrate manual measurement from phone
-- Female Health / Cycle Tracking
-- World Clocks
-- Silent Mode - #2698
 - Camera remote (requires re-pairing through official app)
-- Updating reminders database when requesting from band
-- Tide
+- Female Health / Cycle Tracking
+- Heartrate manual measurement from phone
+- Membership cards
+- Morning Updates
+- Music on device memory (needs Wi-Fi / Network Addon)
+- PAI Sync
+- Phone
+- Route upload (not yet supported by official app)
+- Shortcut cards (resident application settings)
+- Silent Mode - #2698
+- SPO2 Sync - #2712
+- Stress Sync - #2712
 - Sun & Moon
+- To-Do List
+- Updating reminders database when requesting from band
+- Voice memos (needs Wi-Fi / Network Addon)
+- World Clocks
