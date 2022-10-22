@@ -79,3 +79,15 @@ Firmwares Tested: 3.1.2
 ### Missing Features
 
 Unknown
+
+## Sony WF-1000XM4
+
+Status: **Work in Progress** - #2925, #2937
+
+Firmwares Tested: 1.4.2
+
+### Missing Features
+
+- Equalizer custom bands
+- Voice assistant
+- Determine optimal wearing conditions (seal test)
