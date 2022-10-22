@@ -41,3 +41,5 @@ This page lists the current known issues and missing features for Zepp OS device
 - Silent Mode - #2698
 - Camera remote (requires re-pairing through official app)
 - Updating reminders database when requesting from band
+- Tide
+- Sun & Moon
