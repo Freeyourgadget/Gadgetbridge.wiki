@@ -40,6 +40,7 @@
  - [[HPlus]]
  - [Huami devices](Mi-Band)
     - [[Amazfit Band 5]]
+    - [[Amazfit Band 7]]
     - [[Amazfit Bip]]
     - [[Amazfit Bip Lite]]
     - [[Amazfit Bip S]]
