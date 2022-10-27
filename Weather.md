@@ -9,7 +9,8 @@ Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a
 Most commonly, you need to install and configure a weather provider app, two options are:
 * `Tiny Weather Forecast Germany`, instructions [here](#install-and-configure-tiny-weather-forecast-germany).
 * `Weather notification`, instructions [here](#install-and-configure-weather-notification). 
-    
+* `QuickWeather`, instructions [here](#install-and-configure-quickweather). 
+
 If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
 
 ## Install and configure "Tiny Weather Forecast Germany"
@@ -62,6 +63,12 @@ and also set location either from GPS, or as custom location under:  *Apps->Cloc
 
 Then, finally also set a location (does need to be the same as above) in the Gadgetbridge weather settings. The location set in cLock and Gadgetbridge are independent, we cannot query the location from cLock.
 
+
+## Install and configure QuickWeather
+
+- Install QuickWeather [link on F-droid website](https://f-droid.org/packages/com.ominous.quickweather/).
+- You will need to add an [OpenWeatherMap](https://home.openweathermap.org) API key in the Settings, during setup.
+- In the settings, enable the Gadgetbridge extension. 
 
 ## Celsius/Fahrenheit settings
 
