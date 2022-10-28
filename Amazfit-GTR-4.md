@@ -10,7 +10,6 @@
 ### Known Issues and Missing Features
 
 - Weather is not working
-- Notification custom icons are not working
 
 See [Zepp OS](Zepp-OS) for a list of issues common to Zepp OS devices.
 
