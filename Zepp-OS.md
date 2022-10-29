@@ -28,7 +28,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - Camera remote (requires re-pairing through official app)
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
-- Phone
+- Phone calls and contacts
 - Silent Mode - #2698
 - Route upload (not yet supported by official app)
 - Shortcut cards (resident application settings)
@@ -40,7 +40,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - Stress Sync - #2712
 - PAI Sync
 
-### Missing integrations built-in apps
+### Missing integrations with built-in apps
 - Alexa
 - Female Health / Cycle Tracking
 - Membership cards
