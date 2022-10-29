@@ -48,4 +48,4 @@ This page lists the current known issues and missing features for Zepp OS device
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
-- World Clocks
+- World Clocks - #2951
