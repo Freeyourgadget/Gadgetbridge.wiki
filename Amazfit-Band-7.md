@@ -11,6 +11,9 @@
 
 ### Known Issues and Missing Features
 
+- Phone numbers are not displayed correctly on calls
+- Notification icons are sometimes wrong
+
 See [Zepp OS](Zepp-OS) for a list of issues common to Zepp OS devices.
 
 ### Tested Firmwares
