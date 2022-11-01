@@ -1,5 +1,3 @@
-**Not yet supported:** #2945
-
 ### Contents
 * [Huami Server Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
