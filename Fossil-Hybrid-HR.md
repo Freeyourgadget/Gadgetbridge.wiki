@@ -230,7 +230,7 @@ upgrade the watch to the latest firmware. This will not change the auth key.
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
-#### Method 4: Get secret key from app cache (Skangen only)
+#### Method 4: Get secret key from app cache (Skagen only)
 
 *NOTE: This method needs independent verification, at the time of writing only
 the author did it*
@@ -239,7 +239,7 @@ You need a rooted phone for this to work
 
 1. Start with a clean slate, i.e. the official app must not be paired with your watch yet.
 2. Pair the watch as usual.
-3. Search for `secret` in the apps internal cache directory, e.g. for the skagen app that is `/data/data/com.skagen.connected/cache`. There are many ways to do that, I used adb and the command `grep -rIi secret .`, you can do the same with termux or just copy that directory to your compute and search the directory with your favourite tools. I found the following (truncating some potential PI):
+3. Search for `secret` in the apps internal cache directory, e.g. for the Skagen app that is `/data/data/com.skagen.connected/cache`. There are many ways to do that, I used adb and the command `grep -rIi secret .`, you can do the same with termux or just copy that directory to your compute and search the directory with your favourite tools. I found the following (truncating some potential PI):
 
 ```
 ./cacheResponse/c4280c8aa94ab69d6fa8a9521d3dccc5.0:https://api.skagen.linkplatforms.com/v2/users/me/devices/D0S00212GU/secret-key
