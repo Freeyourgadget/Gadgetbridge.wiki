@@ -12,6 +12,7 @@ Gadgetbridge has support for the following watches from the Huami/Mi Band family
 - [[Mi Band 6]]
 - [[Mi Band 7]]
 - [[Amazfit Band 5]]
+- [[Amazfit Band 7]]
 - [[Amazfit Bip]]
 - [[Amazfit Bip Lite]]
 - [[Amazfit Bip S]]
