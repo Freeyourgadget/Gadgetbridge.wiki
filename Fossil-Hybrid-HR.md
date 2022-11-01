@@ -382,7 +382,7 @@ When a custom menu action is configured to send data to the phone, it will do so
 
 Custom text can be shown on the left side of custom menu screens. To do so, send a broadcast Intent using one of the apps mentioned before, in this format:
    * Action: `nodomain.freeyourgadget.gadgetbridge.Q_PUSH_CONFIG`
-   * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"customWatchFace._.config.response":{"message":"text here","is_finished":true}}}`
+   * Extra: `EXTRA_CONFIG_JSON:{"push":{"set":{"customWatchFace._.config.response":{"message":"text here","is_finished":true}}}}`
 
 **NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
 
