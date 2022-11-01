@@ -43,7 +43,7 @@ This page lists the current known issues and missing features for Zepp OS device
 ### Missing integrations with built-in apps
 - Alexa
 - Female Health / Cycle Tracking
-- Membership cards
+- Membership cards - #2953
 - Morning Updates
 - Sun & Moon
 - To-Do List
