@@ -2,6 +2,8 @@ Some bands (Bip, Bip S...) contain a GPS receiver.
 
 The GPS chip performs better if it has recent aGPS data.
 
+aGPS data can be uploaded to older devices using the instructions below. Newer devices (especially ones that pair with Zepp) currently cannot be updated with aGPS data via Gadgetbridge, per https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2253
+
 This can be obtained via https://github.com/argrento/huami-token, for example:
 
 `python ./huami_token.py -m xiaomi -e my@email -p p4ssword -g`
