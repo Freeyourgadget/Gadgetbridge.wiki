@@ -16,6 +16,7 @@ See [Zepp OS](Zepp-OS) for a list of issues common to Zepp OS devices.
 ### Tested Firmwares
 
 - 3.8.5.1
+- 3.17.0.2
 
 ### Tested Hardware
 
