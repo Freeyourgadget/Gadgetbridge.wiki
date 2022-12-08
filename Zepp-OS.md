@@ -14,7 +14,6 @@ This page lists the current known issues and missing features for Zepp OS device
   - Only works for a single location
   - No tide support
   - No moon phases support
-- Notification icons for work profile applications do not work
 - Notification icons require high MTU (enable in device settings)
 - Sunrise and sunset do not match weather location
 - Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
