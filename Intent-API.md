@@ -48,6 +48,32 @@ adb shell am broadcast \
     --ei "value" "100"
 ```
 
+## Activity Sync and DB export
+
+It's possible to trigger activity sync and database exports using Intents. All the intents below can be enabled selectively in the **Intent API** section of the Settings screen.
+
+### Trigger activity sync
+
+```shell
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.ACTIVITY_SYNC" \
+    nodomain.freeyourgadget.gadgetbridge
+```
+
+### Trigger DB export
+
+```shell
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.TRIGGER_EXPORT" \
+    nodomain.freeyourgadget.gadgetbridge
+```
+
+### Broadcast on database exports
+
+When the database exported, two Intents are broadcast:
+
+* On success: `nodomain.freeyourgadget.gadgetbridge.action.DATABASE_EXPORT_SUCCESS`
+* On failure: `nodomain.freeyourgadget.gadgetbridge.action.DATABASE_EXPORT_FAIL`
 
 ## Other Intent based access in Gadgetbridge
 
