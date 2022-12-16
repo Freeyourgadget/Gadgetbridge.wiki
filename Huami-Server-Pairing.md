@@ -91,6 +91,12 @@ that the procedure described there is not encouraged or supported by the
 Gadgetbridge developers and the devs have no information on that app and
 whether it is safe to use**
 
+##### From Mi Fitness logs
+
+If your device is supported by the Mi Fitness app, there are reports that the official Mi Fitness app prints the authKey in the logs (#2991), which are available in the phone's internal memory without root. They can be found in the following path: `Internal storage\Android\data\com.xiaomi.wearable\files\log\XiaomiFit.device.log`.
+
+The log entry looks like the following: `authKey=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, macAddress=XX:XX:XX:XX:XX:XX`
+
 ### Preparations for adding to Gadgetbridge
 
 - do not unpair the band/watch from MiFit/Amazfit/Zepp app
