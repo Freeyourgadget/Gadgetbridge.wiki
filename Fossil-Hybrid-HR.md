@@ -61,7 +61,9 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Weather info            | Yes       | Yes | See https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Weather
 | Physical buttons        | Yes       | Yes |
 | Music info and control  | Yes       | Yes |
-| Alarms                  | Yes       | Yes | Last alarm slot is used for quick alarm set from the [Widget](Widget).
+| Alarms                  | Yes       | Yes | Last alarm slot is used for quick alarm set from the [Widget](Widget)
+| SpO2 measurements       | WIP       | Yes | Partially implemented, not released yet
+| Alexa commands          | No        | Yes | Initial support started, no progress lately
 | Watchface configuration | Yes       | Yes | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
 | Google Fit integration  | No        | Yes | Gadgetbridge has no internet permissions |
 | Privacy friendly        | Yes       | No | |
@@ -71,22 +73,23 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Custom widgets          | Yes       | No | Requires Tasker or other Intent sending app |
 
 ### Known watch apps
-| App name              | Version | Official | Description |
+| App name              | Official | Description |
 | --------------------- | ------- | -------- | ----------- |
-| launcherApp           | 3.8  | Yes | New on-watch menu introduced with official app v5 |
-| settingApp            | 3.12 | Yes | Settings menu |
-| notificationsPanelApp | 3.5  | Yes | Notifications list and actions |
-| musicApp              | 3.9  | Yes | Music control |
-| ringPhoneApp          | 3.7  | Yes | Locate phone from watch by ringing it |
-| stopwatchApp          | 3.5  | Yes | Stopwatch |
-| timerApp              | 3.8  | Yes | Countdown timer |
-| weatherApp            | 3.10 | Yes | Shows weather info |
-| wellnessApp           | 3.15 | Yes | Health dashboard |
-| commuteApp            | 2.5  | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
-| workoutApp            | N/A  | Yes | Records workouts. Built into firmware. |
-| themeApp              | N/A  | Yes | Hidden on-watch watchface switcher. Built into firmware. |
-| snakeApp              | 2.4  | No  | Snake game |
-| timerApp              | 2.4  | No  | Integrated timer/stopwatch/alarm app |
+| launcherApp           | Yes | New on-watch menu introduced with official app v5 |
+| settingApp            | Yes | Settings menu |
+| notificationsPanelApp | Yes | Notifications list and actions |
+| musicApp              | Yes | Music control |
+| ringPhoneApp          | Yes | Locate phone from watch by ringing it |
+| stopwatchApp          | Yes | Stopwatch |
+| timerApp              | Yes | Countdown timer |
+| weatherApp            | Yes | Shows weather info |
+| wellnessApp           | Yes | Health dashboard |
+| AlexaApp              | Yes | Gen6 only: records audio command and shows response from Alexa |
+| commuteApp            | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
+| workoutApp            | Yes | Records workouts. Built into firmware. |
+| themeApp              | Yes | Hidden on-watch watchface switcher. Built into firmware. |
+| snakeApp              | No  | Snake game |
+| timerApp              | No  | Integrated timer/stopwatch/alarm app |
 
 The app names in the table above can be used in the custom menu companion app. See below for details.
 
@@ -110,6 +113,7 @@ The app names in the table above can be used in the custom menu companion app. S
 | DN1.0.3.0r.v3      | 5.0.0 | 6f650adf6da0ffde0d432a8edcc721bc | ok |
 | DN1.0.3.0r.v8      | 5.0.1 | c9a2cca8f2bd2b09869c648ef8b4de15 | ok |
 | DN1.0.3.0r.v9      | 5.0.3 | 3dac8e6cdc2abad18883d23c4fa58fdb | ok |
+| DN1.0.3.0r.v13     | 5.1.2 | | ok |
 
 Notes:
 
