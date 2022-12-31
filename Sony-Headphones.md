@@ -25,10 +25,12 @@ Note: actual available features per device depends on the device capabilities.
 - Audio Upsampling (DSEE HX/Extreme)
 - Touch sensor control panel
 - Button modes (left/right touch sensors)
+- Ambient Sound Control Button Mode
 - Manual Power Off from Gadgetbridge
 - Automatic Power Off
 - Pause when taken off
 - Notification & Voice Guide On/Off
+- Quick Access (double / triple tap)
 - Read information from device
     - All User Settings
     - Firmware version
@@ -82,8 +84,6 @@ Unknown
 
 ## Sony WF-1000XM4
 
-Status: **Work in Progress** - #2925, #2937
-
 Firmwares Tested: 1.4.2
 
 ### Missing Features
@@ -92,4 +92,13 @@ Firmwares Tested: 1.4.2
 - Voice assistant
 - Determine optimal wearing conditions (seal test)
 - Speak-to-Chat
-- Requesting audio codec
+
+## Sony LinkBuds S
+
+Firmwares Tested: 2.0.2
+
+### Missing Features
+
+- Multi-point bluetooth
+- Adaptive noise cancelling
+- Power off from app (that power button in the bar)
