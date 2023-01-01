@@ -44,7 +44,7 @@ Screenshots and photos to give an impression of the actual usage. Click on the i
 ## About the device
 
 The Fossil Hybrid HR is an ePaper Hybrid smartwatch with real hands on a round epaper display with over two weeks of battery.
-The same device is also sold with slightly different cases under the Skagen brand.
+The same device is also sold with slightly different cases under the Skagen brand. Both the original generation and the Gen 6 devices are supported. Please refer to the feature support matrix below for differences between the official app and Gadgetbridge.
 
 ### Feature support matrix
 | Feature                 | Gadgetbridge | Official app | Notes |
@@ -62,7 +62,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | Physical buttons        | Yes       | Yes |
 | Music info and control  | Yes       | Yes |
 | Alarms                  | Yes       | Yes | Last alarm slot is used for quick alarm set from the [Widget](Widget)
-| SpO2 measurements       | WIP       | Yes | Partially implemented, not released yet
+| SpO2 measurements       | [WIP](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/2928)       | Yes | Partially implemented, not released yet
 | Alexa commands          | No        | Yes | Initial support started, no progress lately
 | Watchface configuration | Yes       | Yes | Watchfaces on firmware DN1.0.2.20r and up are only supported by Gadgetbridge 0.59.0 and up |
 | Google Fit integration  | No        | Yes | Gadgetbridge has no internet permissions |
