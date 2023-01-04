@@ -98,7 +98,7 @@ f-droid](When-will-a-new-release-appear-on-f-droid).
 ## Is there a way to get more frequent updates of Gadgetbridge? Like a Nightly release?
 
 Yes, you can use our Nightly F-Droid repository. You need to install F-Droid,
-add our [repository](https://freeyourgadget.codeberg.page/fdroid/repo/), update
+add our [repository](https://freeyourgadget.codeberg.page/fdroid/repo?fingerprint=CD381ECCC465AB324E21BCC335895615E07E70EE11E9FD1DF3C020C5194F00B2), update
 F-Droid and install Gadgetbridge Nightly.
 
 This release is automatically build and released every night when new commits
