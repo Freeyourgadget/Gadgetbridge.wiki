@@ -5,6 +5,7 @@
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
 * [Heart Rate 3rd party apps data sharing](Huami-Heartrate-measurement)
+* [aGPS data for GPS chip](HUAMI-GPS)
 * [Zepp OS](Zepp-OS)
 
 ### Known Issues and Missing Features

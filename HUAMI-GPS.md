@@ -2,7 +2,7 @@ Some bands (Bip, Bip S...) contain a GPS receiver.
 
 The GPS chip performs better if it has recent aGPS data.
 
-aGPS data can be uploaded to older devices using the instructions below. Newer devices (especially ones that pair with Zepp) currently cannot be updated with aGPS data via Gadgetbridge, per https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2253
+aGPS data can be uploaded to some devices using the instructions below. Not all newer devices can be updated with aGPS data via Gadgetbridge, per https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2253
 
 This can be obtained via https://github.com/argrento/huami-token, for example:
 
@@ -18,3 +18,7 @@ From the cep_alm_pak.zip you unzip `cep_pak.bin` and `gps_alm.bin` and flash int
 You can also do the same with the huami-token python script wrapped into python GUI kivi and packaged for Android as the Huafetcher https://codeberg.org/vanous/huafetcher .
 
 It downloads and unzips the `cep_pak.bin` and `gps_alm.bin` into `/storage/emulated/0`.
+
+## Zepp OS
+
+Zepp OS devices such as the Amazfit GTR 4 can update aGPS data by installing an EPO zip file.

@@ -21,7 +21,6 @@ This page lists the current known issues and missing features for Zepp OS device
 
 ### Missing Features
 
-- AGPS updates
 - App integrations / app management
 - Calendar: repeating events, event notification delay
 - Camera remote (requires re-pairing through official app)
