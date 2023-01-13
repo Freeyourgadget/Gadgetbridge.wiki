@@ -86,7 +86,8 @@ and also to get a secret key before you can pair it with Gadgetbridge.
 
 ## Do you support watches with Asteroid OS?
 
-No, the Asteroid OS project has decided to build it's own Android app.
+Yes! Initial support is in the master, feel free to help improving it.
+
 
 ## When will a new release appear on F-droid?
 
