@@ -142,7 +142,7 @@ You have to (later) make sure that the official app and Gadgetbridge do not
 collide with each other, perhaps have the official app installed on some other
 device and keep the device/bluetooth off...
 
-We currently know of 4 methods to authenticate the watch and retrieve the auth
+We currently know of several methods to authenticate the watch and retrieve the auth
 key. They are outlined here, in increasing complexity:
 
 #### Method 1: Using FossilHRAuthenticator
@@ -231,6 +231,8 @@ There is a patched official app which will reveal the key. This will downgrade
 the watch firmware though, so after retrieving the auth key with the patched
 app, you will need to install the latest official app from the Play Store to
 upgrade the watch to the latest firmware. This will not change the auth key.
+
+**WARNING:** the Gen 6 hybrids didn't exist yet when this app was released, so this method won't work for those.
 
 https://www.reddit.com/r/FossilHybrids/comments/k81kkq/unofficial_enhanced_android_app_based_on_v460/
 
