@@ -4,6 +4,7 @@ This page lists the current known issues and missing features for Zepp OS device
 
 - Mi Band 7 and above
 - Amazfit GTS 3 / GTR 3 and above
+- Amazfit T-Rex 2
 
 ### Known Issues
 
