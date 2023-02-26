@@ -2,9 +2,17 @@
 gitea: none
 include_toc: true
 ---
+In order to receive data, make sure that no other app is syncing and removing
+the data from your device, so make sure that the official app is not running.
+Kill the app (this might be not possible as every notification might start it
+up again) or uninstall it.
+
 ### Synchronisation of steps and sleep
 
-To synchronize/fetch steps and sleep data from the watch/band to Gadgetbridge, you can press the Sync icon on the Device card in the Control panel. (Some devices push this data to Gadgetbridge automatically (like Pebble) so the Sync icon is not present).
+To synchronize/fetch steps and sleep data from the watch/band to Gadgetbridge,
+you can press the Sync icon on the Device card in the Control panel. (Some
+devices push this data to Gadgetbridge automatically (like Pebble) so the Sync
+icon is not present).
 
 <img src="images/sync_activity.png" alt="sync activity" width="200">
 <br/>
