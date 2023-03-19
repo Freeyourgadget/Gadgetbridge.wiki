@@ -87,6 +87,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - GPS
     - Presets, bands, combination, satellite search
     - AGPS expiry reminder
+    - AGPS updates
   - Sleep mode (sleep screen, smart enable)
   - Long press upper button
   - Short press lower button
