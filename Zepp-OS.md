@@ -29,6 +29,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Calendar (create, delete, request events)
 - Vibration Patterns (Set only, no request from band)
 - User Info
+- Camera remote
 - Notifications
   - Send to band
   - Delete notifications on phone/band when deleted on the other
