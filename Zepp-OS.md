@@ -84,6 +84,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
     - Crown vibration
     - Text to Speech
   - Workout detection (category, alert, sensitivity)
+  - Keep screen on during a workout
   - GPS
     - Presets, bands, combination, satellite search
     - AGPS expiry reminder
