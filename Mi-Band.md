@@ -24,6 +24,10 @@ Gadgetbridge has support for the following watches from the Huami/Mi Band family
 - [[Amazfit GTR 4]]
 - [[Amazfit GTS]]
 - [[Amazfit GTS 3]]
+- [[Amazfit GTS 4]]
+- [[Amazfit GTS 4 Mini]]
 - [[Amazfit Neo]]
+- [[Amazfit T-Rex]]
+- [[Amazfit T-Rex 2]]
 
 [[Amazfit-Bip]] is one of the best documented devices and in reality, many options described there might work for some other Huami gadgets.

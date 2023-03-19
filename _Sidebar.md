@@ -53,6 +53,8 @@
     - [[Amazfit GTS]]
     - [[Amazfit GTS 3]]
     - [[Amazfit Neo]]
+    - [[Amazfit T-Rex]]
+    - [[Amazfit T-Rex 2]]
     - [[Mi Band 1]]
     - [[Mi Band 2]]
     - [[Mi Band 3]]

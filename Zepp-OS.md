@@ -1,5 +1,12 @@
 # Zepp OS
 
+* [Huami Server Pairing](Huami-Server-Pairing)
+* [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
+* [Weather information](Weather)
+* [Alarms](Huami-Alarms)
+* [Custom watchface](Watchfaces)
+* [Heart Rate 3rd party apps data sharing](Huami-Heartrate-measurement)
+
 This page lists the current known issues and missing features for Zepp OS devices. This includes:
 
 - [[Amazfit Band 7]]
@@ -10,6 +17,84 @@ This page lists the current known issues and missing features for Zepp OS device
 - [[Amazfit GTS 4 Mini]]
 - [[Amazfit T-Rex 2]]
 - [[Mi Band 7]] (Xiaomi Smart Band 7)
+
+### Implemented features
+
+The following list includes all implemented features for Zepp OS devices. The actual supported features can vary for each device.
+
+- Set time
+- Activity sync (activity, sleep, workout)
+- Canned Messages (Calls, SMS, Notifications). Request from band on connection.
+- Alarms - Set / Request / Notification on change from band
+- Calendar (create, delete, request events)
+- Vibration Patterns (Set only, no request from band)
+- User Info
+- Notifications
+  - Send to band
+  - Delete notifications on phone/band when deleted on the other
+  - Calls
+  - Custom notification icons
+  - Handle + ack notification replies from band
+- Workout
+  - Start/stop on phone when it starts/stops on band
+  - Send GPS to band
+- Reminders (set, request from band)
+- Music
+  - Music Info
+  - Volume
+  - Music buttons
+- Device actions (fall asleep, wake up)
+- Real-time heart rate
+- Real-time steps
+- Find Phone from band / stop on band when stopped on phone
+- Battery Info (request, parse)
+- Flash Watchfaces
+- HTTP requests (we handle them selectively - for now only weather)
+- Set and request all configs. Non-extensive list:
+  - Display Items / Shortcuts
+  - Heart Rate
+    - High-accuracy sleep tracking
+    - Sleep breathing quality
+    - All-day HR measurement, with high and low alerts
+    - Stress monitoring, relaxation reminders
+    - All-day SPO2 monitoring / low SPO2 alert
+  - Fitness goal / goal notification
+  - Password
+  - Language / react to change on band
+  - Screen brightness / timeout
+  - Screen On on notifications
+  - Distance / temperature unit
+  - Inactivity warnings (enabled, schedule, dnd, dnd schedule)
+  - Lift wrist (mode, schedule, sensitivity)
+  - Always on Display (mode, schedule)
+  - Night mode (mode, schedule)
+  - Do Not Disturb (mode, schedule)
+  - BT connection advertisement
+  - 3rd party realtime HR access
+  - Activity monitoring
+  - Auto-brightness
+  - Always-on Display Style
+  - Sound and Vibration
+    - Alert tone
+    - Cover to Mute
+    - Volume
+    - Vibrate for alerts
+    - Crown vibration
+    - Text to Speech
+  - Workout detection (category, alert, sensitivity)
+  - GPS
+    - Presets, bands, combination, satellite search
+    - AGPS expiry reminder
+  - Sleep mode (sleep screen, smart enable)
+  - Long press upper button
+  - Short press lower button
+  - Control center display items (swipe from top of screen)
+  - Wearing direction
+  - Offline Voice
+- World Clocks
+- Firmware upgrades
+- Watchface upload
+- Application upload
 
 ### Known Issues
 
@@ -35,7 +120,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Phone calls and contacts
 - Silent Mode - #2698
-- Route upload (not yet supported by official app)
+- Route upload
 - Shortcut cards (resident application settings)
 - Updating reminders database when requesting from band
 
@@ -46,6 +131,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - PAI Sync
 
 ### Missing integrations with built-in apps
+
 - Alexa
 - Female Health / Cycle Tracking
 - Membership cards - #2953
@@ -53,4 +139,3 @@ This page lists the current known issues and missing features for Zepp OS device
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
-
