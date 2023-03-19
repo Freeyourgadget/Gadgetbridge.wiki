@@ -46,7 +46,9 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Device actions (fall asleep, wake up)
 - Real-time heart rate
 - Real-time steps
-- Find Phone from band / stop on band when stopped on phone
+- Find Phone from band
+  - Stop on band when stopped on phone
+  - Toggle between ring / vibrate
 - Battery Info (request, parse)
 - Flash Watchfaces
 - HTTP requests (we handle them selectively - for now only weather)
