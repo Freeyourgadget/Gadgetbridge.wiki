@@ -31,6 +31,7 @@ Note: actual available features per device depends on the device capabilities.
 - Pause when taken off
 - Notification & Voice Guide On/Off
 - Quick Access (double / triple tap)
+- Speak-to-chat
 - Read information from device
     - All User Settings
     - Firmware version
@@ -60,7 +61,7 @@ Firmwares Tested: Based on dumps from 2.5.0, not extensively tested
 - Power Off from app
 - Function of \[CUSTOM\] button
 - Connect to two devices simultaneously
-- Speak-to-cheat and all its related settings
+- Speak-to-cheat settings (only enable/disable implemented)
 - Notification & Voice Guide Language (needs the language files to be uploaded to the headphones on change)
 - Firmware updates
 
