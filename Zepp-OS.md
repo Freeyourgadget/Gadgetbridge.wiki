@@ -123,7 +123,8 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Camera remote (requires re-pairing through official app)
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
-- Phone calls and contacts
+- Answer phone calls on watch
+- Contact upload
 - Silent Mode - #2698
 - Route upload
 - Shortcut cards (resident application settings)
