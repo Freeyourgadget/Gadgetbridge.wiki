@@ -100,6 +100,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Firmware upgrades
 - Watchface upload
 - Application upload
+- Morning Updates
 
 ### Known Issues
 
@@ -120,7 +121,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 - App integrations / app management
 - Calendar: repeating events, event notification delay
-- Camera remote (requires re-pairing through official app)
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Answer phone calls on watch
@@ -141,7 +141,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Alexa
 - Female Health / Cycle Tracking
 - Membership cards - #2953
-- Morning Updates
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
