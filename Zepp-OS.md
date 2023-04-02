@@ -34,6 +34,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - Send to band
   - Delete notifications on phone/band when deleted on the other
   - Calls
+  - Answer phone calls on watch
   - Custom notification icons
   - Handle + ack notification replies from band
 - Workout
@@ -123,7 +124,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Calendar: repeating events, event notification delay
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
-- Answer phone calls on watch
 - Contact upload
 - Silent Mode - #2698
 - Route upload
