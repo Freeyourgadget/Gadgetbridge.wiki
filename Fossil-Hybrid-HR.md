@@ -292,14 +292,16 @@ The procedure is generally speaking (there should be detailed tutorials on using
 * Uninstall the fossil app if you plan to use Gadgetbridge on the same device
   you obtained the key on, unpair the Watch from Android settings if it is
   paired
-* Press the + button (Connect new device in the menu) in Gadgetbridge
-* In the "Discovery and pairing options" of this screen, you must have the
-  "Disable new BLE scanning" unchecked, otherwise the Fossil will not be
-  discovered. (Or, if you have "Discover unsupported devices" checked, the
-  Fossil watch will be discovered as UNSUPPORTED. You should also check the
-  "Companion device pairing", to allow for example "Find my phone" to work
+* Open the main Gadgetbridge settings in the drawer on the left of the app, then
+  open the "Discovery and pairing options" near the bottom and configure the following
+  settings:
+  * Increase the scanning intensity in case your watch isn't found at all
+  * Disable "Discover unsupported devices", because otherwise the watch will
+  be discovered as UNSUPPORTED
+  * Enable "CompanionDevice pairing", to allow for example "Find my phone" to work
   correctly in Android 10 and up.
-* Start discovery and wait for the Fossil watch to be discovered
+* Press the + button (Connect new device in the menu) in Gadgetbridge
+* Wait for the Fossil watch to be discovered
 * After the watch is found, long tap on the "Fossil" Watch in the device list
   and enter (paste) the secret key into the Auth key. Make sure you have no
   line breaks or spaces in your input and that it starts with 0x. Then go back
@@ -310,9 +312,9 @@ The procedure is generally speaking (there should be detailed tutorials on using
 <img src=./images/fossil/fossil_pair_03.png width=180>
 
 * Tap on the Fossil watch in the list, the watch should start connecting now
-* You will be asked to Pair with Fossil. You should pair, otherwise the watch
-  will keep asking to confirm device connection. Companion device pairing may
-  ask for confirmation - confirm it.
+* You will be asked (by Android) to Pair with Fossil. You should pair, otherwise
+  the watch will keep asking to confirm device connection. Companion device pairing
+  may ask for confirmation - confirm it.
 * Watch should connect
 
 
