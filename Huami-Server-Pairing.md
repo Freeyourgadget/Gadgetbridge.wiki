@@ -73,7 +73,9 @@ Within the contained JSON, the attribute `auth_key` contains the key.
 
 https://codeberg.org/argrento/huami-token
 
-Please see the [README](https://codeberg.org/argrento/huami-token/src/branch/master/README.md) for a detailed desctiption on the procedure
+Please see the [README](https://codeberg.org/argrento/huami-token/src/branch/master/README.md) for a detailed description on the procedure.
+
+If using a watch/band from Xiaomi, this method [may not work at the moment](https://codeberg.org/argrento/huami-token/issues/66).
 
 ##### Using the huafetcher app with your account details
 
@@ -81,7 +83,7 @@ https://codeberg.org/vanous/huafetcher
 Please see the [README](https://codeberg.org/vanous/huafetcher/src/branch/master/README.md) for a detailed desctiption on the procedure
 
 This allows you to run the huami-token script right on your phone, so that you
-can easily copy and paste the key. 
+can easily copy and paste the key. If using a watch/band from Xiaomi, this method [may not work at the moment](https://codeberg.org/argrento/huami-token/issues/66).
 
 ##### From Mi Fitness logs
 
