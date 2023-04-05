@@ -83,14 +83,6 @@ Please see the [README](https://codeberg.org/vanous/huafetcher/src/branch/master
 This allows you to run the huami-token script right on your phone, so that you
 can easily copy and paste the key. 
 
-
-##### freemyband
-
-On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE
-that the procedure described there is not encouraged or supported by the
-Gadgetbridge developers and the devs have no information on that app and
-whether it is safe to use**
-
 ##### From Mi Fitness logs
 
 If your device is supported by the Mi Fitness app, there are reports that it prints the authKey in the logs (#2991), which are available in the phone's internal storage. Accessing the logs does _not_ require root and the path to the relevant file is `/sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log`.
@@ -101,6 +93,13 @@ The key can be printed with the following two commands, assuming you've enabled 
 adb shell
 grep -E "authKey=[a-z0-9]*," /sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log | awk -F ", " '{print $17}' | grep authKey | tail -1 | awk -F "=" '{print $2}'
 ```
+
+##### freemyband
+
+On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE
+that the procedure described there is not encouraged or supported by the
+Gadgetbridge developers and the devs have no information on that app and
+whether it is safe to use**
 
 
 ### Preparations for adding to Gadgetbridge
