@@ -93,9 +93,15 @@ whether it is safe to use**
 
 ##### From Mi Fitness logs
 
-If your device is supported by the Mi Fitness app, there are reports that the official Mi Fitness app prints the authKey in the logs (#2991), which are available in the phone's internal memory without root. They can be found in the following path: `Internal storage\Android\data\com.xiaomi.wearable\files\log\XiaomiFit.device.log`.
+If your device is supported by the Mi Fitness app, there are reports that it prints the authKey in the logs (#2991), which are available in the phone's internal storage. Accessing the logs does _not_ require root and the path to the relevant file is `/sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log`.
 
-The log entry looks like the following: `authKey=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, macAddress=XX:XX:XX:XX:XX:XX`
+The key can be printed with the following two commands, assuming you've enabled USB debugging on your mobile device
+
+```bash
+adb shell
+grep -E "authKey=[a-z0-9]*," /sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log | awk -F ", " '{print $17}' | grep authKey | tail -1 | awk -F "=" '{print $2}'
+```
+
 
 ### Preparations for adding to Gadgetbridge
 
