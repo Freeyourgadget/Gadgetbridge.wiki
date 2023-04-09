@@ -144,3 +144,17 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
+
+## Development
+
+### Decoding workout summary
+
+The workout summary consists of 2 bytes containing the summary version, followed by a protobuf encoded payload.
+
+You can decode it using the following, for version 0x0080:
+
+```bash
+cat null_summary.bin | \
+    dd bs=1 skip=2 | \
+    protoc --decode WorkoutSummary --proto_path ~/workspace/Gadgetbridge/app/src/main/proto huami.proto
+```
