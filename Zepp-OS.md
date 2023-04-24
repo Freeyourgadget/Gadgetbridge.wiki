@@ -129,6 +129,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Route upload
 - Shortcut cards (resident application settings)
 - Updating reminders database when requesting from band
+- Setting watchface from phone
 
 ### Missing data syncs
 
