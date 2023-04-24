@@ -102,8 +102,9 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Watchface upload
 - Application upload
 - Morning Updates
+- Shortcut cards (resident application settings)
 
-### Known Issues
+### Known Issues and limitations
 
 - 3rd party realtime HR access is not working, even with the official app
 - Music info is unstable - #2846
@@ -117,6 +118,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Sunrise and sunset do not match weather location
 - Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
   - A workaround can be to delete some watchfaces
+- Updating reminders database when requesting from band is not implemented
 
 ### Missing Features
 
@@ -127,8 +129,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Contact upload
 - Silent Mode - #2698
 - Route upload
-- Shortcut cards (resident application settings)
-- Updating reminders database when requesting from band
 - Setting watchface from phone
 
 ### Missing data syncs
