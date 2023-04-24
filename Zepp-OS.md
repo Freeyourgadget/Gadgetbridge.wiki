@@ -100,6 +100,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - World Clocks
 - Firmware upgrades
 - Watchface upload
+- Setting watchface from phone
 - Application upload
 - Morning Updates
 - Shortcut cards (resident application settings)
@@ -129,7 +130,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Contact upload
 - Silent Mode - #2698
 - Route upload
-- Setting watchface from phone
 
 ### Missing data syncs
 
