@@ -91,7 +91,7 @@ So the backup/restore procedure is:
 #### Exported files:
 
 * `Export_preference` - your global preferences, XML file
-* `Export_preference_xx:xx:xx:xx:xx:xx` - device specific preferences, XML
+* `Export_preference_xx_xx_xx_xx_xx_xx` - device specific preferences, XML
   files
 * `Gadgetbridge` - activity, sleep, activity data, sqlite database
 * `gadgetbridge-track-2020-04-14T17_14_29+02_00.gpx` - GPX file (might contain
@@ -272,7 +272,7 @@ You can do the same with recorded workouts data:
 `insert into BASE_ACTIVITY_SUMMARY SELECT * from old.BASE_ACTIVITY_SUMMARY;`
 
 
-**Caviats**
+**Caveats**
 
 Device id:
 
