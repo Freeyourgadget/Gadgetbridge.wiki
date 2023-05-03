@@ -128,7 +128,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Calendar: repeating events, event notification delay
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
-- Contact upload
+- Contact upload (protocol added in 4713c6511e141fa6a8907a88d4368afc86bd959d, missing UI)
 - Silent Mode - #2698
 - Route upload
 
@@ -160,3 +160,9 @@ cat null_summary.bin | \
     dd bs=1 skip=2 | \
     protoc --decode WorkoutSummary --proto_path ~/workspace/Gadgetbridge/app/src/main/proto huami.proto
 ```
+
+### Changing the region
+
+You can use the [[Intent-API#device-settings-intent-api]] to change the device region, by setting the `device_region` string preference (483ef27a4f6c5822bbb7ce415f952457d1248f4). The region should be a 2-letter code (eg. `de` for Germany).
+
+The value defaults to `unknown`. The region affects some available preferences, such as alexa.
