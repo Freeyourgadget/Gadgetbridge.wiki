@@ -137,6 +137,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - SPO2 Sync - #2712
 - Stress Sync - #2712
 - PAI Sync
+- Body temperature
 
 ### Missing integrations with built-in apps
 
