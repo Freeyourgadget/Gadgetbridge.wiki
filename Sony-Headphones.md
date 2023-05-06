@@ -100,7 +100,7 @@ Firmwares Tested: 2.0.2
 
 ### Missing Features
 
-- Multi-point bluetooth
+- Multi-point bluetooth (https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2990#issuecomment-749655)
 - Adaptive noise cancelling
 - Power off from app (that power button in the bar)
 
