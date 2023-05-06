@@ -93,6 +93,18 @@ The same device is also sold with slightly different cases under the Skagen bran
 
 The app names in the table above can be used in the custom menu companion app. See below for details.
 
+### Supported watches
+All e-ink hybrid watches currently known from Fossil, Skagen and Citizen are supported.
+Note: the Gen 6 OLED smartwatches are *not* supported.
+
+| Watch series                                   | Hardware revision |
+| ---------------------------------------------- | ----------------- |
+| Fossil Hybrid HR 42mm (Collider and others)    | DN1.0             |
+| Fossil hybrid HR 38mm (Monroe and others)      | IV0.0             |
+| Fossil Gen 6 Hybrid 44mm/45mm (also Wellness)  | VA0.0             |
+| Skagen Jorn 42mm Gen 6                         | VA0.0             |
+| Skagen Jorn 38mm Gen 6                         | WA0.0             |
+
 ### Known firmware versions
 
 | Version            | From Fossil app | md5sum                           | Comments  |
