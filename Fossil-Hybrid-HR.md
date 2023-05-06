@@ -10,6 +10,7 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
 * [About the device](#about-the-device)
   * [Feature support matrix](#feature-support-matrix)
   * [Known watch apps](#known-watch-apps)
+  * [Supported watches](#supported-watches)
   * [Known firmware versions](#known-firmware-versions)
 * [Connecting to Gadgetbridge](#connecting-to-gadgetbridge)
   * [Obtaining the neccessary secret key](#obtaining-the-neccessary-secret-key)
@@ -100,7 +101,7 @@ Note: the Gen 6 OLED smartwatches are *not* supported.
 | Watch series                                   | Hardware revision |
 | ---------------------------------------------- | ----------------- |
 | Fossil Hybrid HR 42mm (Collider and others)    | DN1.0             |
-| Fossil hybrid HR 38mm (Monroe and others)      | IV0.0             |
+| Fossil Hybrid HR 38mm (Monroe and others)      | IV0.0             |
 | Fossil Gen 6 Hybrid 44mm/45mm (also Wellness)  | VA0.0             |
 | Skagen Jorn 42mm Gen 6                         | VA0.0             |
 | Skagen Jorn 38mm Gen 6                         | WA0.0             |
