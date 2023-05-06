@@ -103,3 +103,16 @@ Firmwares Tested: 2.0.2
 - Multi-point bluetooth
 - Adaptive noise cancelling
 - Power off from app (that power button in the bar)
+
+## Sony WH-1000XM5
+
+Firmwares Tested: 1.1.3
+
+### Missing Features
+
+- Multi-point bluetooth
+- Adaptive noise cancelling
+- Power off from app (that power button in the bar)
+- Audio Upsampling
+- Ambient sound control button mode
+- Touch sensor enable/disable
