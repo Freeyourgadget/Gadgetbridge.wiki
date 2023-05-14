@@ -105,6 +105,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Application upload
 - Morning Updates
 - Shortcut cards (resident application settings)
+- Route upload (GPX)
 
 ### Known Issues and limitations
 
@@ -130,7 +131,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Contact upload (protocol added in 4713c6511e141fa6a8907a88d4368afc86bd959d, missing UI)
 - Silent Mode - #2698
-- Route upload
 
 ### Missing data syncs
 
