@@ -10,26 +10,22 @@ Settings > Developer Options > Discovery and Pairing options > CompanionDevice P
 ```
 and add your new device via the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon.
 
-For devices already in Gadgetbridge, you must re-pair (re-bond) them: keep you device added in Gadgetbridge, un-pair it in your phone's bluetooth settings, disable "Ignore paired devices" in the settings. After that is done, you can simply disconnect it (long tap the device in Gadgetbridge Control Center) and press the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> icon, locate the device in the list (it might say `Already bonded`), tap it and follow the process.
+## Pairing existing devices as companion
 
-See step by step:
+For devices already in Gadgetbridge, you must re-pair (re-bond) them:
 
-* Disconnect first:
+* Connect to the device:
 
-<img src="images/pairing/pairing-01.jpg" alt="disconnect" width="200">
+<img src="images/pairing/companion-pairing-01.jpg" alt="connected" width="200">
 
-* Disconnected:
+* Go to the Debug activity:
 
-<img src="images/pairing/pairing-02.jpg" alt="disconnected" width="200">
+<img src="images/pairing/companion-pairing-02.jpg" alt="connected" width="200">
 
-* Tap the <img src="images/pairing/plus.jpg" alt="plus icon" width="20"> and select device in the list:
+* Click the "Pair current device as companion" button:
 
-<img src="images/pairing/pairing-03.jpg" alt="list" width="200">
-
-* Follow the process:
-
-<img src="images/pairing/pairing-04.jpg" alt="pairing" width="200">
+<img src="images/pairing/companion-pairing-03.jpg" alt="pair-current-as-companion" width="200">
 
 * Select OK on the Link question:
 
-<img src="images/pairing/pairing-05.jpg" alt="linking" width="200">
+<img src="images/pairing/companion-pairing-04.jpg" alt="linking" width="200">
