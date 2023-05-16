@@ -60,6 +60,16 @@ adb shell am broadcast \
     nodomain.freeyourgadget.gadgetbridge
 ```
 
+You can also optionally specify the data types to be synced, as hex values, as defined in [RecordedDataTypes](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/model/RecordedDataTypes.java):
+
+```shell
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.ACTIVITY_SYNC" \
+    -e "dataTypesHex" "0x00000002" \
+    nodomain.freeyourgadget.gadgetbridge
+```
+
+
 ### Trigger DB export
 
 ```shell
