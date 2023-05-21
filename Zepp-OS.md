@@ -123,6 +123,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
   - A workaround can be to delete some watchfaces
 - Updating reminders database when requesting from band is not implemented
+- Sleep data is sometimes off
 
 ### Missing Features
 
