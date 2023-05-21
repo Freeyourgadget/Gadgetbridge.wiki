@@ -136,7 +136,11 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 - SPO2 Sync - #2712
 - Stress Sync - #2712
+- Sleep SPO2
 - PAI Sync
+- Resting HR
+- Manual HR measurements
+- Breath rate
 - Body temperature
 
 ### Missing integrations with built-in apps
@@ -147,6 +151,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
+- Sleep schedule
 
 ## Development
 
