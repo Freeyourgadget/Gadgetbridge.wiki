@@ -135,11 +135,12 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 ### Missing data syncs
 
-- SPO2 Sync - #2712
-- Stress Sync - #2712
+- SPO2 Sync
+- Stress Sync
 - Sleep SPO2
 - PAI Sync
 - Resting HR
+- Max HR
 - Manual HR measurements
 - Breath rate
 - Body temperature
