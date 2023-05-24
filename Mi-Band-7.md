@@ -7,6 +7,7 @@ See the [Zepp OS](Zepp-OS) page for a list of features and issues common to Zepp
 - 1.19.1.5
 - 1.20.3.1
 - 1.27.0.4
+- 2.0.0.2
 
 ### Tested Hardware
 
