@@ -24,6 +24,8 @@ adb shell am broadcast \
 
 This API allows for device-specific settings to be set through Intents. It must be enabled explicitely per-device, in the device preferences secreen.
 
+The actual preferences supported by each device may vary. Right now, the only way to know the correct / supported preference keys is by checking the code.
+
 **Warning:** Given the low-level access of this feature, it has the potential for crashing Gadgetbridge, or even the device.
 
 ### Examples
