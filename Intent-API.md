@@ -87,6 +87,37 @@ When the database exported, two Intents are broadcast:
 * On success: `nodomain.freeyourgadget.gadgetbridge.action.DATABASE_EXPORT_SUCCESS`
 * On failure: `nodomain.freeyourgadget.gadgetbridge.action.DATABASE_EXPORT_FAIL`
 
+
+## Debug Actions Intents
+
+This API allows usage of some custom actions that are also manually accessible from the app's Debug menu. It must be explicitely enabled in Settings, by checking the "Allow Debug Commands" option.
+
+### Send a custom notification
+
+Send a standard notification to your gadget devices, with all fields available for customization. All Extra flags are optional.
+
+```shell
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.DEBUG_SEND_NOTIFICATION" \
+    -e "type" "GENERIC_SMS" \
+    -e "phoneNumber" "0123456789" \
+    -e "sender" "Wall Entity" \
+    -e "subject" "I live in your walls" \
+    -e "body" "I am living in your walls. You may be concerned about this. ..." \
+    nodomain.freeyourgadget.gadgetbridge
+```
+
+### Trigger a fake incoming call
+
+Make your gadget devices act like a phone call is incoming. All Extra flags are optional.
+
+```shell
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.DEBUG_INCOMING_CALL" \
+    -e "caller" "Your Nightmare"
+    nodomain.freeyourgadget.gadgetbridge
+```
+
 ## Other Intent based access in Gadgetbridge
 
 See pages below that are describing Intent/Broadcast way of how Gadgetbridge can control other apps or how it can be controlled from other apps.
