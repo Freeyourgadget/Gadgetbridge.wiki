@@ -94,7 +94,8 @@ This API allows usage of some custom actions that are also manually accessible f
 
 ### Send a custom notification
 
-Send a standard notification to your gadget devices, with all fields available for customization. All Extra flags are optional.
+Send a standard notification to your gadget devices, with all fields available for customization.  
+All Extra flags are optional; placeholder values will be used when a flag isn't specified.
 
 ```shell
 adb shell am broadcast \
@@ -109,12 +110,13 @@ adb shell am broadcast \
 
 ### Trigger a fake incoming call
 
-Make your gadget devices act like a phone call is incoming. All Extra flags are optional.
+Make your gadget devices act like a phone call is incoming.  
+All Extra flags are optional; placeholder values will be used when a flag isn't specified.
 
 ```shell
 adb shell am broadcast \
     -a "nodomain.freeyourgadget.gadgetbridge.command.DEBUG_INCOMING_CALL" \
-    -e "caller" "Your Nightmare"
+    -e "caller" "Your Nightmare" \
     nodomain.freeyourgadget.gadgetbridge
 ```
 
