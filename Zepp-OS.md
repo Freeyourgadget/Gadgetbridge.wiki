@@ -178,6 +178,7 @@ Current experimental features:
 - Max HR
 - Manual HR measurements
 - Breath rate
+- Application Management
 
 ### Decoding workout summary
 
