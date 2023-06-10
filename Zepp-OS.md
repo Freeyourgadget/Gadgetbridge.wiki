@@ -135,19 +135,19 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 ### Missing data syncs
 
-- SPO2 Sync
-- Stress Sync
+- SPO2 Sync (experimental feature)
+- Stress Sync (experimental feature)
 - Sleep SPO2
-- PAI Sync
-- Resting HR
-- Max HR
-- Manual HR measurements
-- Breath rate
+- PAI Sync (experimental feature)
+- Resting HR (experimental feature)
+- Max HR (experimental feature)
+- Manual HR measurements (experimental feature)
+- Breath rate (experimental feature)
 - Body temperature
 
 ### Missing integrations with built-in apps
 
-- Alexa
+- Alexa (experimental feature)
 - Female Health / Cycle Tracking
 - Membership cards - #2953
 - Sun & Moon
@@ -156,6 +156,28 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Sleep schedule
 
 ## Development
+
+### Experimental Features
+
+In order to enable experimental features, you can use the [[Intent-API]]:
+
+```bash
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.action.SET_DEVICE_SETTING" \
+    -e "device" "xx:xx:xx:xx:xx" \
+    -e "key" "zepp_os_experimental_features" \
+    -e "value" "true"
+```
+
+Current experimental features:
+- Alexa
+- SPO2 Sync
+- Stress Sync
+- PAI Sync
+- Resting HR
+- Max HR
+- Manual HR measurements
+- Breath rate
 
 ### Decoding workout summary
 
