@@ -133,6 +133,8 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Silent Mode - #2698
+- Taking screenshots
+- Fetching app logs
 
 ### Missing data syncs
 
@@ -180,6 +182,7 @@ Current experimental features:
 - Manual HR measurements
 - Breath rate
 - Application Management
+- Taking screenshots
 
 ### Decoding workout summary
 
