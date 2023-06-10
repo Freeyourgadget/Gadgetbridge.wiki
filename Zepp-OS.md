@@ -2,6 +2,7 @@
 
 * [Huami Server Pairing](Huami-Server-Pairing)
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
+* [aGPS data for GPS chip](HUAMI-GPS)
 * [Weather information](Weather)
 * [Alarms](Huami-Alarms)
 * [Custom watchface](Watchfaces)
