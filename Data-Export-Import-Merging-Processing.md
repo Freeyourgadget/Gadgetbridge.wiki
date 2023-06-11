@@ -248,6 +248,8 @@ after device reset, which often changes device's MAC address...)
 into a new device by opening your current export and inserting all data from an
 older file.
 
+**Note**: If your replaced your device with one of the same brand and model, or your device mac address changed (factory reset), you can use the Intent API to change the mac address: https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Intent-API#change-device-mac-address
+
 NOTE: these descriptions presume that you have one device and are perhaps migrating to a new
 one or something. If you have multiple devices, you will probably want to limit some of the 
 `update` sql command with `where device_is = xxx` (where the xxx is the desired device_id).
