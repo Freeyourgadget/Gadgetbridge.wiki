@@ -120,6 +120,18 @@ adb shell am broadcast \
     nodomain.freeyourgadget.gadgetbridge
 ```
 
+### Change device MAC address
+
+This intent changes a device mac address. It is useful when replacing a device with one of the same model/brand, or when the mac address changes because of a factory reset.
+
+```
+adb shell am broadcast \
+    -a "nodomain.freeyourgadget.gadgetbridge.command.DEBUG_SET_DEVICE_ADDRESS" \
+    -e "oldAddress" "00:00:00:00:00:00" \
+    -e "newAddress" "FF:FF:FF:FF:FF:FF" \
+    nodomain.freeyourgadget.gadgetbridge
+```
+
 ## Other Intent based access in Gadgetbridge
 
 See pages below that are describing Intent/Broadcast way of how Gadgetbridge can control other apps or how it can be controlled from other apps.
