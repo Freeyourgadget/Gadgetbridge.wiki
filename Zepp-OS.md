@@ -125,6 +125,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - A workaround can be to delete some watchfaces
 - Updating reminders database when requesting from band is not implemented
 - Sleep data is sometimes off
+- Logs from watch apps
 
 ### Missing Features
 
@@ -134,7 +135,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Silent Mode - #2698
 - Taking screenshots
-- Fetching app logs
 
 ### Missing data syncs
 
