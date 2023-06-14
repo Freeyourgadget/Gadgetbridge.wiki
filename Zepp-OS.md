@@ -108,6 +108,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Shortcut cards (resident application settings)
 - Route upload (GPX)
 - Contact management
+- Taking screenshots
 
 ### Known Issues and limitations
 
@@ -134,7 +135,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Silent Mode - #2698
-- Taking screenshots
 
 ### Missing data syncs
 
@@ -182,7 +182,6 @@ Current experimental features:
 - Manual HR measurements
 - Breath rate
 - Application Management
-- Taking screenshots
 
 ### Decoding workout summary
 
