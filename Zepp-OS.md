@@ -130,7 +130,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 ### Missing Features
 
-- App integrations / app management
+- App integrations
 - Calendar: repeating events, event notification delay
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
@@ -138,14 +138,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 ### Missing data syncs
 
-- SPO2 Sync (experimental feature)
-- Stress Sync (experimental feature)
 - Sleep SPO2
-- PAI Sync (experimental feature)
-- Resting HR (experimental feature)
-- Max HR (experimental feature)
-- Manual HR measurements (experimental feature)
-- Breath rate (experimental feature)
 - Body temperature
 
 ### Missing integrations with built-in apps
@@ -157,8 +150,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
 - Sleep schedule
-
-## Development
 
 ### Experimental Features
 
@@ -174,14 +165,19 @@ adb shell am broadcast \
 
 Current experimental features:
 - Alexa
+- Application Management
+    - Known issues: allows uninstall system apps (**dangerous**), does not always refresh the UI
+
+Current experimental data syncs (no UI):
 - SPO2 Sync
 - Stress Sync
 - PAI Sync
 - Resting HR
 - Max HR
 - Manual HR measurements
-- Breath rate
-- Application Management
+- Speel respiratory rate
+
+## Development
 
 ### Decoding workout summary
 
