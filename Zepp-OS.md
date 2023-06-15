@@ -153,6 +153,8 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 ### Experimental Features
 
+**WARNING: Experimental features may be unstable. Proceed at your own risk**
+
 In order to enable experimental features, you can use the [[Intent-API]]:
 
 ```bash
