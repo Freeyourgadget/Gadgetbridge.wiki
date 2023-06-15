@@ -124,9 +124,10 @@ adb shell am broadcast \
 
 This intent changes a device mac address. It is useful when replacing a device with one of the same model/brand, or when the mac address changes because of a factory reset.
 
-Assumptions:
+Pre-requisites:
 - The old device is still shown in Gadgetbridge
 - The new device does **NOT** exist in Gadgetbridge.
+- The devices are of same brand and model
 
 This intent will:
 - Migrate all preferences from the old to the new mac address, since preferences are saved by mac address
