@@ -109,6 +109,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Route upload (GPX)
 - Contact management
 - Taking screenshots
+- Stress Sync and charts
 
 ### Known Issues and limitations
 
@@ -172,7 +173,6 @@ Current experimental features:
 
 Current experimental data syncs (no UI):
 - SPO2 Sync
-- Stress Sync
 - PAI Sync
 - Resting HR
 - Max HR
