@@ -67,6 +67,12 @@ The Y axis shows light/deep sleep, make sure to add them up for total amount of 
 
 <img src="images/charts/StepsPerMonth.png" alt="charts image steps" width="200">
 
+#### Stress
+
+The stress screen provides with an overview of the stress levels during the day, as well as the average stress and breakdown of time for each stress level.
+
+<img src="images/charts/Stress.jpg" alt="charts image stress" width="200">
+
 #### Steps Streaks
 
 The Steps per month now provide new icon to access Steps Streaks screen:
