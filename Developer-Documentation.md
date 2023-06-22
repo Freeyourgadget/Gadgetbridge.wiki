@@ -333,6 +333,32 @@ The [Adding battery info screen to Gadgetbridge](https://blog.freeyourgadget.org
     
 Do not add translations by editing the language variants of strings.xml directly as this creates merge conflicts between Codeberg git repo and Weblate git repo. Always use Weblate, as per [info in the wiki](Translating-Gadgetbridge).
 
+### Copyright
+    
+All source files should contain the relevant copyright header. As an example, for java files created specifically for Gadgetbridge:
+
+```java
+/*  Copyright (C) 2023 John Smith
+
+    This file is part of Gadgetbridge.
+
+    Gadgetbridge is free software: you can redistribute it and/or modify
+    it under the terms of the GNU Affero General Public License as published
+    by the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Gadgetbridge is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU Affero General Public License for more details.
+
+    You should have received a copy of the GNU Affero General Public License
+    along with this program.  If not, see <http://www.gnu.org/licenses/>. */
+```
+
+A real name is not mandatory - a nickname can be used.
+    
+For source code copied or adapted from other opensource projects, the relevant copyright header should be kept, not violating that project's license.
 
 # Short introduction to git and the related workflow
 
