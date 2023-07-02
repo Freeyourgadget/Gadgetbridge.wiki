@@ -110,6 +110,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Contact management
 - Taking screenshots
 - Stress Sync and charts
+- PAI Sync and charts
 
 ### Known Issues and limitations
 
@@ -173,7 +174,6 @@ Current experimental features:
 
 Current experimental data syncs (no UI):
 - SPO2 Sync
-- PAI Sync
 - Resting HR
 - Max HR
 - Manual HR measurements
