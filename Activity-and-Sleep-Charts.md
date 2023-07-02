@@ -73,6 +73,12 @@ The stress screen provides with an overview of the stress levels during the day,
 
 <img src="images/charts/Stress.jpg" alt="charts image stress" width="200">
 
+#### PAI
+
+PAI (Personal Activity Intelligence) consists of a score computed by some sports watches and bands, based on the last 7 days of activity. The expected goal is to maintain a score of 100 PAI or higher. PAI points are earned by elevating the heart rate. The PAI screen provides with an overview of the daily PAI score, as computed by the watch.
+
+<img src="images/charts/PAI.jpg" alt="charts image pai" width="200">
+
 #### Steps Streaks
 
 The Steps per month now provide new icon to access Steps Streaks screen:
