@@ -67,18 +67,6 @@ The Y axis shows light/deep sleep, make sure to add them up for total amount of 
 
 <img src="images/charts/StepsPerMonth.png" alt="charts image steps" width="200">
 
-#### Stress
-
-The stress screen provides with an overview of the stress levels during the day, as well as the average stress and breakdown of time for each stress level.
-
-<img src="images/charts/Stress.jpg" alt="charts image stress" width="200">
-
-#### PAI
-
-PAI (Personal Activity Intelligence) consists of a score computed by some sports watches and bands, based on the last 7 days of activity. The expected goal is to maintain a score of 100 PAI or higher. PAI points are earned by elevating the heart rate. The PAI screen provides with an overview of the daily PAI score, as computed by the watch.
-
-<img src="images/charts/PAI.jpg" alt="charts image pai" width="200">
-
 #### Steps Streaks
 
 The Steps per month now provide new icon to access Steps Streaks screen:
@@ -104,3 +92,14 @@ You can get a chart of life values (if your device supports that).
 
 <img src="images/charts/LiveActivity.png" alt="charts image live activity" width="200">
 
+### Stress
+
+The stress screen provides with an overview of the stress levels during the day, as well as the average stress and breakdown of time for each stress level.
+
+<img src="images/charts/Stress.jpg" alt="charts image stress" width="200">
+
+### PAI
+
+PAI (Personal Activity Intelligence) consists of a score computed by some sports watches and bands, based on the last 7 days of activity. The expected goal is to maintain a score of 100 PAI or higher. PAI points are earned by elevating the heart rate. The PAI screen provides with an overview of the daily PAI score, as computed by the watch.
+
+<img src="images/charts/PAI.jpg" alt="charts image pai" width="200">
