@@ -111,6 +111,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Taking screenshots
 - Stress Sync and charts
 - PAI Sync and charts
+- Membership / loyalty cards
 
 ### Known Issues and limitations
 
@@ -147,7 +148,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 - Alexa (experimental feature)
 - Female Health / Cycle Tracking
-- Membership cards - #2953
 - Sun & Moon
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
