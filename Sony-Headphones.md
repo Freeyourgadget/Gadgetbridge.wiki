@@ -41,6 +41,14 @@ Note: actual available features per device depends on the device capabilities.
 
 # Supported devices
 
+## Sony WH-1000XM2
+
+Firmwares Tested: 4.5.2
+
+### Missing Features
+
+Unknown
+
 ## Sony WH-1000XM3
 
 Firmwares Tested: 4.5.2
