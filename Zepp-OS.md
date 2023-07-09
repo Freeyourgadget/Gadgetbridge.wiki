@@ -112,11 +112,11 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Stress Sync and charts
 - PAI Sync and charts
 - Membership / loyalty cards
+- Logs from watch apps
 
 ### Known Issues and limitations
 
 - 3rd party realtime HR access is not working, even with the official app
-- Music info is unstable - #2846
 - Calendar events sometimes get out of sync
 - Weather has limited support, due to GB limitations:
   - Only works for a single location
@@ -129,7 +129,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - A workaround can be to delete some watchfaces
 - Updating reminders database when requesting from band is not implemented
 - Sleep data is sometimes off
-- Logs from watch apps
+
 
 ### Missing Features
 
