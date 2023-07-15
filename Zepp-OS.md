@@ -20,6 +20,8 @@ This page lists the current known issues and missing features for Zepp OS device
 - [[Amazfit T-Rex 2]]
 - [[Mi Band 7]] (Xiaomi Smart Band 7)
 
+The Mi Band 8 is **not** a Zepp OS device, and is not compatible (#3146). 
+
 ### Implemented features
 
 The following list includes all implemented features for Zepp OS devices. The actual supported features can vary for each device.
