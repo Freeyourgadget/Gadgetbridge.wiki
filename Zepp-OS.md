@@ -140,11 +140,18 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
 - Silent Mode - #2698
+- Application Management (experimental)
+    - Known issues: allows uninstall system apps (**dangerous**), does not always refresh the UI
 
 ### Missing data syncs
 
 - Sleep SPO2
 - Body temperature
+- SPO2 Sync (experimental feature, no UI)
+- Resting HR (experimental feature, no UI)
+- Max HR (experimental feature, no UI)
+- Manual HR measurements (experimental feature, no UI)
+- Speel respiratory rate (experimental feature, no UI)
 
 ### Missing integrations with built-in apps
 
@@ -168,18 +175,6 @@ adb shell am broadcast \
     -e "key" "zepp_os_experimental_features" \
     -e "value" "true"
 ```
-
-Current experimental features:
-- Alexa
-- Application Management
-    - Known issues: allows uninstall system apps (**dangerous**), does not always refresh the UI
-
-Current experimental data syncs (no UI):
-- SPO2 Sync
-- Resting HR
-- Max HR
-- Manual HR measurements
-- Speel respiratory rate
 
 ## Development
 
