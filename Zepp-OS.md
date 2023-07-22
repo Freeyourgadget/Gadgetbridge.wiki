@@ -27,24 +27,25 @@ The Mi Band 8 is **not** a Zepp OS device, and is not compatible (#3146).
 The following list includes all implemented features for Zepp OS devices. The actual supported features can vary for each device.
 
 - Set time
+- World Clocks
 - Activity sync (activity, sleep, workout)
-- Canned Messages (Calls, SMS, Notifications). Request from band on connection.
-- Alarms - Set / Request / Notification on change from band
+- Canned Messages (Calls, SMS, Notifications). Request from watch on connection.
+- Alarms - Set / Request / Notification on change from watch
 - Calendar (create, delete, request events)
-- Vibration Patterns (Set only, no request from band)
+- Vibration Patterns (Set only, no request from watch)
 - User Info
 - Camera remote
 - Notifications
-  - Send to band
-  - Delete notifications on phone/band when deleted on the other
+  - Send to watch
+  - Delete notifications on phone/watch when deleted on the other
   - Calls
   - Answer phone calls on watch
   - Custom notification icons
-  - Handle + ack notification replies from band
+  - Reply to notifications from watch
 - Workout
-  - Start/stop on phone when it starts/stops on band
-  - Send GPS to band
-- Reminders (set, request from band)
+  - Start/stop on phone when it starts/stops on watch
+  - Send GPS to watch (for watches without GPS)
+- Reminders (set, request from watch)
 - Music
   - Music Info
   - Volume
@@ -52,11 +53,11 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Device actions (fall asleep, wake up)
 - Real-time heart rate
 - Real-time steps
-- Find Phone from band
-  - Stop on band when stopped on phone
+- Find Phone from watch
+  - Stop on watch when stopped on phone
   - Toggle between ring / vibrate
-- Battery Info (request, parse)
-- Flash Watchfaces
+- Battery Info
+
 - HTTP requests (we handle them selectively - for now only weather)
 - Set and request all configs. Non-extensive list:
   - Display Items / Shortcuts
@@ -101,19 +102,18 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - Control center display items (swipe from top of screen)
   - Wearing direction
   - Offline Voice
-- World Clocks
-- Firmware upgrades
-- Watchface upload
+- Install watchfaces
+- Install firmware upgrades (full and partial)
+- Install applications
+- Upload GPX routes
 - Setting watchface from phone
-- Application upload
 - Morning Updates
 - Shortcut cards (resident application settings)
-- Route upload (GPX)
 - Contact management
-- Taking screenshots
+- Taking screenshots (not supported on Mi Band 7)
 - Stress Sync and charts
 - PAI Sync and charts
-- Membership / loyalty cards
+- Membership / loyalty cards with Catima
 - Logs from watch apps
 
 ### Known Issues and limitations
@@ -132,18 +132,22 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Updating reminders database when requesting from band is not implemented
 - Sleep data is sometimes off
 
-
 ### Missing Features
 
 - App integrations
 - Calendar: repeating events, event notification delay
 - Heartrate manual measurement from phone
 - Music on device memory (needs Wi-Fi / Network Addon)
-- Silent Mode - #2698
+- Silent Mode - WIP on #2698
+- Configure date and time format from phone
 - Application Management (experimental)
     - Known issues: allows uninstall system apps (**dangerous**), does not always refresh the UI
-
-### Missing data syncs
+- Some configuration options on phone:
+    - Wake Up Alarm
+    - Sleep Mode
+    - Bedtime Reminders
+  
+#### Missing data syncs
 
 - Sleep SPO2
 - Body temperature
@@ -153,7 +157,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Manual HR measurements (experimental feature, no UI)
 - Speel respiratory rate (experimental feature, no UI)
 
-### Missing integrations with built-in apps
+#### Missing integrations with built-in apps
 
 - Alexa (experimental feature)
 - Female Health / Cycle Tracking
