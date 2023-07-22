@@ -114,6 +114,8 @@ Firmwares Tested: 2.0.2
 
 ## Sony WH-1000XM5
 
+Request issue: #2969
+
 Firmwares Tested: 1.1.3
 
 ### Missing Features
@@ -124,3 +126,5 @@ Firmwares Tested: 1.1.3
 - Audio Upsampling
 - Ambient sound control button mode
 - Touch sensor enable/disable
+- React to spotify trigger
+- Voice assistant
