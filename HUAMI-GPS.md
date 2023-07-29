@@ -21,4 +21,10 @@ It downloads and unzips the `cep_pak.bin` and `gps_alm.bin` into `/storage/emula
 
 ## Zepp OS
 
-Zepp OS devices such as the Amazfit GTR 4 and GTS 4 can update aGPS data by installing an EPO zip file.
+Zepp OS devices can update aGPS data by installing an EPO zip file.
+
+This is currently enabled for the following devices:
+- [[Amazfit GTR 3]]
+- [[Amazfit GTR 4]]
+- [[Amazfit GTS 3]]
+- [[Amazfit GTS 4]]
