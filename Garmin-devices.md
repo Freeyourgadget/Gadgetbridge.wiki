@@ -1,5 +1,7 @@
 Support for the first Garmin device was added in the summer of 2023 in [this pull request](https://codeberg.org/Freeyourgadget/Gadgetbridge/pulls/3180).
 
+# The support for Garmin devices is in the codebase but has not been published yet on F-droid.
+
 ## Garmin protocols
 There are (at least) two big families of garmin protocol: both are using BLE. The first protocol uses different characteristics to transfer different type of information and appears to be in use on older wearables: the aforementioned contribution made Gadgetbridge support this version of the protocol.
 
