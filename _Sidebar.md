@@ -37,6 +37,7 @@
      - [Casio STB-1000](Casio-GB-5600B%2FGB-6900B%2FGB-X6900B%2FSTB-1000)
  - [[FitPro]]
  - [[Fossil Hybrid HR]]
+ - [[Garmin devices]]
  - [[HPlus]]
  - [Huami devices](Mi-Band)
     - [[Amazfit Band 5]]
