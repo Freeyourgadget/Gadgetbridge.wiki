@@ -1,4 +1,7 @@
 ### Contents
+
+**WARNING:** The Mi Band 4C is a completely different device, and is **NOT** supported: #2020
+
 * [[Pairing]]
 * [Gadgetbridge Configuration](Configuration#mi-band--amazfit-specific-settings)
 * [Weather information](Weather)

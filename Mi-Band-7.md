@@ -1,5 +1,7 @@
 Also known as Xiaomi Smart Band 7.
 
+**WARNING:** The Mi Band 7 Pro is a completely different device, and is **NOT** supported: #2781
+
 See the [Zepp OS](Zepp-OS) page for a list of features and issues common to Zepp OS devices.
 
 ### Tested Firmwares
