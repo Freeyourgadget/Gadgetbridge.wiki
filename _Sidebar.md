@@ -46,6 +46,7 @@
     - [[Amazfit Bip Lite]]
     - [[Amazfit Bip S]]
     - [[Amazfit Bip U]]
+    - [[Amazfit Bip 3 Pro]]
     - [[Amazfit Cheetah Pro]]
     - [[Amazfit Cor]]
     - [[Amazfit Cor 2]]
