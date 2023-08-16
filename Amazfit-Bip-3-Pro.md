@@ -1,4 +1,4 @@
-## Amazfit Bip S
+## Amazfit Bip 3 Pro
 
 Contents
 * [[Notifications]]
