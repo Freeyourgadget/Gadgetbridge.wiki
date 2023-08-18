@@ -407,6 +407,19 @@ Custom text can be shown on the left side of custom menu screens. To do so, send
 
 **NOTE**: the physical menu buttons configured in Gadgetbridge will override the watchface-level buttons configuration from the Menu Companion app.
 
+#### Custom menu embedding
+
+As stated above, the `HR Menu Companion` is used to send the custom menu structure to the watch.
+The menu structure will be lost on the watch after the watch crashes or reboots.
+As of recently, GB will remember that structure and embed it in the watchfaces that are installed henceforth for persistance.
+So, to make the menu configuration on the watch permanent follow these steps:
+1. Build the menu using the `HR Menu companion`
+2. Send the menu structure to the watch from the companion
+3. Test the menu on the watch
+4. Delete the watchface in GB
+5. Rebuild your watchface from scrath in GB and install it on the watch. The new watchface version should be above 1.10
+6. Done. The menu configuration is now baked into the watchface
+
 ### Custom apps
 The Hybrid HR supports installing apps from non-official sources, even though the official Fossil app doesn't allow this. Gadgetbridge includes an App Manager that can upload apps to the watch and delete apps on the watch. Internally, uploaded watchfaces are apps as well, so they can be managed through the App Manager too.
 
