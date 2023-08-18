@@ -1,3 +1,5 @@
+IF YOU WANT TO EDIT THE WIKI, do so on [codeberg.org](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki) . The wiki on github.com is a read-only mirror, as is the git repo itself. If you do not have access rights, ask for it in [this issue](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/3260).
+
 ---
 gitea: none
 include_toc: true
