@@ -57,7 +57,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - Stop on watch when stopped on phone
   - Toggle between ring / vibrate
 - Battery Info
-
 - HTTP requests (we handle them selectively - for now only weather)
 - Set and request all configs. Non-extensive list:
   - Display Items / Shortcuts
