@@ -67,11 +67,18 @@ locked down: to pair you must first get the secret key and it is not possible
 to just observe the Bluetooth traffic for reverse engineering because the data
 is encrypted.
 
+[[Zepp-OS]] watches are fairly well supported, but like many other devices require
+ an auth key by using the official app at least once. The list if supported features 
+is similar to other Huami devices. Zepp OS supports writing custom apps and for a 
+tinkerer, this can open a lot of possibilities, even though the app support for Zepp 
+in Gadgetbridge is currently limited. Device support includes loyalty card support 
+by [Catima app](https://catima.app/).
+
 ### Bangle.js
 
 [[Bangle.js]], mainly in it's version 2 is quite popular and has good features,
 ongoing development, own apps and is completely open, but it may not be as
-polished as the commercial products. It allowa own apps and sending of custom
+polished as the commercial products. It allows own apps and sending of custom
 data via Intents.
 
 ### PineTime
@@ -87,6 +94,14 @@ possibility to create own apps, send custom data via Intents. Sports tracking
 features are not bad but are not great, there is no sleep tracking (in
 Gadgetbridge). It requires you to use it with the official app at least once
 and also to get a secret key before you can pair it with Gadgetbridge.
+
+## Other devices?
+
+- Many are supported, help to add details into [wiki](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/), if you need access ask [here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/3260).
+- MiBand 8? Not at the moment
+- [[Garmin devices]]? Initial support is in, [help is wanted](Garmin-devices)
+- Huawei/Honor? Long term work in progress, you can offer help via Matrix: [#gadgetbridge:matrix.org](https://matrix.to/#/%23gadgetbridge:matrix.org)
+
 
 ## Do you support watches with Asteroid OS?
 
