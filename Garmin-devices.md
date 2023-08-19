@@ -9,6 +9,7 @@ A newer protocol uses the same characteristics for every information transfer, b
 
 
 ## Supported features
+
 For the moment, please see the PR linked above to check which features are supported. Some feature are implemented but their support should be considered experimental for the time being.
 
 ## Supported devices
@@ -22,4 +23,7 @@ Additionally, work is in progress to add support for newer devices like ``Vívom
 
 
 ## Additional information
-We have noticed that in some cases the bluetooth traffic contains some bits of information (``oauth_token``, ``oauth_consumer_key``, ``oauth_signature``, ...) that might (potentially, we did not test) grant access to the user's garmin account. **Therefore we warn all the users to mind this information when sharing the logs.**
+
+- We have noticed that in some cases the bluetooth traffic contains some bits of information (``oauth_token``, ``oauth_consumer_key``, ``oauth_signature``, ...) that might (potentially, we did not test) grant access to the user's garmin account. **Therefore we warn all the users to mind this information when sharing the logs.**
+
+- User data/configuration is unmanaged, which means that whatever was set in the official app will remain untouched, no matter what is set in Gadgetbridge
