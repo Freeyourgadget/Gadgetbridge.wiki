@@ -122,7 +122,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Taking screenshots (not supported on Mi Band 7)
 - Stress Sync and charts
 - PAI Sync and charts
-- Membership / loyalty cards with Catima
+- Membership / loyalty cards with [Catima](https://catima.app/)
 - Logs from watch apps
 
 ### Known Issues and limitations
