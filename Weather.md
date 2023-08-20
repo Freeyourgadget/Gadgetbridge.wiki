@@ -92,7 +92,7 @@ There are 5 receivers for weather data:
 - LineageOsWeatherReceiver (for LineageOS)
 - GenericWeatherReceiver (originally for QuickWeather, but can be used by any app)
 
-New apps integrating with Gadgetbridge should use the `GenericWeatherReceiver`, which was added in #2830. This receiver expects an intent with a json object matching the [WeatherSpec](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/model/WeatherSpec.java) class fields.
+While apps can use any of the receivers, as long as they conform to the format they expect, new apps integrating with Gadgetbridge should use the `GenericWeatherReceiver`, which was added in #2830. This receiver expects an intent with a json object matching the [WeatherSpec](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/model/WeatherSpec.java) class fields.
 
 - Action: `nodomain.freeyourgadget.gadgetbridge.ACTION_GENERIC_WEATHER`
 - Field: `WeatherJson`
