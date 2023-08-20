@@ -105,4 +105,4 @@ adb shell am broadcast -a "nodomain.freeyourgadget.gadgetbridge.ACTION_GENERIC_W
 
 The QuickWeather implementation for this can be found here: https://github.com/TylerWilliamson/QuickWeather/blob/537dc08085cac91e68969a2b98fc5f4492098bcd/app/src/main/java/com/ominous/quickweather/api/Gadgetbridge.java
 
-It's possible to validate the weather data that Gadgetbridge received / cached, by clicking the "Show Cached Weather" button in the debug menu (added in #3077).
+It's possible to validate / debug the weather data that Gadgetbridge received, by clicking the "Show Cached Weather" button in the debug menu (added in #3077). This button only works for receivers that are present in the manifest, such as the `GenericWeatherReceiver`. Other receivers are only started if a device that supports weather is connected, and will not work otherwise.
