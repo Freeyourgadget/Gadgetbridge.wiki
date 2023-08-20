@@ -82,8 +82,8 @@ Some devices provide sunrise/sunset information, you can set your Latitude/Longi
 
 Gadgetbridge weather support works as follows:
 
-- External weather apps send an intent with the weather data, which gets forwarded to the device
-- Gadgetbridge caches that weather data, for devices that request it periodically (eg. Zepp OS).
+- External weather apps send an intent with the weather data, which gets forwarded to the conected device
+- Gadgetbridge caches that weather data, for devices that request it themselves (eg. Zepp OS).
 
 There are 5 receivers for weather data:
 - WeatherNotificationReceiver (for the Weather Notification app)
@@ -92,7 +92,7 @@ There are 5 receivers for weather data:
 - LineageOsWeatherReceiver (for LineageOS)
 - GenericWeatherReceiver (originally for QuickWeather, but can be used by any app)
 
-New apps should use the `GenericWeatherReceiver`, which was added in #2830. This receiver expects an intent with a json object matching the [WeatherSpec](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/model/WeatherSpec.java) class.
+New apps integrating with Gadgetbridge should use the `GenericWeatherReceiver`, which was added in #2830. This receiver expects an intent with a json object matching the [WeatherSpec](https://codeberg.org/Freeyourgadget/Gadgetbridge/src/branch/master/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/model/WeatherSpec.java) class fields.
 
 - Action: `nodomain.freeyourgadget.gadgetbridge.ACTION_GENERIC_WEATHER`
 - Field: `WeatherJson`
@@ -103,4 +103,4 @@ For example:
 adb shell am broadcast -a "nodomain.freeyourgadget.gadgetbridge.ACTION_GENERIC_WEATHER" --es WeatherJson "{'timestamp':1664117628,'location':'Atlanta','currentTemp':291,'todayMinTemp':291,'todayMaxTemp':301,'currentCondition':'broken clouds, Rain in 25 mins','currentConditionCode':803,'currentHumidity':79,'windSpeed':5.75,'windDirection':290,'forecasts':[{'conditionCode':501,'humidity':68,'maxTemp':301,'minTemp':291},{'conditionCode':800,'humidity':25,'maxTemp':300,'minTemp':290},{'conditionCode':800,'humidity':15,'maxTemp':298,'minTemp':288},{'conditionCode':804,'humidity':21,'maxTemp':295,'minTemp':287},{'conditionCode':804,'humidity':36,'maxTemp':292,'minTemp':287},{'conditionCode':502,'humidity':93,'maxTemp':286,'minTemp':284},{'conditionCode':501,'humidity':96,'maxTemp':288,'minTemp':285},{'conditionCode':803,'humidity':54,'maxTemp':297,'minTemp':286}]}" nodomain.freeyourgadget.gadgetbridge
 ```
 
-It's also possible to see the weather data cached by Gadgetbridge, by clicking the "Show Cached Weather" button in the debug activity (added in #3077).
+It's possible to validate the weather data that Gadgetbridge received / cached, by clicking the "Show Cached Weather" button in the debug menu (added in #3077).
