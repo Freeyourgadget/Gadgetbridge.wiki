@@ -10,6 +10,7 @@ Most commonly, you need to install and configure a weather provider app, two opt
 * `Tiny Weather Forecast Germany`, instructions [here](#install-and-configure-tiny-weather-forecast-germany).
 * `Weather notification`, instructions [here](#install-and-configure-weather-notification). 
 * `QuickWeather`, instructions [here](#install-and-configure-quickweather). 
+* `Breezy Weather`, instructions [here](#install-and-configure-breezy-weather). 
 
 If you are using CyanogenMod/LineageOS ROM, see instructions [here](#install-and-configure-openweatherprovider). 
 
@@ -69,6 +70,13 @@ Then, finally also set a location (does need to be the same as above) in the Gad
 - Install QuickWeather [link on F-droid website](https://f-droid.org/packages/com.ominous.quickweather/).
 - You will need to add an [OpenWeatherMap](https://home.openweathermap.org) API key in the Settings, during setup.
 - In the settings, enable the Gadgetbridge extension. 
+
+## Install and configure Breezy Weather
+
+Breezy Weather
+
+- Install Breezy Weather - [link to the repository](https://github.com/breezy-weather/breezy-weather).
+- In Settings -> Widgets -> Scroll down -> enable Send data to Gadgetbridge
 
 ## Celsius/Fahrenheit settings
 
