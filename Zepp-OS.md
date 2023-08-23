@@ -133,7 +133,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - Only works for a single location
   - No tide support
   - No moon phases support
-  - Not working on some devices (GTS3, GTR3, GTS4, GTR4)
+  - No hourly support (it shows the current value for all hours)
 - Notification icons require high MTU (enable in device settings)
 - Sunrise and sunset do not match weather location
 - Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
