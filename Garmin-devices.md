@@ -7,6 +7,8 @@ There are (at least) two big families of garmin protocol: both are using BLE. Th
 
 A newer protocol uses the same characteristics for every information transfer, by encapsulating this in "threads" (or handles, or conversations) whose identifiers are prepended to each message exchange. This version of the protocol is currently unsupported.
 
+A third version of the protocol was also [reported](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/3063) that apparently adds some kind of sequence between the thread/handle/conversation ID and the actual payload.
+
 
 ## Supported features
 
