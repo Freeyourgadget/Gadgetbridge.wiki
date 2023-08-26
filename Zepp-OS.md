@@ -132,10 +132,10 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Weather has limited support, due to GB limitations:
   - Only works for a single location
   - No tide support
-  - No moon phases support
-  - No hourly support (it shows the current value for all hours)
+  - No moon phases support (#3273)
+  - No hourly support (it shows the current value for all hours) (#3273)
 - Notification icons require high MTU (enable in device settings)
-- Sunrise and sunset do not match weather location
+- Sunrise and sunset do not match weather location (#3273)
 - Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
   - A workaround can be to delete some watchfaces
 - Updating reminders database when requesting from band is not implemented
