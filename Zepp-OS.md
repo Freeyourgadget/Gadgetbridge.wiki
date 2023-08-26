@@ -136,8 +136,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
   - No hourly support (it shows the current value for all hours) (#3273)
 - Notification icons require high MTU (enable in device settings)
 - Sunrise and sunset do not match weather location (#3273)
-- Firmware upgrades may fail to transfers if there is not enough space (Reply from band: 10d347)
-  - A workaround can be to delete some watchfaces
 - Updating reminders database when requesting from band is not implemented
 - Sleep data is sometimes off
 
@@ -170,7 +168,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 - Alexa (experimental feature)
 - Female Health / Cycle Tracking
-- Sun & Moon
+- Sun & Moon (#3273)
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
 - Sleep schedule
