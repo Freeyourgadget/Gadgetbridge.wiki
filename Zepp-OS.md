@@ -124,18 +124,17 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - PAI Sync and charts
 - Membership / loyalty cards with [Catima](https://catima.app/)
 - Logs from watch apps
+- Weather (daily, hourly)
+- Sun & Moon
 
 ### Known Issues and limitations
 
 - 3rd party realtime HR access is not working, even with the official app
 - Calendar events sometimes get out of sync
-- Weather has limited support, due to GB limitations:
+- Weather is missing some data, due to GB limitations:
   - Only works for a single location
   - No tide support
-  - No moon phases support (#3273)
-  - No hourly support (it shows the current value for all hours) (#3273)
 - Notification icons require high MTU (enable in device settings)
-- Sunrise and sunset do not match weather location (#3273)
 - Updating reminders database when requesting from band is not implemented
 - Sleep data is sometimes off
 
@@ -168,7 +167,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 
 - Alexa (experimental feature)
 - Female Health / Cycle Tracking
-- Sun & Moon (#3273)
 - To-Do List
 - Voice memos (needs Wi-Fi / Network Addon)
 - Sleep schedule
