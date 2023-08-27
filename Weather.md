@@ -6,7 +6,7 @@ include_toc: true
 Some bands ([[Pebble]], [[Amazfit Bip]], [[Mi Band 3]], [[Mi Band 4]]) support a weather function to show current weather/temperature at your location and forecast for the following days. Gadgetbridge offers support for forwarding weather information to the band/watch without requiring the INTERNET permission for itself and it needs the help of a *weather provider* on your Android device.
 
 ## Weather providers
-Most commonly, you need to install and configure a weather provider app, two options are:
+Most commonly, you need to install and configure a weather provider app, some options are:
 * `Tiny Weather Forecast Germany`, instructions [here](#install-and-configure-tiny-weather-forecast-germany).
 * `Weather notification`, instructions [here](#install-and-configure-weather-notification). 
 * `QuickWeather`, instructions [here](#install-and-configure-quickweather). 
