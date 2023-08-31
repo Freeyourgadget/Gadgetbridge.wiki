@@ -15,3 +15,5 @@
     - `git tag versionCode`
     - `git push upstream/versionCode`
 10. Party!
+11. Write a blog post and publish it
+12. Write a short Mastodon post
