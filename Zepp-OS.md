@@ -41,7 +41,7 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Activity sync (activity, sleep, workout)
 - Canned Messages (Calls, SMS, Notifications). Request from watch on connection.
 - Alarms - Set / Request / Notification on change from watch
-- Calendar (create, delete, request events)
+- Calendar (create, delete, request events, set location)
 - Vibration Patterns (Set only, no request from watch)
 - User Info
 - Camera remote
