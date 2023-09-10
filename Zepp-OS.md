@@ -130,7 +130,6 @@ The following list includes all implemented features for Zepp OS devices. The ac
 ### Known Issues and limitations
 
 - 3rd party realtime HR access is not working, even with the official app
-- Calendar events sometimes get out of sync
 - Weather is missing some data, due to GB limitations:
   - Only works for a single location
   - No tide support
