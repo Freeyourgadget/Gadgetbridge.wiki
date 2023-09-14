@@ -5,9 +5,17 @@ include_toc: true
 
 Gadgetbridge offers wide notifications possibilities and settings. Some are global, some might be device specific.
 
+## Notification Access on Android 13+
+
+Due to some changes to permissions granted to apps on Android 13+, it might not be possible to grant notification permissions to Gadgetbridge when installing it from F-Droid.
+
+If you see a warning that notification access is a restricted setting, find  Gadgetbridge in the Android settings, and click "Allow restricted settings" in the top right corner menu.
+
+See #3289 for more information.
+
 ### Persistent notification in Notifications drawer
 
-There is a persistent notification in the Notifications drawer. 
+There is a persistent notification in the Notifications drawer.
 
 <img src=images/notifications/persistent_notification.jpg width=200>
 
