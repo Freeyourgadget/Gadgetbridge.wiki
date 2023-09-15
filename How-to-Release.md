@@ -14,6 +14,7 @@
 9. Tag the version and push the tag:
     - `git tag versionCode`
     - `git push upstream/versionCode`
+   - Note: _remember to (re)move your local Tag and never do git push --tags_
 10. Party!
 11. Write a blog post and publish it
 12. Write a short Mastodon post
