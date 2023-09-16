@@ -14,6 +14,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - [[Amazfit GTR 3]]
 - [[Amazfit GTR 3 Pro]]
 - [[Amazfit GTR 4]]
+- [[Amazfit GTR Mini]]
 - [[Amazfit GTS 3]]
 - [[Amazfit GTS 4]]
 - [[Amazfit GTS 4 Mini]]
@@ -24,7 +25,6 @@ The following Zepp OS devices should also be supported as of #3258, but are curr
 
 - [[Amazfit Bip 5]]
 - [[Amazfit Falcon]]
-- [[Amazfit GTR Mini]]
 - [[Amazfit Cheetah]]
 - [[Amazfit T-Rex Ultra]]
 
