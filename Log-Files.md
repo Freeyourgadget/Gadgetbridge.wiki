@@ -15,6 +15,8 @@ When sharing a log file, please try to make it as short as possible. If you alre
 
 If you enable Gadgetbridge's logging in the "Settings" → "Write Log Files", the log file will be stored in the Export/Import application folder called "files". Location of this application folder depends on Android version but in modern Android, the folder path is `/storage/emulated/0/Android/data/nodomain.freeyourgadget/files/`. Older Android might have this folder on your external sdcard in `/sdcard/Android/data/nodomain.freeyourgadget.gadgetbridge/files/`. The log file is named `gadgetbridge.log`.
 
+## Sharing the log file directly
+Gadgetbridge offers the possibility to share the log file directly from the app, reducing the need to use the file manager approach outlined below. Go to "Debug" in the menu and click the "Share log" button, then choose which app and/or contact to share the log with.
 
 ## Accessing the Export/Import folder
 
