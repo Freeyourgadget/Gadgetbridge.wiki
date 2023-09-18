@@ -24,7 +24,6 @@ The support for the Fossil Hybrid HR in Gadgetbridge is considered stable and ma
   * [Automatic watchface switching](#automatic-watchface-switching)
   * [Activity tracking with OpenTracks integration](#activity-tracking-with-opentracks-integration)
   * [Do Not Disturb functionality](#do-not-disturb-functionality)
-* [Common issues and solutions](#common-issues-and-solutions)
 
 ## Screenshots
 Screenshots and photos to give an impression of the actual usage. Click on the images for larger versions.
