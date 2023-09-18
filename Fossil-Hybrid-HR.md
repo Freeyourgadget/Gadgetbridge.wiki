@@ -440,14 +440,3 @@ The official Workout app is supported by the [OpenTracks integration](OpenTracks
 ### Do Not Disturb functionality
 In the Hybrid HR settings on the watch, there is an option to mirror the Do Not Disturb mode on the phone. For this feature to work as expected, notifications will have to be sent to the watch regardless of the active Do Not Disturb mode on the phone.
 To achieve this, Gadgetbridge's global Do Not Disturb option in Notification Settings must be disabled. If this setting is enabled, all notifications that are suppressed by the phone's Do Not Disturb setting will be ignored completely.
-
-## Common issues and solutions
-### The watch asks for confirmation on every reconnect
-#### Try pairing with the watch
-Starting from some firmware version, the watch asks the user to confirm connecting devices.
-If this keeps happening every time GB is reconnecting, the watch is probably not bonded.
-To fix this, delete and watch from your phone's native bluetooth settings and disconnect GB.
-Then, open your phones native bluetooth settings again and try connecting to the watch from there,
-which should perform pairing with the watch.
-That way, the watch should memorize your phone and stop asking for confirmation every time GB reconnects.
-After you parired the watch to your phone, you can delete the watch from your phones settings again.
