@@ -29,12 +29,9 @@ Support for the Sony Wena 3 was added in #3311. Manufacturing has stopped and of
 * Qrio support
 * Mamorio support
 * Riiiver support
+* Seiko head linkage function
 * Firmware update
 
 ## Known issues
-* Calorie meter stopped working, might be missing some data packet to set it up
-* Music controls do not work until connected in android settings
-* Music title disappears when pausing music
-
-## Not tested
-* Sleep data
+* Sometimes when going out of range for a long time, need to connect the device from Android settings, otherwise Camera and Music controls don't work
+* Sleep data is flaky - #3338
