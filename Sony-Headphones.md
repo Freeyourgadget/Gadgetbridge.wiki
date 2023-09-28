@@ -102,6 +102,16 @@ Firmwares Tested: 1.4.2
 - Determine optimal wearing conditions (seal test)
 - Speak-to-Chat
 
+## Sony WF-1000XM5
+
+**Experimental device**
+
+Request issue: #3341
+
+### Known issues
+- Ambient Sound Control off setting does not work
+- Volume Control from earbuds does not work
+
 ## Sony LinkBuds S
 
 Firmwares Tested: 2.0.2
