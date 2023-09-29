@@ -26,10 +26,10 @@ For this tutorial we will add support for the exemplary SuperBand 4000 device, s
 ## Part 1: Discovery
 The first part deals with discovering SuperBand 4000 devices and telling Gadgetbridge that/how they are supported.
 
-1. Add a new device type constant SUPERBAND_4000 to `nodomain.freeyourgadget.gadgetbridge.model.DeviceType`. Pick a new number as the `key` and leave 10 numbers "room" to the last number. These are reserved so that related devices can have nearby numbers. Also specify a default icon (coloured) and a disabled icon (greyscale). If you don't have any yet, reuse some other icons.
+1. Add a new device type constant SUPERBAND_4000 to `nodomain.freeyourgadget.gadgetbridge.model.DeviceType`. Pick a new number as the `key` and leave 10 numbers "room" to the last number. These are reserved so that related devices can have nearby numbers. The second parameter corresponds to the coordinator class, which is implemented in the next step.
 
     ```java
-    SUPERBAND_4000(1000, R.drawable.ic_device_default, R.drawable.ic_device_default_disabled, "SuperBand 4000");
+    SUPERBAND_4000(1000, SuperBand4000DeviceCoordinator.class);
     ```
 
 2. Create a new package `nodomain.freeyourgadget.gadgetbridge.devices.superband4000`.
@@ -42,13 +42,23 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
     ```
 
 
-    1. Implement the method `getDeviceType()` and return the constant `DeviceType.SUPERBAND_4000` that you previously added.
+    1. Implement the method `getDeviceNameResource()` and return the device. You can also specify a default icon (coloured, `getDefaultIconResource()`) and a disabled icon (greyscale, `getDisabledIconResource()`). If you don't have any yet, just do not override the functions to use the default icons.
    
 
     ```java
         @Override
-        public DeviceType getDeviceType() {
-            return DeviceType.SUPERBAND_4000;
+        public int getDeviceNameResource() {
+            return R.string.devicetype_superband_4000;
+        }
+
+        @Override
+        public int getDefaultIconResource() {
+            return R.drawable.ic_device_default;
+        }
+
+        @Override
+        public int getDisabledIconResource() {
+            return R.drawable.ic_device_default_disabled;
         }
     ```
 
