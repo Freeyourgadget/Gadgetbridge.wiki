@@ -30,11 +30,11 @@ sudo apt-get install openjdk-11-jdk git adb
 
 ## Currently used SDK versions
 
-(as of summer 2022)
+(as of October 2023)
 
-- compileSdkVersion 29
-- minSdkVersion 19
-- targetSdkVersion 29
+- compileSdkVersion 33
+- minSdkVersion 21
+- targetSdkVersion 33
 
 Frequent question is: `The minSdkVersion is rather low... ?`
 
