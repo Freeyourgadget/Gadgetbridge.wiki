@@ -143,6 +143,8 @@ adb shell am broadcast \
     nodomain.freeyourgadget.gadgetbridge
 ```
 
+Remember to update the auth key for the new device in preferences, if necessary.
+
 ## Other Intent based access in Gadgetbridge
 
 See pages below that are describing Intent/Broadcast way of how Gadgetbridge can control other apps or how it can be controlled from other apps.
