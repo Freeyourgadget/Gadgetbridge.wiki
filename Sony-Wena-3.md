@@ -35,3 +35,4 @@ Support for the Sony Wena 3 was added in #3311. Manufacturing has stopped and of
 ## Known issues
 * Sometimes when going out of range for a long time, need to connect the device from Android settings, otherwise Camera and Music controls don't work
 * Sleep data is flaky - #3338
+* Non-ASCII notifications sometimes don't work well - #3359
