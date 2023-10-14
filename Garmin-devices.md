@@ -21,7 +21,7 @@ The supported device list is:
 
 It is likely that other devices of the same generation could be added with a relatively minor effort.
 
-Additionally, work is in progress to add support for newer devices like ``Vívomove Style`` and ``Forerunner 245``.
+Additionally, work is in progress to add support for newer devices like ``Vívomove Style`` and ``Forerunner 245``. ``Instict solar`` is also [reported](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/2280#issuecomment-1278859) to be compatible with this work in progress
 
 
 ## Additional information
