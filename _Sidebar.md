@@ -79,7 +79,7 @@
      - [InfiniTime](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/PineTime#infinitime)
  - [[Sony Wena 3]]
  - [[SMA]]
- - [[WithingSteel]]  
+ - [[WithingsSteel]]  
 
 **Wireless Earbuds**
  - [[Galaxy Buds]]
