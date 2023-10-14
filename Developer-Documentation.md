@@ -25,7 +25,7 @@ You need to install
 
 On Ubuntu, you can use following commands
 ```
-sudo apt-get install openjdk-11-jdk git adb
+sudo apt-get install openjdk-17-jdk git adb
 ```
 
 ## Currently used SDK versions
