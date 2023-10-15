@@ -40,6 +40,7 @@
  - [[Garmin devices]]
  - [[HPlus]]
  - [Huami devices](Mi-Band)
+    - [[Amazfit Balance]]
     - [[Amazfit Band 5]]
     - [[Amazfit Band 7]]
     - [[Amazfit Bip]]
@@ -95,6 +96,7 @@
 - [[Roidmi]] Roidmi/Mojietu FM Trans.
 - [[Vibratissimo]] Private toy
 - [Shell Racing](SuperCars) Toy RC cars
+- [[Femometer Vinca II]]
 
 <small>[Full list of supported devices](https://codeberg.org/Freeyourgadget/Gadgetbridge#supported-devices)</small>
 

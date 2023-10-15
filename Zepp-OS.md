@@ -10,6 +10,7 @@
 
 This page lists the current known issues and missing features for Zepp OS devices. This includes:
 
+- [[Amazfit Balance]]
 - [[Amazfit Band 7]]
 - [[Amazfit GTR 3]]
 - [[Amazfit GTR 3 Pro]]
