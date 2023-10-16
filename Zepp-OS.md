@@ -128,6 +128,15 @@ The following list includes all implemented features for Zepp OS devices. The ac
 - Weather (daily, hourly)
 - Sun & Moon
 
+### Zepp OS 3 issues
+
+Zepp OS 3 is the latest version of Zepp OS, and still has some issues:
+
+- File transfer is not working. This includes:
+  - Notification icons
+  - Gpx uploads
+  - AGPS uploads
+
 ### Known Issues and limitations
 
 - 3rd party realtime HR access is not working, even with the official app
