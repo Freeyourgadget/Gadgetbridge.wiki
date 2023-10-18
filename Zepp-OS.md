@@ -165,7 +165,7 @@ Zepp OS 3 is the latest version of Zepp OS, and still has some issues:
 #### Missing data syncs
 
 - Sleep SPO2
-- Body temperature
+- Body temperature (protocol implemented, no UI)
 - SPO2 Sync (experimental feature, no UI)
 - Resting HR (experimental feature, no UI)
 - Max HR (experimental feature, no UI)
