@@ -14,7 +14,7 @@ Support for the Sony Wena 3 was added in #3311. Manufacturing has stopped and of
 * Detect "Photography Pro" to enable the Xperia-specific camera control mode
 * Display settings (language, power on on wrist flick, font size, etc)
 * Menu and home screen customization
-* Alarms (untested, but they appear on the screen)
+* Alarms
 * Calendar sync
 * Do Not Disturb
 * Auto Power Off
@@ -36,3 +36,4 @@ Support for the Sony Wena 3 was added in #3311. Manufacturing has stopped and of
 * Sometimes when going out of range for a long time, need to connect the device from Android settings, otherwise Camera and Music controls don't work
 * Sleep data is flaky - #3338
 * Non-ASCII notifications sometimes don't work well - #3359
+* Battery drain seems to be much higher than with the official app
