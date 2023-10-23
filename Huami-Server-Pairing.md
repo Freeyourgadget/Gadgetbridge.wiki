@@ -65,7 +65,7 @@ Within the contained JSON, the attribute `auth_key` contains the key.
 
 **NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit/Amazfit/Zepp the pairing key will be invalidated and you must make new pairing in MiFit/Amazfit/Zepp app.
 
-**IMPORTANT**: Enter your key prefixed with `0x` ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key. Make sure `0x` is really zero (`0`) and lowercase X (`x) since some keyboards might use different symbols.
+**IMPORTANT**: Enter your key prefixed with `0x` ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key. Make sure `0x` is really zero (`0`) and lowercase X (`x`) since some keyboards might use different symbols.
 
 #### On non-rooted phones
 
