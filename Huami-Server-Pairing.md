@@ -65,7 +65,7 @@ Within the contained JSON, the attribute `auth_key` contains the key.
 
 **NOTICE:** Every time you hard reset the band/watch, the Bluetooth MAC Address will be changed and you must [grab a new key](#obtaining-unique-key)! Also, anytime you unpair your band/watch from MiFit/Amazfit/Zepp the pairing key will be invalidated and you must make new pairing in MiFit/Amazfit/Zepp app.
 
-**IMPORTANT**: Enter your key prefixed with 0x ( eg. if your key is fedcba01234567890fedcba012345678 enter 0xfedcba01234567890fedcba012345678). Do not press the Enter key. Make sure 0x is really 0x , some keyboards might use different symbols.
+**IMPORTANT**: Enter your key prefixed with `0x` ( eg. if your key is `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`). Do not press the Enter key. Make sure `0x` is really zero (`0`) and lowercase X (`x) since some keyboards might use different symbols.
 
 #### On non-rooted phones
 
@@ -145,9 +145,9 @@ device.
 
 #### 4. Scroll down, tap "Auth Key" and enter your own key. Do NOT hit Enter/Return key.
 
-**IMPORTANT: Enter your key prefixed with 0x** ( eg. if your key is
+**IMPORTANT: Enter your key prefixed with `0x`** ( eg. if your key is
 `fedcba01234567890fedcba012345678` enter `0xfedcba01234567890fedcba012345678`).
-Do not press the Enter key. Make sure 0x is really 0x , some keyboards might
+Do not press the Enter key. Make sure `0x` is really zero (`0`) then lowercase X (`x`) since some keyboards might
 use different symbols.
 
 [![enter key](https://i.imgur.com/QEdTTbrm.png)](https://i.imgur.com/QEdTTbr.png)
@@ -172,8 +172,8 @@ following steps:
 * Make sure to have first paired in MiFit/Amazfit/Zepp app
 * Make sure MiFit/Amazfit/Zepp is not running
 * Make sure you did not unpair your band/watch from MiFit/Amazfit/Zepp
-* Make sure to add 0x in from your key when pasting/typing it to Gadgetbridge
-* Make sure 0x is really 0x , some keyboards might use different symbols, [see here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1775#issuecomment-47662).
+* Make sure to add `0x` in from your key when pasting/typing it to Gadgetbridge
+* Make sure `0x` is really zero (`0`) then lowercase X (`x`) since some keyboards might use different symbols; [see here](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues/1775#issuecomment-47662).
 * Do not press Enter/Return key when typing the key
 * Make sure that band/watch is unpaired from the phone's Bluetooth
 * Toggle Bluetooth OFF and ON
