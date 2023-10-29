@@ -40,6 +40,8 @@
  - [[Garmin devices]]
  - [[HPlus]]
  - [Huami devices](Mi-Band)
+    - [[Amazfit Active]]
+    - [[Amazfit Active Edge]]
     - [[Amazfit Balance]]
     - [[Amazfit Band 5]]
     - [[Amazfit Band 7]]
