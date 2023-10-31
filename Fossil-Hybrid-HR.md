@@ -85,11 +85,12 @@ The same device is also sold with slightly different cases under the Skagen bran
 | weatherApp            | Yes | Shows weather info |
 | wellnessApp           | Yes | Health dashboard |
 | AlexaApp              | Yes | Gen6 only: records audio command and shows response from Alexa |
-| commuteApp            | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official app v5. |
+| commuteApp            | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official companion app v5. |
 | workoutApp            | Yes | Records workouts. Built into firmware. |
 | themeApp              | Yes | Hidden on-watch watchface switcher. Built into firmware. |
-| snakeApp              | No  | Snake game |
-| timerApp              | No  | Integrated timer/stopwatch/alarm app |
+| snakeApp              | No  | [Snake game](https://github.com/dakhnod/Fossil-HR-SDK) |
+| timerApp              | No  | [Integrated timer/stopwatch/alarm app](https://github.com/dakhnod/Fossil-HR-Timer) |
+| weatherApp        | No | [Dutch weather app integrating Buienradar graph and KNMI forecast](https://github.com/gjkrediet/Fossil_Dutch_Weather) |
 
 The app names in the table above can be used in the custom menu companion app. See below for details.
 
