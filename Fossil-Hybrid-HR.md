@@ -88,6 +88,7 @@ The same device is also sold with slightly different cases under the Skagen bran
 | commuteApp            | Yes | Displays commute times, but can be used to interface with Easer/Tasker. Discontinued in official companion app v5. |
 | workoutApp            | Yes | Records workouts. Built into firmware. |
 | themeApp              | Yes | Hidden on-watch watchface switcher. Built into firmware. |
+| navigationApp            | No | Displays navigation instructions from OsmAnd and Google Maps. Distributed with Gadgetbridge. |
 | snakeApp              | No  | [Snake game](https://github.com/dakhnod/Fossil-HR-SDK) |
 | timerApp              | No  | [Integrated timer/stopwatch/alarm app](https://github.com/dakhnod/Fossil-HR-Timer) |
 | weatherApp        | No | [Dutch weather app integrating Buienradar graph and KNMI forecast](https://github.com/gjkrediet/Fossil_Dutch_Weather) |
