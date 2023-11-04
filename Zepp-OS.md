@@ -12,6 +12,7 @@ This page lists the current known issues and missing features for Zepp OS device
 
 - [[Amazfit Balance]]
 - [[Amazfit Band 7]]
+- [[Amazfit Bip 5]]
 - [[Amazfit GTR 3]]
 - [[Amazfit GTR 3 Pro]]
 - [[Amazfit GTR 4]]
@@ -26,7 +27,6 @@ The following Zepp OS devices should also be supported as of #3258, but are curr
 
 - [[Amazfit Active]]
 - [[Amazfit Active Edge]]
-- [[Amazfit Bip 5]]
 - [[Amazfit Falcon]]
 - [[Amazfit Cheetah]]
 - [[Amazfit T-Rex Ultra]]
