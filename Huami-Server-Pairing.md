@@ -96,6 +96,34 @@ adb shell
 grep -E "authKey=[a-z0-9]*," /sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log | awk -F ", " '{print $17}' | grep authKey | tail -1 | awk -F "=" '{print $2}'
 ```
 
+It seems that in the latest versions of Mi Fitness (+3.20.2i) the field `authKey` is null so you have two more options with the fields `token` or `encryptKey`
+
+```bash
+adb shell
+grep -E "encryptKey=[a-z0-9]*," /sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log | awk -F ", " '{print $12}' | grep encryptKey | tail -1 | awk -F "=" '{print $2}'
+```
+
+or
+
+
+```bash
+adb shell
+grep -E "token=[a-z0-9]*," /sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log | awk -F ", " '{print $11}' | grep token | tail -1 | awk -F "=" '{print $2}'
+```
+
+This process can be done within [Termux](https://termux.dev/en/) in the same device if you can access to `/sdcard/Android/data/com.xiaomi.wearable/files/log/XiaomiFit.device.log`. It seems that in custom ROMs is possible but not in some stock ROMs like in the Pixel's. If you are able to access it, you can copy the log to a more comfortable location and run a command like the followings:
+
+```bash
+adb shell
+grep -E "encryptKey=[a-z0-9]*," ~/downloads/XiaomiFit.device.log | awk -F ", " '{print $12}' | grep encryptKey | tail -1 | awk -F "=" '{print $2}'
+```
+
+or
+
+```bash
+grep -E "token=[a-z0-9]*," ~/downloads/XiaomiFit.device.log | awk -F ", " '{print $11}' | grep token | tail -1 | awk -F "=" '{print $2}'
+```
+
 ##### freemyband
 
 On a non rooted phone you may consider using https://www.freemyband.com/ **NOTE
