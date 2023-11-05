@@ -26,13 +26,22 @@ For this tutorial we will add support for the exemplary SuperBand 4000 device, s
 ## Part 1: Discovery
 The first part deals with discovering SuperBand 4000 devices and telling Gadgetbridge that/how they are supported.
 
-1. Add a new device type constant SUPERBAND_4000 to `nodomain.freeyourgadget.gadgetbridge.model.DeviceType`. Pick a new number as the `key` and leave 10 numbers "room" to the last number. These are reserved so that related devices can have nearby numbers. The second parameter corresponds to the coordinator class, which is implemented in the next step.
+1. In `nodomain.freeyourgadget.gadgetbridge.model` we need two things:
 
+   i. define a new device type constant for our new SUPERBAND_4000 device .  The parameter corresponds to the coordinator class, which is implemented in the next step.
     ```java
-    SUPERBAND_4000(1000, SuperBand4000DeviceCoordinator.class);
+    SUPERBAND_4000(SuperBand4000DeviceCoordinator.class);
     ```
 
-2. Create a new package `nodomain.freeyourgadget.gadgetbridge.devices.superband4000`.
+    ii. `import` aforementioned coordinator-class so that it will be used (please note that we'll store our coordinator-class code in the `[...]/devices/superband` subfolder)
+:
+
+    ```java
+    import nodomain.freeyourgadget.gadgetbridge.devices.superband.SuperBand4000DeviceCoordinator
+    ```
+
+2. Create a new package `nodomain.freeyourgadget.gadgetbridge.devices.superband.SuperBand4000DeviceCoordinator` (...in the `[...]/devices/superband/SuperBand4000DeviceCoordinator.class` file)
+
 3. In that package, create a class `SuperBand4000DeviceCoordinator` that extends `nodomain.freeyourgadget.gadgetbridge.devices.AbstractDeviceCoordinator`. This class tells Gadgetbridge whether a discovered device is supported and what features are supported (with the implementation in Gadgetbridge, not in general).
 
     ```java
@@ -41,9 +50,9 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
     }
     ```
 
+    1. Implement the method `getDeviceNameResource()` and return the device. Should you prefer not to hardcode related string-value in the source code, you can opt for an `R.string.<...>` constant to be added in `[...]/src/main/res/values/strings.xml` file. 
 
-    1. Implement the method `getDeviceNameResource()` and return the device. You can also specify a default icon (coloured, `getDefaultIconResource()`) and a disabled icon (greyscale, `getDisabledIconResource()`). If you don't have any yet, just do not override the functions to use the default icons.
-   
+         You can also specify two icons, a coloured one in the `getDefaultIconResource()` method to be used as a reference for a succesfully discovered and active device, and a greyscale one in the `getDisabledIconResource()` method to be used for a disabled/offline device. Related icon definitions should point to proper files in `[...]/src/main/res/drawable` folder.  If you don't have any yet, just do not override the methods: default icons will be used in such a case.
 
     ```java
         @Override
@@ -71,7 +80,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
         }
     ```
 
-    3. Implement the method `getDeviceSupportClass` to return the support class. This class will be implemented in Part 2, so for now we can return the UnknownDeviceSupport:
+    3. Implement the method `getDeviceSupportClass` to return the support class. This class will be implemented in Part 2, so for now we can return the `UnknownDeviceSupport.class`:
 
     ```java
         @NonNull
@@ -81,31 +90,20 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
        }
     ```
 
-    4. If your device is a Bluetooth LE device, override the method `createBLEScanFilters()` and return a list of `ScanFilter`s for recognizing your device during discovery by a Bluetooth service UUID for example. You can skip this if you cannot or don't know how to recognize your device that way yet.
-    
+    4. Override the method `getSupportedDeviceName()` to Return a `Pattern` matching your device name:
 
     ```java
-        @NonNull
         @Override
-        @TargetApi(Build.VERSION_CODES.LOLLIPOP)
-        public Collection<? extends ScanFilter> createBLEScanFilters() {
-        }
-    ```
-    
-    5. Implement the method `DeviceType getSupportedType(GBDeviceCandidate candidate)`. This method will be called during discovery in order to check whether the discovered device is supported by Gadgetbridge. To decide this, you might check further services, the MAC address, or even the device name if you don't know a better way, yet. If you're determined to support the given device candidate, you return the recognized `DeviceType`. Typically this is the one that you return in `getDeviceType()`. If you do *not* recognize the given candidate, return `DeviceType.UNKNOWN` so that another `DeviceCoordinator` can be asked.
-
-    ```java
-        @NonNull
-        @Override
-        public DeviceType getSupportedType(GBDeviceCandidate candidate) {
-            if (candidate.supportsService(SUPERBAND_4000Constants.UUID_SERVICE_SUPERBAND_4000)) {
-                return DeviceType.SUPERBAND_4000;
-            }
-            return DeviceType.UNKNOWN;
+        protected Pattern getSupportedDeviceName() {
+          /* return Pattern.compile("Amazfit T-Rex", Pattern.CASE_INSENSITIVE); */
+          /* return Pattern.compile("Xiaomi Smart Band 7.*");  */
+          /* return Pattern.compile("Bangle\\.js.*|Pixl\\.js.*|Puck\\.js.*|MDBT42Q.*|Espruino.*"); /*
+          /* return Pattern.compile("M6.*|M4.*|LH716|Sunset 6|Watch7|Fit1900"); */
+          return Pattern.compile(...<insert your pattern here>...);
         }
     ```
 
-    6. Implement `getBondingStyle()` depending on how your device needs to be paired on the Bluetooth level. Return `BONDING_STYLE_BOND` to perform BLE pairing, `BONDING_STYLE_ASK` to let the user decide that during discovery, or `BONDING_STYLE_NONE` to not perform BLE pairing at all.
+    5. Implement `getBondingStyle()` depending on how your device needs to be paired on the Bluetooth level. Return `BONDING_STYLE_BOND` to perform BLE pairing, `BONDING_STYLE_ASK` to let the user decide that during discovery, or `BONDING_STYLE_NONE` to not perform BLE pairing at all.
 
     It is better to use some bonding style like `BONDING_STYLE_BOND` instead of `BONDING_STYLE_NONE`, because that allows Gadgetbridge to reconnect a disconnected device in a much better way, without having to scan for the device.
 
@@ -117,7 +115,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
         }
     ```
 
-    7. If your device needs some very special kind of pairing/bonding/authentication before it can be used, you may override the method `getPairingActivity()` in which you return an `Activity` class that will be shown for your device after the device discovery process. Otherwise, just return `null`.
+    6. If your device needs some very special kind of pairing/bonding/authentication before it can be used, you may override the method `getPairingActivity()` in which you return an `Activity` class that will be shown for your device after the device discovery process. Otherwise, just return `null`.
 
     ```java
     @Nullable
@@ -127,7 +125,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
     }
     ```
 
-    8. There are several more methods that you need to implement, mostly `supportsXXX()` where `XXX` is a certain feature a device may support or not. As soon as you implement support for one such feature, make sure to announce it by returning `true` in the corresponding `supportsXXX()` method. Otherwise the feature will not be available in Gadgetbridge.
+    7. There are several more methods that you need to implement, mostly `supportsXXX()` where `XXX` is a certain feature a device may support or not. As soon as you implement support for one such feature, make sure to announce it by returning `true` in the corresponding `supportsXXX()` method. Otherwise the feature will not be available in Gadgetbridge.
 
     ```java        
     @Override
@@ -141,7 +139,7 @@ The first part deals with discovering SuperBand 4000 devices and telling Gadgetb
     }
     ```
 
-    9. Register your `SuperBand4000DeviceCoordinator` class with `nodomain.freeyourgadget.gadgetbridge.util.DeviceHelper#createCoordinators()` so that it will be used.
+    8. Register your `SuperBand4000DeviceCoordinator` class with `nodomain.freeyourgadget.gadgetbridge.util.DeviceHelper#createCoordinators()` so that it will be used.
 
     ```java
         private List<DeviceCoordinator> createCoordinators() {
