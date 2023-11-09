@@ -21,6 +21,7 @@ This page lists the current known issues and missing features for Zepp OS device
 - [[Amazfit GTS 4]]
 - [[Amazfit GTS 4 Mini]]
 - [[Amazfit T-Rex 2]]
+- [[Amazfit T-Rex Ultra]]
 - [[Mi Band 7]] (Xiaomi Smart Band 7)
 
 The following Zepp OS devices should also be supported as of #3258, but are currently marked as **experimental** / not tested:
@@ -29,7 +30,6 @@ The following Zepp OS devices should also be supported as of #3258, but are curr
 - [[Amazfit Active Edge]]
 - [[Amazfit Falcon]]
 - [[Amazfit Cheetah]]
-- [[Amazfit T-Rex Ultra]]
 
 These should work, but were not tested at all. If you confirm any of these devices works or face any issues, please open an issue or reach out in Matrix.
 
