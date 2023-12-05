@@ -138,6 +138,7 @@ Zepp OS 3 is the latest version of Zepp OS, and still has some issues:
   - Notification icons
   - Gpx uploads
   - AGPS uploads
+- Watchface upload is not working (#3445)
 
 ### Known Issues and limitations
 
