@@ -33,6 +33,7 @@ If you get the following error: `Failure [INSTALL_FAILED_CONFLICTING_PROVIDER: S
      are known to be the first device with this enabled from the beginning. 
      **Read page [[Pairing]] for further details.**
 * If you have the MiFit/Amazfit/Zepp app, make sure it is not running. Kill or uninstall it.
+* On some devices. you may need to go to the watch settings and click the "Add new phone" button
 * Unpair the band/watch from the phone's Bluetooth.
 * Ensure GPS/location services are enabled on your device (this is related to Android permission system, since Android 6).
 * Make sure to give Location service permissions to Gadgetbridge.
